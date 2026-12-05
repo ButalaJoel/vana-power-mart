@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "water-dispensers",
+    "name": "Water Dispensers",
+    "specificationFields": [
+      { "label": "Brand", "type": "text" },
+      { "label": "Model", "type": "text" },
+      { "label": "Colour", "type": "text" },
+      { "label": "Taps", "type": "text" },
+      { "label": "Cooling Type", "type": "select", "options": ["Compressor", "Electronic"] },
+      { "label": "Cooling Temperature", "type": "text" },
+      { "label": "Heating Temperature", "type": "text" },
+      { "label": "Hot Tank", "type": "text" },
+      { "label": "Cold Tank", "type": "text" },
+      { "label": "Storage Cabinet", "type": "select", "options": ["Yes", "No"] },
+      { "label": "Child Lock", "type": "select", "options": ["Yes", "No"] },
+      { "label": "Warranty", "type": "text" }
+    ]
+  }
+]

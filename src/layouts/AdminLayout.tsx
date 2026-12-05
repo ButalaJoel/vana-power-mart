@@ -18,6 +18,7 @@ import {
   Factory,
   BadgePercent,
   Undo2,
+  FileUp,
 } from 'lucide-react'
 import {
   ADMIN_LOGOUT_EVENT,
@@ -34,6 +35,7 @@ const navigation = [
   { label: 'Orders', path: '/admin/orders', icon: ShoppingCart },
   { label: 'Products', path: '/admin/products', icon: Package },
   { label: 'Categories', path: '/admin/categories', icon: Tags },
+  { label: 'Import catalogue', path: '/admin/catalog-import', icon: FileUp },
   { label: 'Inventory', path: '/admin/inventory', icon: Boxes },
   { label: 'Suppliers', path: '/admin/suppliers', icon: Factory },
   { label: 'Delivery', path: '/admin/delivery', icon: Truck },
