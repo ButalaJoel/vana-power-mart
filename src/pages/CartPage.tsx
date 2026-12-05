@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { useCart } from '../context/CartContext'
 import { usePageTitle } from '../hooks/usePageTitle'
 import { routePaths } from '../lib/routePaths'
+import { BRAND_NAME } from '../config/brand'
 
 export function CartPage() {
   const {
@@ -123,7 +124,7 @@ export function CartPage() {
 
                     <div className="min-w-0 flex-1">
                       <p className="text-xs font-semibold uppercase tracking-wide text-[var(--vana-green)]">
-                        {product.brand ?? 'Vana Power Mart'}
+                        {product.brand ?? BRAND_NAME}
                       </p>
 
                       <Link
@@ -258,7 +259,7 @@ export function CartPage() {
                   Shopping with confidence
                 </p>
                 <p className="mt-1 text-xs leading-5 text-gray-600">
-                  Contact Vana Power Mart if you need help with product
+                  Contact {BRAND_NAME} if you need help with product
                   availability or delivery arrangements.
                 </p>
                 <Link

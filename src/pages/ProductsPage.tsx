@@ -6,9 +6,9 @@ import { useCategories } from '../context/CategoryContext'
 import { useProducts } from '../context/ProductContext'
 import { usePageTitle } from '../hooks/usePageTitle'
 import type { StoreProduct } from '../types/catalog'
+import { FALLBACK_IMAGE, showFallbackImage } from '../lib/images'
+import { BRAND_NAME } from '../config/brand'
 
-const FALLBACK_IMAGE =
-  'https://placehold.co/500x400/f4f7f5/0b6843?text=Vana+Power+Mart'
 
 function getCapacity(product: StoreProduct): string {
   const entry = Object.entries(product.specifications).find(([key]) =>
@@ -50,7 +50,7 @@ export function ProductsPage() {
   const navigate = useNavigate()
   const { addItem } = useCart()
   const { categorySlug } = useParams<{ categorySlug?: string }>()
-  const { products, loading: productsLoading, error, refreshProducts } = useProducts()
+  const { products, loading: productsLoading, waking, error, refreshProducts } = useProducts()
   const { categories, loading: categoriesLoading } = useCategories()
 
   // /categories/:slug wins; /products?category=slug still works for old links.
@@ -89,7 +89,7 @@ export function ProductsPage() {
   usePageTitle(
     activeCategoryName,
     activeCategory
-      ? `Shop ${activeCategory.name} online at Vana Power Mart. Delivery across Uganda, pay on delivery or with mobile money.`
+      ? `Shop ${activeCategory.name} online at ${BRAND_NAME}. Delivery across Uganda, pay on delivery or with mobile money.`
       : undefined,
   )
 
@@ -444,6 +444,12 @@ export function ProductsPage() {
             </div>
 
             {loading ? (
+              <>
+              {waking && (
+                <p className="px-4 pt-4 text-center text-sm text-[#718078]" role="status">
+                  Getting the latest products ready, this can take up to a minute…
+                </p>
+              )}
               <div className="grid grid-cols-2 gap-4 p-4 sm:grid-cols-3 xl:grid-cols-4">
                 {Array.from({ length: 8 }).map((_, index) => (
                   <div
@@ -459,6 +465,7 @@ export function ProductsPage() {
                   </div>
                 ))}
               </div>
+              </>
             ) : error ? (
               <div className="p-10 text-center">
                 <h2 className="font-semibold text-[#10231b]">
@@ -497,9 +504,7 @@ export function ProductsPage() {
                             src={images[0] || FALLBACK_IMAGE}
                             alt={product.name}
                             loading="lazy"
-                            onError={(event) => {
-                              event.currentTarget.src = FALLBACK_IMAGE
-                            }}
+                            onError={showFallbackImage}
                             className="h-full w-full object-contain"
                           />
                         </Link>

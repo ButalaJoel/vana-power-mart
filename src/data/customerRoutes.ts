@@ -1,11 +1,12 @@
 import { routePaths } from '../lib/routePaths'
 import type { CustomerRouteDefinition } from '../types/routes'
+import { BRAND_NAME } from '../config/brand'
 
 export const customerRoutes: CustomerRouteDefinition[] = [
   {
     path: routePaths.home,
     title: 'Home',
-    description: 'The Vana Power Mart storefront.',
+    description: `The ${BRAND_NAME} storefront.`,
   },
   {
     path: routePaths.products,
@@ -85,16 +86,16 @@ export const customerRoutes: CustomerRouteDefinition[] = [
   {
     path: routePaths.terms,
     title: 'Terms & Conditions',
-    description: 'Vana Power Mart terms and conditions.',
+    description: `${BRAND_NAME} terms and conditions.`,
   },
   {
     path: routePaths.privacy,
     title: 'Privacy Policy',
-    description: 'How Vana Power Mart handles personal information.',
+    description: `How ${BRAND_NAME} handles personal information.`,
   },
   {
     path: routePaths.contact,
     title: 'Contact / support',
-    description: 'Contact Vana Power Mart for support.',
+    description: `Contact ${BRAND_NAME} for support.`,
   },
 ]

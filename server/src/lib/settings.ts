@@ -1,5 +1,6 @@
 import { Prisma } from "../generated/prisma/client.js";
 import { prisma } from "./prisma.js";
+import { BRAND_NAME } from "./brand.js";
 
 // Store-wide settings editable in Admin → Settings.
 // Values are stored as JSON rows in the Setting table; anything not saved
@@ -26,7 +27,7 @@ export interface StoreSettings {
 }
 
 export const DEFAULT_SETTINGS: StoreSettings = {
-  storeName: "Vana Power Mart",
+  storeName: BRAND_NAME,
   storePhone: "",
   staffAlertPhones: [],
   freeDeliveryThreshold: null,

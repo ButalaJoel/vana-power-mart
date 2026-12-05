@@ -17,16 +17,16 @@ export function CategorySection() {
   if (!loading && categories.length === 0) return null
 
   return (
-    <section className="bg-white px-4 py-12 sm:px-6 lg:px-10">
-      <div className="mx-auto max-w-[1440px]">
+    <section className="rounded-lg bg-white p-4 lg:hidden">
+      <div>
         
-        <div className="mb-6 flex items-center justify-between">
+        <div className="mb-4 flex items-center justify-between">
           <div>
             <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[var(--vana-green)]">
               Shop by category
             </p>
 
-            <h2 className="mt-2 text-2xl font-bold text-[var(--vana-text)] sm:text-3xl">
+            <h2 className="mt-1 text-lg font-bold text-[var(--vana-text)]">
               Find what you need
             </h2>
           </div>
@@ -39,7 +39,7 @@ export function CategorySection() {
           </Link>
         </div>
 
-        <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+        <div className="grid grid-cols-3 gap-2 sm:grid-cols-4">
           {loading &&
             Array.from({ length: 5 }).map((_, index) => (
               <div

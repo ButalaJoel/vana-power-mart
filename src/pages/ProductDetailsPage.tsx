@@ -9,6 +9,7 @@ import { useStore } from '../context/StoreContext'
 import { Heart } from 'lucide-react'
 import { SaleCountdown } from '../components/store/SaleCountdown'
 import { ProductReviews, Stars } from '../components/store/ProductReviews'
+import { BRAND_NAME } from '../config/brand'
 
 export function ProductDetailsPage() {
   const { productId } = useParams()
@@ -26,7 +27,7 @@ export function ProductDetailsPage() {
   usePageTitle(
     product?.name ?? (loading ? 'Loading product' : 'Product not found'),
     product
-      ? `${product.name}${product.description ? ` - ${product.description}` : ''}. Buy online at Vana Power Mart with delivery across Uganda.`
+      ? `${product.name}${product.description ? ` - ${product.description}` : ''}. Buy online at ${BRAND_NAME} with delivery across Uganda.`
       : undefined,
   )
 
@@ -165,7 +166,7 @@ export function ProductDetailsPage() {
             {/* Product information */}
             <div className="flex min-w-0 flex-col">
               <p className="text-xs font-semibold uppercase tracking-wider text-[var(--vana-green)]">
-                {product.brand ?? 'Vana Power Mart'}
+                {product.brand ?? BRAND_NAME}
               </p>
 
               <div className="mt-2 flex items-start justify-between gap-3">
@@ -339,7 +340,7 @@ export function ProductDetailsPage() {
                 </h3>
 
                 <p className="mt-1 leading-6 text-gray-600">
-                  Contact Vana Power Mart to confirm product availability
+                  Contact {BRAND_NAME} to confirm product availability
                   and delivery arrangements.
                 </p>
               </div>

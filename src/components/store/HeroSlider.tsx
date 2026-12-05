@@ -36,7 +36,7 @@ const heroSlides: HeroSlide[] = [
 
 const SLIDE_DURATION = 5000
 
-export function HeroSlider() {
+export function HeroSlider({ compact = false }: { compact?: boolean }) {
   const [currentSlide, setCurrentSlide] = useState(0)
   const [isPaused, setIsPaused] = useState(false)
 
@@ -68,7 +68,7 @@ export function HeroSlider() {
   return (
     <section
       aria-label="Featured products"
-      className="relative isolate min-h-[520px] overflow-hidden bg-[var(--vana-green-dark)] sm:min-h-[560px] lg:min-h-[610px]"
+      className={`relative isolate overflow-hidden bg-[var(--vana-green-dark)] ${compact ? 'h-full min-h-[300px] sm:min-h-[360px]' : 'min-h-[520px] sm:min-h-[560px] lg:min-h-[610px]'}`}
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -91,17 +91,17 @@ export function HeroSlider() {
       />
 
       {/* Content */}
-      <div className="mx-auto flex min-h-[520px] w-full max-w-[1440px] items-center px-6 py-16 sm:min-h-[560px] sm:px-10 lg:min-h-[610px] lg:px-20 lg:py-24">
+      <div className={compact ? 'flex h-full min-h-[300px] w-full items-center px-14 py-10 sm:min-h-[360px] sm:px-16' : 'mx-auto flex min-h-[520px] w-full max-w-[1440px] items-center px-6 py-16 sm:min-h-[560px] sm:px-10 lg:min-h-[610px] lg:px-20 lg:py-24'}>
         <div className="max-w-[650px] text-white">
           <p className="mb-5 text-[11px] font-medium uppercase tracking-[0.16em] text-white/90 sm:text-xs">
             {slide.eyebrow}
           </p>
 
-          <h1 className="max-w-[620px] text-4xl font-semibold leading-[1.05] tracking-[-0.025em] sm:text-5xl lg:text-[58px]">
+          <h1 className={`max-w-[620px] font-semibold leading-[1.05] tracking-[-0.025em] ${compact ? 'text-3xl sm:text-4xl lg:text-[44px]' : 'text-4xl sm:text-5xl lg:text-[58px]'}`}>
             {slide.title}
           </h1>
 
-          <p className="mt-6 max-w-xl text-[15px] leading-7 text-white/85 sm:text-base lg:text-[17px]">
+          <p className={`max-w-xl leading-7 text-white/85 ${compact ? 'mt-4 text-sm sm:text-[15px]' : 'mt-6 text-[15px] sm:text-base lg:text-[17px]'}`}>
             {slide.description}
           </p>
 
@@ -128,7 +128,7 @@ export function HeroSlider() {
         type="button"
         aria-label="Previous slide"
         onClick={goToPreviousSlide}
-        className="absolute left-5 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-[var(--vana-green-dark)] shadow-sm transition-all duration-200 hover:scale-105 hover:bg-white sm:left-6"
+        className={`absolute top-1/2 flex -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-[var(--vana-green-dark)] shadow-sm transition-all duration-200 hover:scale-105 hover:bg-white ${compact ? 'left-2 h-9 w-9' : 'left-5 h-11 w-11 sm:left-6'}`}
       >
         <ChevronLeft size={21} strokeWidth={2} />
       </button>
@@ -138,7 +138,7 @@ export function HeroSlider() {
         type="button"
         aria-label="Next slide"
         onClick={goToNextSlide}
-        className="absolute right-5 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-[var(--vana-green-dark)] shadow-sm transition-all duration-200 hover:scale-105 hover:bg-white sm:right-6"
+        className={`absolute top-1/2 flex -translate-y-1/2 items-center justify-center rounded-full bg-white/90 text-[var(--vana-green-dark)] shadow-sm transition-all duration-200 hover:scale-105 hover:bg-white ${compact ? 'right-2 h-9 w-9' : 'right-5 h-11 w-11 sm:right-6'}`}
       >
         <ChevronRight size={21} strokeWidth={2} />
       </button>

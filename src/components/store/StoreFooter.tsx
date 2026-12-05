@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { routePaths } from '../../lib/routePaths'
 import { useCategories } from '../../context/CategoryContext'
 import { useStore } from '../../context/StoreContext'
+import { BRAND_NAME } from '../../config/brand'
 
 const customerLinks = [
   { label: 'My account', to: routePaths.account },
@@ -29,7 +30,7 @@ export function StoreFooter() {
               to={routePaths.home}
               className="text-xl font-semibold tracking-tight"
             >
-              Vana Power Mart
+              {BRAND_NAME}
             </Link>
 
             <p className="mt-4 max-w-sm text-sm leading-6 text-white/70">
@@ -104,7 +105,7 @@ export function StoreFooter() {
         <div className="mt-12 border-t border-white/10 pt-6">
           <div className="flex flex-col gap-3 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
             <p>
-              © {new Date().getFullYear()} Vana Power Mart. All rights reserved.
+              © {new Date().getFullYear()} {BRAND_NAME}. All rights reserved.
             </p>
 
             <div className="flex gap-4">

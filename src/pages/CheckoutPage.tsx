@@ -7,6 +7,7 @@ import { apiRequest, formatUGX, newIdempotencyKey } from '../lib/api'
 import { usePageTitle } from '../hooks/usePageTitle'
 import { routePaths } from '../lib/routePaths'
 import { trackBeginCheckout } from '../lib/analytics'
+import { BRAND_NAME } from '../config/brand'
 
 type DeliveryMethod = 'delivery' | 'collection'
 type PaymentMethod = 'cash-on-delivery' | 'mobile-money' | 'bank-transfer'
@@ -384,7 +385,7 @@ export function CheckoutPage() {
                 <div className="grid gap-3 sm:grid-cols-2">
                   {([
                     ['delivery', 'Delivery', 'Delivered to your door.'],
-                    ['collection', 'Collection', config?.collectionAddress ? `Collect from ${config.collectionAddress}.` : 'Collect from Vana Power Mart.'],
+                    ['collection', 'Collection', config?.collectionAddress ? `Collect from ${config.collectionAddress}.` : `Collect from ${BRAND_NAME}.`],
                   ] as const).map(([value, title, description]) => (
                     <label
                       key={value}

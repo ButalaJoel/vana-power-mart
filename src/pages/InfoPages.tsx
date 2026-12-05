@@ -4,6 +4,7 @@ import { MapPin, MessageCircle, Phone, Search, Truck } from 'lucide-react'
 import { usePageTitle } from '../hooks/usePageTitle'
 import { useStore } from '../context/StoreContext'
 import { SearchBar } from '../components/store/SearchBar'
+import { BRAND_NAME } from '../config/brand'
 
 const LAST_UPDATED = '8 November 2026'
 
@@ -12,7 +13,7 @@ function useContactDetails() {
   const phone = config?.storePhone?.trim() || ''
   const whatsapp = phone.replace(/\D/g, '').replace(/^0/, '256')
   return {
-    storeName: config?.storeName || 'Vana Power Mart',
+    storeName: config?.storeName || BRAND_NAME,
     phone,
     whatsapp,
     address: config?.collectionAddress?.trim() || '',
@@ -45,7 +46,7 @@ function ContactLine() {
 }
 
 export function PrivacyPage() {
-  usePageTitle('Privacy policy', 'How Vana Power Mart collects, uses and protects your personal information.')
+  usePageTitle('Privacy policy', `How ${BRAND_NAME} collects, uses and protects your personal information.`)
   const { storeName } = useContactDetails()
 
   return (
@@ -128,7 +129,7 @@ export function PrivacyPage() {
 }
 
 export function TermsPage() {
-  usePageTitle('Terms and conditions', 'The terms for ordering, paying, delivery and returns at Vana Power Mart.')
+  usePageTitle('Terms and conditions', `The terms for ordering, paying, delivery and returns at ${BRAND_NAME}.`)
   const { storeName, returnDays } = useContactDetails()
 
   return (
@@ -188,7 +189,7 @@ export function TermsPage() {
 }
 
 export function ContactPage() {
-  usePageTitle('Contact us', 'Call, WhatsApp or visit Vana Power Mart for help with orders, delivery and returns.')
+  usePageTitle('Contact us', `Call, WhatsApp or visit ${BRAND_NAME} for help with orders, delivery and returns.`)
   const { phone, whatsapp, address } = useContactDetails()
 
   const cards = [

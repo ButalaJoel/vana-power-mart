@@ -9,6 +9,7 @@ import { prisma } from "./lib/prisma.js";
 // Import the central API router.
 // This router registers authentication, products and uploads.
 import apiRoutes from "./routes/index.js";
+import { BRAND_NAME } from "./lib/brand.js";
 
 // Create the Express application used by our API.
 const app = express();
@@ -74,7 +75,7 @@ app.use("/api", apiRoutes);
 app.get("/api/health", (_req, res) => {
   res.status(200).json({
     success: true,
-    message: "Vana Power Mart API is running.",
+    message: `${BRAND_NAME} API is running.`,
   });
 });
 

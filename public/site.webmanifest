@@ -1,6 +1,6 @@
 {
-  "name": "Vana Power Mart",
-  "short_name": "Vana Mart",
+  "name": "DigiMart",
+  "short_name": "DigiMart",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",

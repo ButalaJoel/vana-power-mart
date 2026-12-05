@@ -1,8 +1,9 @@
 import { useEffect } from 'react'
+import { BRAND_NAME } from '../config/brand'
 
-const SITE_NAME = 'Vana Power Mart'
+const SITE_NAME = BRAND_NAME
 export const DEFAULT_DESCRIPTION =
-  'Shop fridges, freezers, washing machines, kitchen appliances, furniture and electronics online at Vana Power Mart. Delivery across Uganda. Pay on delivery or with mobile money.'
+  `Shop fridges, freezers, washing machines, kitchen appliances, furniture and electronics online at ${BRAND_NAME}. Delivery across Uganda. Pay on delivery or with mobile money.`
 
 function setMeta(attribute: 'name' | 'property', key: string, content: string) {
   let tag = document.head.querySelector<HTMLMetaElement>(`meta[${attribute}="${key}"]`)

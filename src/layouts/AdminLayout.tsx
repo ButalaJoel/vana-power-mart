@@ -26,6 +26,7 @@ import {
   setAdminToken,
 } from '../lib/api'
 import { AdminLoginPage, type AdminProfile } from '../pages/admin/AdminLoginPage'
+import { BRAND_NAME } from '../config/brand'
 
 // Keep all sidebar links in one place so desktop and mobile stay consistent.
 const navigation = [
@@ -127,7 +128,7 @@ export function AdminLayout() {
         <aside className="hidden w-[250px] shrink-0 flex-col bg-[#064E32] text-white lg:flex">
           <div className="border-b border-white/15 px-6 py-6">
             <h1 className="text-xl font-bold tracking-tight">
-              Vana Power Mart
+              {BRAND_NAME}
             </h1>
             <p className="mt-1 text-sm text-white/70">Administration</p>
           </div>
@@ -173,7 +174,7 @@ export function AdminLayout() {
               Log out
             </button>
             <p className="mt-3 px-2 text-xs text-white/60">
-              Vana Power Mart · Admin
+              {BRAND_NAME} · Admin
             </p>
           </div>
         </aside>
@@ -200,7 +201,7 @@ export function AdminLayout() {
         >
           <div className="flex items-start justify-between border-b border-white/15 px-5 py-5">
             <div>
-              <h2 className="text-lg font-bold">Vana Power Mart</h2>
+              <h2 className="text-lg font-bold">{BRAND_NAME}</h2>
               <p className="mt-1 text-sm text-white/70">Administration</p>
             </div>
 
@@ -332,7 +333,7 @@ export function AdminLayout() {
             {/* Breadcrumb updates to reflect the current admin section. */}
             <div className="px-4 pb-3 sm:px-5 lg:px-8">
               <p className="truncate text-xs text-[#64756A]">
-                Vana Power Mart / Management
+                {BRAND_NAME} / Management
                 {location.pathname !== '/admin' &&
                   ` / ${
                     navigation.find((item) =>

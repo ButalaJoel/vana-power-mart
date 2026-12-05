@@ -4,6 +4,7 @@ import { useProducts } from '../../context/ProductContext'
 import { useCart } from '../../context/CartContext'
 import { formatUGX } from '../../lib/api'
 import { SaleCountdown } from './SaleCountdown'
+import { FALLBACK_IMAGE, showFallbackImage } from '../../lib/images'
 
 // Home page row of products with a running flash sale. Hidden when none.
 export function FlashSales() {
@@ -18,8 +19,8 @@ export function FlashSales() {
   const soonest = onSale.find((product) => product.saleEndsAt)?.saleEndsAt
 
   return (
-    <section className="mx-auto w-full max-w-[1440px] px-4 py-8 sm:px-6 lg:px-10">
-      <div className="overflow-hidden rounded-2xl border border-[#f2d7c6] bg-white">
+    <section>
+      <div className="overflow-hidden rounded-lg bg-white">
         <div className="flex flex-wrap items-center justify-between gap-3 bg-[#c2410c] px-5 py-3 text-white">
           <h2 className="flex items-center gap-2 text-lg font-bold">
             <Zap size={20} fill="currentColor" /> Flash sales
@@ -32,7 +33,7 @@ export function FlashSales() {
             return (
               <li key={product.id} className="w-44 shrink-0 snap-start sm:w-52">
                 <Link to={`/products/${product.slug}`} className="relative block aspect-square overflow-hidden rounded-xl bg-[#f6f7f6]">
-                  {product.images[0] && <img src={product.images[0]} alt={product.name} loading="lazy" className="h-full w-full object-contain p-3" />}
+                  <img src={product.images[0] || FALLBACK_IMAGE} alt={product.name} loading="lazy" onError={showFallbackImage} className="h-full w-full object-contain p-3" />
                   {off > 0 && (
                     <span className="absolute left-2 top-2 rounded-md bg-[#c2410c] px-2 py-0.5 text-xs font-bold text-white">−{off}%</span>
                   )}

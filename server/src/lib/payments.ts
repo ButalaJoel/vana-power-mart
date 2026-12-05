@@ -3,6 +3,7 @@ import { Prisma } from "../generated/prisma/client.js";
 import { ValidationError } from "./validation.js";
 import { prisma } from "./prisma.js";
 import { notifyOrder } from "./notify.js";
+import { BRAND_NAME } from "./brand.js";
 
 // ---------------------------------------------------------------------------
 // Mobile money payments
@@ -241,7 +242,7 @@ export async function startMobileMoneyPayment(orderId: string, phone: string) {
       currency: order.currency,
       phone,
       network: detectNetwork(phone),
-      description: `Vana Power Mart order ${order.orderNumber}`,
+      description: `${BRAND_NAME} order ${order.orderNumber}`,
     });
     return applyPaymentResult(payment.id, result);
   } catch (error) {

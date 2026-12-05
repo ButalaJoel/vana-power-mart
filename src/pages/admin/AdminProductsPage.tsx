@@ -16,6 +16,7 @@ import {
 import { ProductForm } from "./ProductForm";
 import { apiRequest } from '../../lib/api'
 import type { ApiProduct, Category } from '../../types/catalog'
+import { BRAND_NAME } from '../../config/brand'
 
 const PAGE_SIZE = 10
 
@@ -189,7 +190,7 @@ export function AdminProductsPage() {
             <p className="mt-2 text-sm text-[#64756A]">
               {editingProduct
                 ? 'Update product information in your catalogue.'
-                : 'Add a product to your Vana Power Mart catalogue.'}
+                : `Add a product to your ${BRAND_NAME} catalogue.`}
             </p>
           </div>
 
@@ -233,7 +234,7 @@ export function AdminProductsPage() {
             Products
           </h1>
           <p className="mt-2 text-sm text-[#64756A]">
-            Manage your Vana Power Mart product catalogue.
+            Manage your {BRAND_NAME} product catalogue.
           </p>
         </div>
 

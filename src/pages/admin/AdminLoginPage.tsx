@@ -3,6 +3,7 @@ import { Link } from 'react-router-dom'
 import { LockKeyhole } from 'lucide-react'
 import { apiRequest, setAdminToken } from '../../lib/api'
 import { usePageTitle } from '../../hooks/usePageTitle'
+import { BRAND_NAME } from '../../config/brand'
 
 export interface AdminProfile {
   id: string
@@ -55,7 +56,7 @@ export function AdminLoginPage({
     <main className="flex min-h-screen items-center justify-center bg-[#F5F8F6] px-4 py-10">
       <div className="w-full max-w-sm">
         <div className="mb-6 text-center">
-          <p className="text-2xl font-extrabold text-[#064E32]">Vana Power Mart</p>
+          <p className="text-2xl font-extrabold text-[#064E32]">{BRAND_NAME}</p>
           <p className="mt-1 text-sm text-[#64756A]">Administration</p>
         </div>
 

@@ -4,6 +4,7 @@ import { API_URL, apiRequest, formatDateTime, formatUGX, getAdminToken, statusLa
 import { Badge, ErrorNote, inputClass, primaryButton, secondaryButton } from '../../components/admin/ui'
 import type { Supplier } from './AdminSuppliersPage'
 import { ORDER_STATUSES, PAYMENT_STATUSES, StatusBadge, type AdminOrder, type AdminOrderItem } from './AdminOrdersPage'
+import { BRAND_NAME } from '../../config/brand'
 
 const PROCUREMENT_STATUSES = ['PENDING', 'REQUESTED', 'CONFIRMED', 'UNAVAILABLE', 'COLLECTED', 'SUPPLIER_DISPATCHED', 'RECEIVED']
 const PROCUREMENT_HELP: Record<string, string> = {
@@ -519,7 +520,7 @@ function DocumentsSection({ order }: { order: AdminOrder }) {
         { auth: true },
       )
       const link = type === 'invoice' ? links.data.invoice : links.data.deliveryNote
-      const message = `Hello, here is your ${DOC_LABELS[type].toLowerCase()} for order ${order.orderNumber} from Vana Power Mart: ${link}`
+      const message = `Hello, here is your ${DOC_LABELS[type].toLowerCase()} for order ${order.orderNumber} from ${BRAND_NAME}: ${link}`
       window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank')
     })
 

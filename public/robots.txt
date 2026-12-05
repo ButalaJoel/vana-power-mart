@@ -1,4 +1,4 @@
-# Vana Power Mart
+# DigiMart
 User-agent: *
 Allow: /
 Disallow: /admin

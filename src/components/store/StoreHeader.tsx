@@ -4,6 +4,7 @@ import { AccountActions } from './AccountActions'
 import { SearchBar } from './SearchBar'
 import { routePaths } from '../../lib/routePaths'
 import { useCart } from '../../context/CartContext'
+import { BRAND_NAME } from '../../config/brand'
 
 export function StoreHeader() {
   const { itemCount } = useCart()
@@ -12,11 +13,11 @@ export function StoreHeader() {
     <header className="border-b border-[var(--vana-border)] bg-white">
       <div className="mx-auto grid w-full max-w-[1440px] grid-cols-[minmax(0,1fr)_auto] items-center gap-x-4 gap-y-4 px-4 py-4 sm:px-6 lg:grid-cols-[210px_minmax(280px,1fr)_auto] lg:gap-x-8 lg:px-10 lg:py-5">
         <Link
-          aria-label="Vana Power Mart home"
+          aria-label={`${BRAND_NAME} home`}
           className="whitespace-nowrap text-[19px] font-extrabold leading-none text-[var(--vana-green)] sm:text-[21px]"
           to={routePaths.home}
         >
-          Vana Power Mart
+          {BRAND_NAME}
         </Link>
 
         <div className="col-span-2 row-start-2 lg:col-span-1 lg:col-start-2 lg:row-start-1">

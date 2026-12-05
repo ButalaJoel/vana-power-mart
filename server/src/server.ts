@@ -1,6 +1,7 @@
 import 'dotenv/config'
 // Import the Express application using the ESM-compatible file extension.
 import app from './app.js'
+import { BRAND_NAME } from './lib/brand.js'
 
 // Refuse to start a live shop with settings that would put money or
 // accounts at risk. Only applies when NODE_ENV=production.
@@ -35,5 +36,5 @@ const PORT = Number(process.env.PORT) || 4000
 
 // Start listening for incoming API requests.
 app.listen(PORT, () => {
-  console.log(`Vana Power Mart API running at http://localhost:${PORT}`)
+  console.log(`${BRAND_NAME} API running at http://localhost:${PORT}`)
 })
