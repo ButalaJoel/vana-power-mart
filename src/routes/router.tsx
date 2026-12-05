@@ -33,6 +33,7 @@ const AdminDeliveryPage = lazy(() => import('../pages/admin/AdminDeliveryPage').
 const AdminPromotionsPage = lazy(() => import('../pages/admin/AdminPromotionsPage').then((m) => ({ default: m.AdminPromotionsPage })))
 const AdminReturnsPage = lazy(() => import('../pages/admin/AdminReturnsPage').then((m) => ({ default: m.AdminReturnsPage })))
 const AdminCustomersPage = lazy(() => import('../pages/admin/AdminCustomersPage').then((m) => ({ default: m.AdminCustomersPage })))
+const AdminCatalogImportPage = lazy(() => import('../pages/admin/AdminCatalogImportPage').then((m) => ({ default: m.AdminCatalogImportPage })))
 const AdminSettingsPage = lazy(() => import('../pages/admin/AdminSettingsPage').then((m) => ({ default: m.AdminSettingsPage })))
 
 function admin(Page: ComponentType) {
@@ -100,6 +101,7 @@ export const router = createBrowserRouter([
         path: 'orders',
         element: admin(AdminOrdersPage),
       },
+      { path: 'catalog-import', element: admin(AdminCatalogImportPage) },
       { path: 'inventory', element: admin(AdminInventoryPage) },
       { path: 'suppliers', element: admin(AdminSuppliersPage) },
       { path: 'delivery', element: admin(AdminDeliveryPage) },

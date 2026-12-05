@@ -14,6 +14,7 @@ import storeRoutes from "./store.js";
 import customerRoutes from "./customers.js";
 import returnRoutes from "./returns.js";
 import reviewRoutes from "./reviews.js";
+import catalogRoutes from "./catalog.js";
 
 // Create the central API router.
 const router = Router();
@@ -50,6 +51,9 @@ router.use("/returns", returnRoutes);
 
 // Product reviews.
 router.use("/reviews", reviewRoutes);
+
+// Bulk catalogue import (admin).
+router.use("/catalog", catalogRoutes);
 
 // Image upload endpoints.
 router.use("/uploads", uploadRoutes);
