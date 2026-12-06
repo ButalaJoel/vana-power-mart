@@ -2203,5 +2203,1614 @@
     "images": [
       "/products/electronics/roch-55-4k-tv/main.jpg"
     ]
+  },
+  {
+    "sku": "DP-3835A",
+    "name": "DP Light DP-3835A Rechargeable Mosquito Racket",
+    "category": "home-garden",
+    "price": 35000,
+    "description": "A rechargeable electric mosquito swatter from DP Light. Swing it at mosquitoes, flies and other insects and the charged mesh zaps them instantly: no sprays or smoke. Charge it from the wall socket with the built-in plug and keep it ready at night.",
+    "specifications": {
+      "Brand": "DP Light",
+      "Model": "DP-3835A",
+      "Type": "Rechargeable mosquito racket",
+      "Charging": "Built-in mains plug",
+      "Features": "Three-layer safety mesh, on/off button"
+    },
+    "images": [
+      "/products/home-garden/dplight-dp-3835a-mosquito-racket/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-PHILIPS-DRY-IRON",
+    "name": "Philips Classic Dry Iron",
+    "category": "home-garden",
+    "price": 65000,
+    "description": "A classic Philips dry iron with a polished soleplate, temperature dial for different fabrics and a heat indicator light. Simple, strong and long-lasting: a favourite in Ugandan homes for crisp shirts and school uniforms.",
+    "specifications": {
+      "Brand": "Philips",
+      "Type": "Dry iron",
+      "Features": "Temperature dial for fabric types, heat indicator light, polished soleplate"
+    },
+    "images": [
+      "/products/home-garden/philips-dry-iron/main.jpg"
+    ]
+  },
+  {
+    "sku": "PTL-05A",
+    "name": "PTL PTL-05A Dry Iron 1200W",
+    "category": "home-garden",
+    "price": 40000,
+    "description": "An affordable, dependable 1200W dry iron from PTL with a deluxe metal cover, big thermostatic pilot lamp and 6 temperature settings for all fabrics. The heat-resistant cotton cord and cord protector make it safe for everyday use. UNBS certified.",
+    "specifications": {
+      "Brand": "PTL",
+      "Model": "PTL-05A",
+      "Type": "Dry iron",
+      "Power": "1200W, AC 220V 50Hz",
+      "Temperature Settings": "6",
+      "Features": "Deluxe metal cover, thermostatic pilot lamp, heat-resistant cotton cord, cord protector",
+      "Certification": "UNBS"
+    },
+    "images": [
+      "/products/home-garden/ptl-05a-dry-iron/main.jpg",
+      "/products/home-garden/ptl-05a-dry-iron/2.jpg",
+      "/products/home-garden/ptl-05a-dry-iron/3.jpg"
+    ]
+  },
+  {
+    "sku": "KINGSTAR-1792",
+    "name": "King Star 1792 Dry Iron",
+    "category": "home-garden",
+    "price": 45000,
+    "description": "A King Star dry iron with easy-sliding soleplate that protects your fabrics, accurate temperature control, a heat indicator and an overheat safety circuit. The 360° swivel cord lets you iron from any side without tangling.",
+    "specifications": {
+      "Brand": "King Star",
+      "Model": "1792",
+      "Type": "Dry iron",
+      "Power": "950–1100W, 220–240V 50–60Hz",
+      "Features": "Accurate temperature control, overheat protection, heat indicator, 360° swivel cord",
+      "Certification": "CE, RoHS"
+    },
+    "images": [
+      "/products/home-garden/king-star-1792-dry-iron/main.jpg",
+      "/products/home-garden/king-star-1792-dry-iron/2.jpg"
+    ]
+  },
+  {
+    "sku": "DM-EP-LARGE-TABLE-FAN",
+    "name": "Easy Power Large Rechargeable Solar Table Fan",
+    "category": "electronics",
+    "price": 160000,
+    "description": "A large rechargeable table fan from Easy Power with five wide blades, a round base and a built-in battery, so it keeps cooling during power cuts. Charge it from mains electricity or a solar panel. The control panel on the base has speed, timer and light buttons, and a USB port to charge your phone.",
+    "specifications": {
+      "Brand": "Easy Power",
+      "Type": "Rechargeable table fan (large)",
+      "Blades": "5",
+      "Power": "AC/DC, solar-panel compatible",
+      "Features": "Built-in battery, night light, timer, USB phone charging, metal grill"
+    },
+    "images": [
+      "/products/electronics/easy-power-large-table-fan/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-HISENSE-32-SMART",
+    "name": "Hisense 32\" Smart TV",
+    "category": "electronics",
+    "price": 480000,
+    "description": "A 32-inch Hisense smart LED TV. Connect to Wi-Fi and stream YouTube and other apps right on the TV. Comes with Hisense’s trusted quality and warranty.",
+    "specifications": {
+      "Brand": "Hisense",
+      "Screen Size": "32 inch",
+      "Type": "Smart LED TV"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-HISENSE-32-DIGITAL",
+    "name": "Hisense 32\" Digital TV",
+    "category": "electronics",
+    "price": 350000,
+    "description": "A 32-inch Hisense LED TV. It has a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Comes with Hisense’s trusted quality and warranty.",
+    "specifications": {
+      "Brand": "Hisense",
+      "Screen Size": "32 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-HISENSE-43-DIGITAL",
+    "name": "Hisense 43\" Digital TV",
+    "category": "electronics",
+    "price": 790000,
+    "description": "A 43-inch Hisense LED TV. It has a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Comes with Hisense’s trusted quality and warranty.",
+    "specifications": {
+      "Brand": "Hisense",
+      "Screen Size": "43 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-HISENSE-50",
+    "name": "Hisense 50\" 4K Smart TV",
+    "category": "electronics",
+    "price": 1100000,
+    "description": "A 50-inch Hisense smart LED TV. Stream YouTube, Netflix and more over Wi-Fi, and enjoy sharp, colourful pictures in 4K Ultra HD. Comes with Hisense’s trusted quality and warranty.",
+    "specifications": {
+      "Brand": "Hisense",
+      "Screen Size": "50 inch",
+      "Type": "4K Smart LED TV",
+      "Resolution": "4K Ultra HD"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-HISENSE-55-A6",
+    "name": "Hisense 55\" A6 4K Smart TV",
+    "category": "electronics",
+    "price": 1400000,
+    "description": "A 55-inch Hisense smart LED TV. Stream YouTube, Netflix and more over Wi-Fi, and enjoy sharp, colourful pictures in 4K Ultra HD. Comes with Hisense’s trusted quality and warranty.",
+    "specifications": {
+      "Brand": "Hisense",
+      "Screen Size": "55 inch",
+      "Type": "A6 4K Smart LED TV",
+      "Series": "A6",
+      "Resolution": "4K Ultra HD"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-HISENSE-65-A6",
+    "name": "Hisense 65\" A6 4K Smart TV",
+    "category": "electronics",
+    "price": 2150000,
+    "description": "A 65-inch Hisense smart LED TV. Stream YouTube, Netflix and more over Wi-Fi, and enjoy sharp, colourful pictures in 4K Ultra HD. Comes with Hisense’s trusted quality and warranty.",
+    "specifications": {
+      "Brand": "Hisense",
+      "Screen Size": "65 inch",
+      "Type": "A6 4K Smart LED TV",
+      "Series": "A6",
+      "Resolution": "4K Ultra HD"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-HISENSE-75",
+    "name": "Hisense 75\" 4K Smart TV",
+    "category": "electronics",
+    "price": 2970000,
+    "description": "A 75-inch Hisense smart LED TV. Stream YouTube, Netflix and more over Wi-Fi, and enjoy sharp, colourful pictures in 4K Ultra HD. Comes with Hisense’s trusted quality and warranty.",
+    "specifications": {
+      "Brand": "Hisense",
+      "Screen Size": "75 inch",
+      "Type": "4K Smart LED TV",
+      "Resolution": "4K Ultra HD"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-HISENSE-85",
+    "name": "Hisense 85\" 4K Smart TV",
+    "category": "electronics",
+    "price": 4450000,
+    "description": "A 85-inch Hisense smart LED TV. Stream YouTube, Netflix and more over Wi-Fi, and enjoy sharp, colourful pictures in 4K Ultra HD. Comes with Hisense’s trusted quality and warranty.",
+    "specifications": {
+      "Brand": "Hisense",
+      "Screen Size": "85 inch",
+      "Type": "4K Smart LED TV",
+      "Resolution": "4K Ultra HD"
+    },
+    "images": []
+  },
+  {
+    "sku": "MITECH-15D1",
+    "name": "Mitech 15\" Analog LED TV (15D1)",
+    "category": "electronics",
+    "price": 110000,
+    "description": "An affordable 15\" Mitech LED TV with an analog tuner. Great as a bedroom, kitchen or shop TV, or as a screen for a decoder, DVD player or game console.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "15D1",
+      "Screen Size": "15 inch",
+      "Type": "Analog LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-15D2",
+    "name": "Mitech 15\" Digital LED TV (15D2)",
+    "category": "electronics",
+    "price": 130000,
+    "description": "A 15\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "15D2",
+      "Screen Size": "15 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-17D1",
+    "name": "Mitech 17\" Analog LED TV (17D1)",
+    "category": "electronics",
+    "price": 125000,
+    "description": "An affordable 17\" Mitech LED TV with an analog tuner. Great as a bedroom, kitchen or shop TV, or as a screen for a decoder, DVD player or game console.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "17D1",
+      "Screen Size": "17 inch",
+      "Type": "Analog LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-17D2",
+    "name": "Mitech 17\" Digital LED TV (17D2)",
+    "category": "electronics",
+    "price": 145000,
+    "description": "A 17\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "17D2",
+      "Screen Size": "17 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-19D1",
+    "name": "Mitech 19\" Analog LED TV (19D1)",
+    "category": "electronics",
+    "price": 130000,
+    "description": "An affordable 19\" Mitech LED TV with an analog tuner. Great as a bedroom, kitchen or shop TV, or as a screen for a decoder, DVD player or game console.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "19D1",
+      "Screen Size": "19 inch",
+      "Type": "Analog LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-19D2",
+    "name": "Mitech 19\" Digital LED TV (19D2)",
+    "category": "electronics",
+    "price": 150000,
+    "description": "A 19\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "19D2",
+      "Screen Size": "19 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-19-5D1",
+    "name": "Mitech 19.5\" Analog LED TV (19.5D1)",
+    "category": "electronics",
+    "price": 120000,
+    "description": "An affordable 19.5\" Mitech LED TV with an analog tuner. Great as a bedroom, kitchen or shop TV, or as a screen for a decoder, DVD player or game console.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "19.5D1",
+      "Screen Size": "19.5 inch",
+      "Type": "Analog LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-19-5D2",
+    "name": "Mitech 19.5\" Digital LED TV (19.5D2)",
+    "category": "electronics",
+    "price": 140000,
+    "description": "A 19.5\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "19.5D2",
+      "Screen Size": "19.5 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-19S1",
+    "name": "Mitech 19\" Analog LED TV (19S1)",
+    "category": "electronics",
+    "price": 135000,
+    "description": "An affordable 19\" Mitech LED TV with an analog tuner. Great as a bedroom, kitchen or shop TV, or as a screen for a decoder, DVD player or game console.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "19S1",
+      "Screen Size": "19 inch",
+      "Type": "Analog LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-19S2",
+    "name": "Mitech 19\" Digital LED TV (19S2)",
+    "category": "electronics",
+    "price": 155000,
+    "description": "A 19\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "19S2",
+      "Screen Size": "19 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-21S1",
+    "name": "Mitech 21\" Analog LED TV (21S1)",
+    "category": "electronics",
+    "price": 140000,
+    "description": "An affordable 21\" Mitech LED TV with an analog tuner. Great as a bedroom, kitchen or shop TV, or as a screen for a decoder, DVD player or game console.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "21S1",
+      "Screen Size": "21 inch",
+      "Type": "Analog LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-21S2",
+    "name": "Mitech 21\" Digital LED TV (21S2)",
+    "category": "electronics",
+    "price": 160000,
+    "description": "A 21\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "21S2",
+      "Screen Size": "21 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-22S1",
+    "name": "Mitech 22\" Analog LED TV (22S1)",
+    "category": "electronics",
+    "price": 155000,
+    "description": "An affordable 22\" Mitech LED TV with an analog tuner. Great as a bedroom, kitchen or shop TV, or as a screen for a decoder, DVD player or game console.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "22S1",
+      "Screen Size": "22 inch",
+      "Type": "Analog LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-22S2",
+    "name": "Mitech 22\" Digital LED TV (22S2)",
+    "category": "electronics",
+    "price": 175000,
+    "description": "A 22\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "22S2",
+      "Screen Size": "22 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-24S1",
+    "name": "Mitech 24\" Analog LED TV (24S1)",
+    "category": "electronics",
+    "price": 175000,
+    "description": "An affordable 24\" Mitech LED TV with an analog tuner. Great as a bedroom, kitchen or shop TV, or as a screen for a decoder, DVD player or game console.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "24S1",
+      "Screen Size": "24 inch",
+      "Type": "Analog LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-24S2",
+    "name": "Mitech 24\" Digital LED TV (24S2)",
+    "category": "electronics",
+    "price": 195000,
+    "description": "A 24\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "24S2",
+      "Screen Size": "24 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-24MT236A-AN",
+    "name": "Mitech 24\" Analog LED TV (24MT236A)",
+    "category": "electronics",
+    "price": 195000,
+    "description": "An affordable 24\" Mitech LED TV with an analog tuner. Great as a bedroom, kitchen or shop TV, or as a screen for a decoder, DVD player or game console.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "24MT236A",
+      "Screen Size": "24 inch",
+      "Type": "Analog LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-24MT236A-DG",
+    "name": "Mitech 24\" Digital LED TV (24MT236A)",
+    "category": "electronics",
+    "price": 210000,
+    "description": "A 24\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "24MT236A",
+      "Screen Size": "24 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-MT-32QD",
+    "name": "Mitech 32\" Digital LED TV (MT-32QD)",
+    "category": "electronics",
+    "price": 310000,
+    "description": "A 32\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "MT-32QD",
+      "Screen Size": "32 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-MT-32QS",
+    "name": "Mitech 32\" Smart LED TV (MT-32QS)",
+    "category": "electronics",
+    "price": 410000,
+    "description": "A 32\" Mitech smart LED TV: connect to Wi-Fi and stream YouTube and other apps, or plug in your decoder and devices. Clear HD picture and great sound.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "MT-32QS",
+      "Screen Size": "32 inch",
+      "Type": "Smart LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-MT-40QD",
+    "name": "Mitech 40\" Digital LED TV (MT-40QD)",
+    "category": "electronics",
+    "price": 470000,
+    "description": "A 40\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "MT-40QD",
+      "Screen Size": "40 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-MT-40QS",
+    "name": "Mitech 40\" Smart LED TV (MT-40QS)",
+    "category": "electronics",
+    "price": 550000,
+    "description": "A 40\" Mitech smart LED TV: connect to Wi-Fi and stream YouTube and other apps, or plug in your decoder and devices. Clear HD picture and great sound.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "MT-40QS",
+      "Screen Size": "40 inch",
+      "Type": "Smart LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-MT-43FD",
+    "name": "Mitech 43\" Digital LED TV (MT-43FD)",
+    "category": "electronics",
+    "price": 550000,
+    "description": "A 43\" Mitech LED TV with a built-in digital tuner, so you can watch free-to-air digital channels without a decoder. Clear HD picture and good sound for homes, shops and hostels.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "MT-43FD",
+      "Screen Size": "43 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-MT-43FZ",
+    "name": "Mitech 43\" Smart LED TV (MT-43FZ)",
+    "category": "electronics",
+    "price": 630000,
+    "description": "A 43\" Mitech smart LED TV: connect to Wi-Fi and stream YouTube and other apps, or plug in your decoder and devices. Clear HD picture and great sound.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "MT-43FZ",
+      "Screen Size": "43 inch",
+      "Type": "Smart LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "MITECH-CTC-55S",
+    "name": "Mitech 55\" Smart LED TV (CTC-55S)",
+    "category": "electronics",
+    "price": 1150000,
+    "description": "A 55\" Mitech smart LED TV: connect to Wi-Fi and stream YouTube and other apps, or plug in your decoder and devices. Clear HD picture and great sound.",
+    "specifications": {
+      "Brand": "Mitech",
+      "Model": "CTC-55S",
+      "Screen Size": "55 inch",
+      "Type": "Smart LED TV"
+    },
+    "images": [
+      "/products/electronics/mitech-tv/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-GT-TEFAL-DRY-IRON",
+    "name": "Tefal Dry Iron",
+    "category": "home-garden",
+    "price": 60000,
+    "description": "A dependable Tefal dry iron with a smooth soleplate and temperature control for crisp, wrinkle-free clothes.",
+    "specifications": {
+      "Brand": "Tefal",
+      "Type": "Dry iron"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-PANASONIC-STEAM-IRON",
+    "name": "Panasonic Steam Iron",
+    "category": "home-garden",
+    "price": 120000,
+    "description": "A Panasonic steam iron that uses steam to remove stubborn creases quickly from shirts, suits and bedding.",
+    "specifications": {
+      "Brand": "Panasonic",
+      "Type": "Steam iron"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-TEFAL-STEAM-IRON",
+    "name": "Tefal Steam Iron",
+    "category": "home-garden",
+    "price": 110000,
+    "description": "A Tefal steam iron with a smooth-gliding soleplate and steam for fast, easy ironing of all fabrics.",
+    "specifications": {
+      "Brand": "Tefal",
+      "Type": "Steam iron"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-HISENSE-STEAM-IRON",
+    "name": "Hisense Steam Iron",
+    "category": "home-garden",
+    "price": 55000,
+    "description": "An affordable Hisense steam iron for everyday ironing, with steam to press creases out faster.",
+    "specifications": {
+      "Brand": "Hisense",
+      "Type": "Steam iron"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-FAN-HEAVY",
+    "name": "Golden Tech Heavy-Duty Fan",
+    "category": "electronics",
+    "price": 80000,
+    "description": "A strong, heavy-duty electric fan from Golden Tech for homes, shops and offices.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Type": "Heavy-duty fan"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-FAN-WALL",
+    "name": "Golden Tech Wall Fan with Remote",
+    "category": "electronics",
+    "price": 110000,
+    "description": "A Golden Tech wall-mounted fan with a remote control: saves floor space and cools the whole room.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Type": "Wall fan",
+      "Features": "Remote control"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-TV-17-ANALOG",
+    "name": "Golden Tech 17\" Analog LED TV",
+    "category": "electronics",
+    "price": 120000,
+    "description": "An affordable 17-inch Golden Tech LED TV with an analog tuner, ideal for bedrooms, kitchens and shops.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Screen Size": "17 inch",
+      "Type": "Analog LED TV"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-TV-17-DIGITAL",
+    "name": "Golden Tech 17\" Digital LED TV",
+    "category": "electronics",
+    "price": 140000,
+    "description": "A 17-inch Golden Tech LED TV with a built-in digital tuner for free-to-air channels.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Screen Size": "17 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-TV-21-DIGITAL",
+    "name": "Golden Tech 21\" Digital LED TV",
+    "category": "electronics",
+    "price": 145000,
+    "description": "A 21-inch Golden Tech LED TV with a built-in digital tuner for free-to-air channels.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Screen Size": "21 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-TV-32-DIGITAL",
+    "name": "Golden Tech 32\" Digital LED TV",
+    "category": "electronics",
+    "price": 290000,
+    "description": "A 32-inch Golden Tech LED TV with a built-in digital tuner: watch free-to-air channels without a decoder.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Screen Size": "32 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-TV-43-DIGITAL",
+    "name": "Golden Tech 43\" Digital LED TV",
+    "category": "electronics",
+    "price": 500000,
+    "description": "A big 43-inch Golden Tech LED TV with a built-in digital tuner for free-to-air channels.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Screen Size": "43 inch",
+      "Type": "Digital LED TV"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-TV-43-SMART",
+    "name": "Golden Tech 43\" Smart LED TV",
+    "category": "electronics",
+    "price": 620000,
+    "description": "A 43-inch Golden Tech smart TV: connect to Wi-Fi and stream YouTube and other apps.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Screen Size": "43 inch",
+      "Type": "Smart LED TV"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-PANASONIC-BLENDER",
+    "name": "Panasonic 3-in-1 Blender",
+    "category": "kitchen-appliances",
+    "price": 200000,
+    "description": "A Panasonic 3-in-1 blender for smoothies, juices, soups and grinding: three jobs in one machine.",
+    "specifications": {
+      "Brand": "Panasonic",
+      "Type": "3-in-1 blender"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-WOOFER-31",
+    "name": "3.1 Channel Woofer System",
+    "category": "electronics",
+    "price": 105000,
+    "description": "A 3.1-channel home audio system with subwoofer for big sound from your TV, phone and music.",
+    "specifications": {
+      "Type": "3.1 channel woofer system"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-603-TOWER",
+    "name": "Golden Tech 603 3.1 Tower Speaker System",
+    "category": "electronics",
+    "price": 250000,
+    "description": "The Golden Tech 603 3.1 tower speaker system: tall speakers and deep bass for parties, movies and music.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Model": "603",
+      "Type": "3.1 tower speaker system"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-5505-SOUNDBAR",
+    "name": "Golden Tech 5505 Heavy-Bass Soundbar (Touch Screen)",
+    "category": "electronics",
+    "price": 270000,
+    "description": "A Golden Tech heavy-bass soundbar with touch-screen controls for rich, room-filling TV and music sound.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Model": "5505",
+      "Type": "Soundbar",
+      "Features": "Heavy bass, touch screen"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-4404-SOUNDBAR",
+    "name": "Golden Tech 4404 100W Heavy-Bass Soundbar",
+    "category": "electronics",
+    "price": 220000,
+    "description": "A 100-watt Golden Tech soundbar with heavy bass to upgrade your TV sound.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Model": "4404",
+      "Type": "Soundbar",
+      "Power": "100W"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-6606-SOUNDBAR",
+    "name": "Golden Tech 6606 Small Wireless Soundbar",
+    "category": "electronics",
+    "price": 160000,
+    "description": "A compact wireless Golden Tech soundbar for clearer TV and music sound in small rooms.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Model": "6606",
+      "Type": "Wireless soundbar",
+      "Size": "Small"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-8808-SOUNDBAR",
+    "name": "Golden Tech 8808 Medium Wireless Soundbar",
+    "category": "electronics",
+    "price": 180000,
+    "description": "A medium-size wireless Golden Tech soundbar for fuller TV and music sound.",
+    "specifications": {
+      "Brand": "Golden Tech",
+      "Model": "8808",
+      "Type": "Wireless soundbar",
+      "Size": "Medium"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-DISPENSER-550",
+    "name": "Water Dispenser 550 – 3 Taps (No Compressor)",
+    "category": "water-dispensers",
+    "price": 270000,
+    "description": "A 3-tap water dispenser (model 550) for homes and offices: hot water for tea and coffee plus cool/normal water from a standard bottle. This model has no compressor, so it is cheaper to buy and run.",
+    "specifications": {
+      "Model": "550",
+      "Taps": "3",
+      "Cooling": "No compressor"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-DISPENSER-330",
+    "name": "Water Dispenser 330 – 2 Taps (No Compressor)",
+    "category": "water-dispensers",
+    "price": 230000,
+    "description": "A 2-tap water dispenser (model 330) for homes and offices: hot water for tea and coffee plus cool/normal water from a standard bottle. This model has no compressor, so it is cheaper to buy and run.",
+    "specifications": {
+      "Model": "330",
+      "Taps": "2",
+      "Cooling": "No compressor"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-DISPENSER-770",
+    "name": "Water Dispenser 770 – 3 Taps (No Compressor)",
+    "category": "water-dispensers",
+    "price": 260000,
+    "description": "A 3-tap water dispenser (model 770) for homes and offices: hot water for tea and coffee plus cool/normal water from a standard bottle. This model has no compressor, so it is cheaper to buy and run.",
+    "specifications": {
+      "Model": "770",
+      "Taps": "3",
+      "Cooling": "No compressor"
+    },
+    "images": []
+  },
+  {
+    "sku": "DM-GT-DISPENSER-660",
+    "name": "Water Dispenser 660 – 3 Taps (No Compressor)",
+    "category": "water-dispensers",
+    "price": 260000,
+    "description": "A 3-tap water dispenser (model 660) for homes and offices: hot water for tea and coffee plus cool/normal water from a standard bottle. This model has no compressor, so it is cheaper to buy and run.",
+    "specifications": {
+      "Model": "660",
+      "Taps": "3",
+      "Cooling": "No compressor"
+    },
+    "images": []
+  },
+  {
+    "sku": "GOLDSTAR-MF-20",
+    "name": "Gold Star Solar MF Battery 20Ah",
+    "category": "solar-batteries",
+    "price": 85000,
+    "description": "A maintenance-free (MF) 20Ah Gold Star solar battery made with German technology. Store power from your solar panels for lights, TV, phone charging and more at night or during power cuts. No topping up with water needed.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Maintenance-free solar battery",
+      "Capacity": "20Ah",
+      "Voltage": "12V",
+      "Uses": "Solar home systems, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-mf-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-MF-26",
+    "name": "Gold Star Solar MF Battery 26Ah",
+    "category": "solar-batteries",
+    "price": 95000,
+    "description": "A maintenance-free (MF) 26Ah Gold Star solar battery made with German technology. Store power from your solar panels for lights, TV, phone charging and more at night or during power cuts. No topping up with water needed.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Maintenance-free solar battery",
+      "Capacity": "26Ah",
+      "Voltage": "12V",
+      "Uses": "Solar home systems, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-mf-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-MF-40",
+    "name": "Gold Star Solar MF Battery 40Ah",
+    "category": "solar-batteries",
+    "price": 140000,
+    "description": "A maintenance-free (MF) 40Ah Gold Star solar battery made with German technology. Store power from your solar panels for lights, TV, phone charging and more at night or during power cuts. No topping up with water needed.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Maintenance-free solar battery",
+      "Capacity": "40Ah",
+      "Voltage": "12V",
+      "Uses": "Solar home systems, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-mf-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-MF-50",
+    "name": "Gold Star Solar MF Battery 50Ah",
+    "category": "solar-batteries",
+    "price": 175000,
+    "description": "A maintenance-free (MF) 50Ah Gold Star solar battery made with German technology. Store power from your solar panels for lights, TV, phone charging and more at night or during power cuts. No topping up with water needed.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Maintenance-free solar battery",
+      "Capacity": "50Ah",
+      "Voltage": "12V",
+      "Uses": "Solar home systems, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-mf-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-MF-70",
+    "name": "Gold Star Solar MF Battery 70Ah",
+    "category": "solar-batteries",
+    "price": 240000,
+    "description": "A maintenance-free (MF) 70Ah Gold Star solar battery made with German technology. Store power from your solar panels for lights, TV, phone charging and more at night or during power cuts. No topping up with water needed.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Maintenance-free solar battery",
+      "Capacity": "70Ah",
+      "Voltage": "12V",
+      "Uses": "Solar home systems, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-mf-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-MF-100",
+    "name": "Gold Star Solar MF Battery 100Ah",
+    "category": "solar-batteries",
+    "price": 310000,
+    "description": "A maintenance-free (MF) 100Ah Gold Star solar battery made with German technology. Store power from your solar panels for lights, TV, phone charging and more at night or during power cuts. No topping up with water needed.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Maintenance-free solar battery",
+      "Capacity": "100Ah",
+      "Voltage": "12V",
+      "Uses": "Solar home systems, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-mf-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-7",
+    "name": "Gold Star 12V 7Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 25000,
+    "description": "A Gold Star 7Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "7Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-10",
+    "name": "Gold Star 12V 10Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 47000,
+    "description": "A Gold Star 10Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "10Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-12",
+    "name": "Gold Star 12V 12Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 53000,
+    "description": "A Gold Star 12Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "12Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-18",
+    "name": "Gold Star 12V 18Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 79000,
+    "description": "A Gold Star 18Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "18Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-20",
+    "name": "Gold Star 12V 20Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 85000,
+    "description": "A Gold Star 20Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "20Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-24",
+    "name": "Gold Star 12V 24Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 95000,
+    "description": "A Gold Star 24Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "24Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-26",
+    "name": "Gold Star 12V 26Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 105000,
+    "description": "A Gold Star 26Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "26Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-35",
+    "name": "Gold Star 12V 35Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 140000,
+    "description": "A Gold Star 35Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "35Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-42",
+    "name": "Gold Star 12V 42Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 155000,
+    "description": "A Gold Star 42Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "42Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-50",
+    "name": "Gold Star 12V 50Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 180000,
+    "description": "A Gold Star 50Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "50Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-65",
+    "name": "Gold Star 12V 65Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 225000,
+    "description": "A Gold Star 65Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "65Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-70",
+    "name": "Gold Star 12V 70Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 240000,
+    "description": "A Gold Star 70Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "70Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-80",
+    "name": "Gold Star 12V 80Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 255000,
+    "description": "A Gold Star 80Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "80Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-100",
+    "name": "Gold Star 12V 100Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 345000,
+    "description": "A Gold Star 100Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "100Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-120",
+    "name": "Gold Star 12V 120Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 400000,
+    "description": "A Gold Star 120Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "120Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-150",
+    "name": "Gold Star 12V 150Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 520000,
+    "description": "A Gold Star 150Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "150Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "GOLDSTAR-VRLA-200",
+    "name": "Gold Star 12V 200Ah Deep Cycle VRLA Battery",
+    "category": "solar-batteries",
+    "price": 700000,
+    "description": "A Gold Star 200Ah 12V sealed VRLA deep-cycle battery, built to be charged and discharged every day. Ideal for solar systems, inverters, UPS and backup power. Sealed and maintenance-free.",
+    "specifications": {
+      "Brand": "Gold Star",
+      "Type": "Deep-cycle VRLA (sealed) battery",
+      "Capacity": "200Ah",
+      "Voltage": "12V",
+      "Uses": "Solar, inverters, UPS, backup power"
+    },
+    "images": [
+      "/products/solar-batteries/gold-star-vrla-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-5AH",
+    "name": "Nile 12V 5Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 14000,
+    "description": "A Nile Batteries 5Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 5W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "5Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "5W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-7-5AH",
+    "name": "Nile 12V 7.5Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 21500,
+    "description": "A Nile Batteries 7.5Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 15W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "7.5Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "15W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-9AH",
+    "name": "Nile 12V 9Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 29000,
+    "description": "A Nile Batteries 9Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 15W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "9Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "15W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-10AH",
+    "name": "Nile 12V 10Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 42000,
+    "description": "A Nile Batteries 10Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 20W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "10Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "20W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-12AH",
+    "name": "Nile 12V 12Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 48000,
+    "description": "A Nile Batteries 12Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 20W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "12Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "20W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-18AH",
+    "name": "Nile 12V 18Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 69000,
+    "description": "A Nile Batteries 18Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 40W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "18Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "40W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-20AH",
+    "name": "Nile 12V 20Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 76000,
+    "description": "A Nile Batteries 20Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 40W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "20Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "40W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-24AH",
+    "name": "Nile 12V 24Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 82000,
+    "description": "A Nile Batteries 24Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 50W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "24Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "50W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-26AH",
+    "name": "Nile 12V 26Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 90000,
+    "description": "A Nile Batteries 26Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 60W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "26Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "60W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-35AH",
+    "name": "Nile 12V 35Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 125000,
+    "description": "A Nile Batteries 35Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 75W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "35Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "75W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-47AH",
+    "name": "Nile 12V 47Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 137000,
+    "description": "A Nile Batteries 47Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 85W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "47Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "85W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-50AH",
+    "name": "Nile 12V 50Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 160000,
+    "description": "A Nile Batteries 50Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 100W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "50Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "100W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-65AH",
+    "name": "Nile 12V 65Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 207000,
+    "description": "A Nile Batteries 65Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 150W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "65Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "150W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-70AH",
+    "name": "Nile 12V 70Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 219000,
+    "description": "A Nile Batteries 70Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 150W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "70Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "150W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-100AH",
+    "name": "Nile 12V 100Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 310000,
+    "description": "A Nile Batteries 100Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "100Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-120AH",
+    "name": "Nile 12V 120Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 362000,
+    "description": "A Nile Batteries 120Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 240W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "120Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "240W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-150AH",
+    "name": "Nile 12V 150Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 455000,
+    "description": "A Nile Batteries 150Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 300W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "150Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "300W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
+  },
+  {
+    "sku": "NILE-200AH",
+    "name": "Nile 12V 200Ah Sealed Deep Cycle Solar Battery",
+    "category": "solar-batteries",
+    "price": 630000,
+    "description": "A Nile Batteries 200Ah 12V sealed, non-spillable deep-cycle battery for solar and backup power. Made for daily charging and discharging, with a long life cycle and no maintenance. Pair it with a solar panel of about 440W.",
+    "specifications": {
+      "Brand": "Nile Batteries",
+      "Type": "Sealed deep-cycle solar battery",
+      "Capacity": "200Ah",
+      "Voltage": "12V",
+      "Features": "Non-spillable, rechargeable",
+      "Suggested Solar Panel": "440W"
+    },
+    "images": [
+      "/products/solar-batteries/nile-solar-battery/main.jpg"
+    ]
   }
 ]

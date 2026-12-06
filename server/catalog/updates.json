@@ -374,5 +374,19 @@
         "/products/tools-equipment/easy-power-4-way-extension/2.jpg"
       ]
     }
+  },
+  {
+    "id": "2026-12-07-ladder-4x4-price",
+    "sku": "DM-MULTI-LADDER-4X4",
+    "set": {
+      "price": 450000
+    }
+  },
+  {
+    "id": "2026-12-07-ep-2916-price",
+    "sku": "EP-2916",
+    "set": {
+      "price": 90000
+    }
   }
 ]

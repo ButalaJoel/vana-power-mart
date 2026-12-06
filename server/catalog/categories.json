@@ -636,5 +636,47 @@
         "type": "text"
       }
     ]
+  },
+  {
+    "slug": "solar-batteries",
+    "name": "Solar & Batteries",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Capacity",
+        "type": "text"
+      },
+      {
+        "label": "Voltage",
+        "type": "text"
+      },
+      {
+        "label": "Suggested Solar Panel",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      },
+      {
+        "label": "Uses",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
   }
 ]
