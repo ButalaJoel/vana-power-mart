@@ -1516,5 +1516,388 @@
     "images": [
       "/products/furniture/foldable-reclining-relaxing-chair/main.jpg"
     ]
+  },
+  {
+    "sku": "DM-SOLAR-STREET-3000W",
+    "name": "All-in-One Solar Street & Security Light 3000W",
+    "category": "lighting",
+    "price": 270000,
+    "description": "A bright all-in-one solar street light with the solar panel, battery and LEDs built into one unit, so there is no wiring and no electricity bill. It charges in the sun during the day and lights up automatically at night, with a motion sensor that brightens when someone passes. Great for compounds, gates, car parks, roads, churches and schools. This is the 3000W size, the largest in the range.",
+    "specifications": {
+      "Type": "All-in-one solar street light",
+      "Power": "3000W (as rated by the seller)",
+      "LED Panels": "10 lens modules",
+      "Power Source": "Solar (built-in panel and battery)",
+      "Features": "Dusk-to-dawn auto on/off, motion sensor, pole bracket"
+    },
+    "images": [
+      "/products/lighting/solar-street-light-all-in-one/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SOLAR-STREET-2000W",
+    "name": "All-in-One Solar Street & Security Light 2000W",
+    "category": "lighting",
+    "price": 230000,
+    "description": "A bright all-in-one solar street light with the solar panel, battery and LEDs built into one unit, so there is no wiring and no electricity bill. It charges in the sun during the day and lights up automatically at night, with a motion sensor that brightens when someone passes. Great for compounds, gates, car parks, roads, churches and schools. This is the 2000W size, the middle in the range.",
+    "specifications": {
+      "Type": "All-in-one solar street light",
+      "Power": "2000W (as rated by the seller)",
+      "LED Panels": "8 lens modules",
+      "Power Source": "Solar (built-in panel and battery)",
+      "Features": "Dusk-to-dawn auto on/off, motion sensor, pole bracket"
+    },
+    "images": [
+      "/products/lighting/solar-street-light-all-in-one/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SOLAR-STREET-1000W",
+    "name": "All-in-One Solar Street & Security Light 1000W",
+    "category": "lighting",
+    "price": 190000,
+    "description": "A bright all-in-one solar street light with the solar panel, battery and LEDs built into one unit, so there is no wiring and no electricity bill. It charges in the sun during the day and lights up automatically at night, with a motion sensor that brightens when someone passes. Great for compounds, gates, car parks, roads, churches and schools. This is the 1000W size, the smallest in the range.",
+    "specifications": {
+      "Type": "All-in-one solar street light",
+      "Power": "1000W (as rated by the seller)",
+      "LED Panels": "6 lens modules",
+      "Power Source": "Solar (built-in panel and battery)",
+      "Features": "Dusk-to-dawn auto on/off, motion sensor, pole bracket"
+    },
+    "images": [
+      "/products/lighting/solar-street-light-all-in-one/main.jpg"
+    ]
+  },
+  {
+    "sku": "GM-6008",
+    "name": "Geemy GM-6008 Professional Cordless Hair Clipper",
+    "category": "personal-care",
+    "price": 70000,
+    "description": "A professional rechargeable hair clipper for barbers and home use. The sharp stainless-steel blade and adjustable taper lever give clean fades and close cuts, and the LCD screen shows how much battery is left. Use it cordless or plugged in. Comes with guide combs, oil, a cleaning brush and a charger.",
+    "specifications": {
+      "Brand": "Geemy",
+      "Model": "GM-6008",
+      "Type": "Professional hair clipper",
+      "Battery": "2000 mAh lithium-ion",
+      "Power": "Cordless or corded",
+      "Charging Time": "3–4 hours",
+      "Running Time": "4–5 hours",
+      "Features": "LCD battery display, stainless-steel blade, adjustable taper lever",
+      "In the Box": "Clipper, guide combs (3/6/10/13 mm), oil, cleaning brush, charging adaptor"
+    },
+    "images": [
+      "/products/personal-care/geemy-gm-6008-hair-clipper/main.jpg"
+    ]
+  },
+  {
+    "sku": "WA-0208",
+    "name": "WAER WA-0208 Professional Cordless Hair Clipper – Gold",
+    "category": "personal-care",
+    "price": 95000,
+    "description": "A premium gold-finish professional clipper from WAER for barbershops and salons. The ceramic-titanium blade resists rust and cuts smoothly without pulling hair, while the side lever adjusts cutting length without changing blades. A digital display shows the remaining power, and it charges by USB.",
+    "specifications": {
+      "Brand": "WAER",
+      "Model": "WA-0208",
+      "Type": "Professional hair clipper",
+      "Blade": "Ceramic titanium",
+      "Charging": "USB",
+      "Features": "Battery display, adjustable cutting length lever, push-twist switch",
+      "In the Box": "Clipper, limit combs (3/6/10/13 mm), USB cable"
+    },
+    "images": [
+      "/products/personal-care/waer-wa-0208-hair-clipper/main.jpg"
+    ]
+  },
+  {
+    "sku": "GP-CA01",
+    "name": "Goldplus GP-CA01 65W Fast Car Charger with USB-C Cable",
+    "category": "phones-gadgets",
+    "price": 45000,
+    "description": "A fast car charger from Goldplus that charges two devices at once from your car’s socket. The USB-C port supports PD 30W fast charging and the USB port supports QC 4.0, for a total of up to 65W. A smart chip and temperature control protect your phone, and a glowing LED ring makes it easy to find at night. Comes with a USB-C cable.",
+    "specifications": {
+      "Brand": "Goldplus",
+      "Model": "GP-CA01",
+      "Type": "Car charger",
+      "Features": "65W total, PD 30W USB-C + QC 4.0 USB, LED ring light, smart chip, temperature control",
+      "In the Box": "Car charger, USB-C to USB-C cable"
+    },
+    "images": [
+      "/products/phones-gadgets/goldplus-gp-ca01-car-charger/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SHENKE-MOSQUITO",
+    "name": "Shenke Electric Mosquito Repellent Heater with 2 Liquid Refills",
+    "category": "home-garden",
+    "price": 30000,
+    "description": "Keep mosquitoes away all night without smoke or coils. Screw a liquid refill into the Shenke heater, plug it into the wall and switch it on: it slowly releases repellent to protect the room. The pack comes with the heater and two refills for up to 960 hours of protection.",
+    "specifications": {
+      "Brand": "Shenke",
+      "Type": "Electric mosquito repellent heater",
+      "In the Pack": "1 heater, 2 liquid refills",
+      "Protection": "Up to 960 hours (both refills)",
+      "Features": "On/off switch, 3-pin plug"
+    },
+    "images": [
+      "/products/home-garden/shenke-mosquito-repellent-heater/main.jpg"
+    ]
+  },
+  {
+    "sku": "EP-K2000",
+    "name": "Easy Power EP-K2000 Stainless Steel Electric Kettle 2.0L",
+    "category": "kitchen-appliances",
+    "price": 25000,
+    "description": "A simple, durable 2-litre electric kettle with a stainless-steel body for boiling water fast for tea, coffee, porridge and baby bottles. Comes with a 2-year warranty from Easy Power.",
+    "specifications": {
+      "Brand": "Easy Power",
+      "Model": "EP-K2000",
+      "Capacity": "2.0 L",
+      "Material": "Stainless steel",
+      "Warranty": "2 years"
+    },
+    "images": [
+      "/products/kitchen-appliances/easy-power-ep-k2000-kettle/main.jpg"
+    ]
+  },
+  {
+    "sku": "HM-2530",
+    "name": "Hoffmans HM-2530 Electric Kettle 3.0L with Keep-Warm",
+    "category": "kitchen-appliances",
+    "price": 75000,
+    "description": "A large 3-litre Hoffmans kettle with a stylish wine-red finish and a keep-warm feature that holds water at about 70°C, so it is ready for tea whenever you want. It sits on a 360° swivel base and has a BPA-free interior. Comes with a 12-month warranty.",
+    "specifications": {
+      "Brand": "Hoffmans",
+      "Model": "HM-2530",
+      "Capacity": "3.0 L",
+      "Colour": "Wine red and black",
+      "Features": "Keep warm (about 70°C), 360° swivel base, BPA-free interior",
+      "Warranty": "12 months"
+    },
+    "images": [
+      "/products/kitchen-appliances/hoffmans-hm-2530-kettle/main.jpg"
+    ]
+  },
+  {
+    "sku": "HM-2553",
+    "name": "Hoffmans HM-2553 Electric Kettle 4.0L",
+    "category": "kitchen-appliances",
+    "price": 85000,
+    "description": "An extra-large 4-litre Hoffmans kettle in stainless steel and dark wood-look trim, perfect for big families, offices and small cafés. It boils plenty of water at once, sits on a 360° swivel base and has a BPA-free interior. Comes with a 12-month warranty.",
+    "specifications": {
+      "Brand": "Hoffmans",
+      "Model": "HM-2553",
+      "Capacity": "4.0 L",
+      "Colour": "Stainless steel and dark brown",
+      "Features": "360° swivel base, BPA-free interior",
+      "Warranty": "12 months"
+    },
+    "images": [
+      "/products/kitchen-appliances/hoffmans-hm-2553-kettle/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-POWER-KING-6WAY",
+    "name": "Power King 6-Way Extension Socket",
+    "category": "tools-equipment",
+    "price": 30000,
+    "description": "A 6-way Power King extension socket with UK-style 3-pin sockets and a power indicator light. Connect your TV, decoder, phone chargers, laptop and other appliances from one wall socket at home, in the office or in the shop.",
+    "specifications": {
+      "Brand": "Power King",
+      "Type": "Extension socket",
+      "Sockets": "6 × UK 3-pin",
+      "Voltage": "230V",
+      "Colour": "White",
+      "Features": "Power indicator light, fused 3-pin plug"
+    },
+    "images": [
+      "/products/tools-equipment/power-king-extension/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-POWER-KING-4WAY",
+    "name": "Power King 4-Way Extension Socket",
+    "category": "tools-equipment",
+    "price": 20000,
+    "description": "A 4-way Power King extension socket with UK-style 3-pin sockets and a power indicator light. Connect your TV, decoder, phone chargers, laptop and other appliances from one wall socket at home, in the office or in the shop.",
+    "specifications": {
+      "Brand": "Power King",
+      "Type": "Extension socket",
+      "Sockets": "4 × UK 3-pin",
+      "Voltage": "230V",
+      "Colour": "White",
+      "Features": "Power indicator light, fused 3-pin plug"
+    },
+    "images": [
+      "/products/tools-equipment/power-king-extension/main.jpg"
+    ]
+  },
+  {
+    "sku": "EP-3618",
+    "name": "Easy Power EP-3618 Rechargeable Solar Standing Fan 18\"",
+    "category": "electronics",
+    "price": 210000,
+    "description": "An 18-inch rechargeable standing fan that keeps running during power cuts. It works on mains electricity, on its built-in 12V battery, or straight from a solar panel. It oscillates, has a remote control, a bright night light and a USB port to charge your phone. Runs about 4 hours on high or 16 hours on low.",
+    "specifications": {
+      "Brand": "Easy Power",
+      "Model": "EP-3618",
+      "Type": "Rechargeable standing fan",
+      "Size": "18 inch",
+      "Power": "AC/DC, solar-panel compatible",
+      "Battery": "12V 5Ah",
+      "Running Time": "About 4 hrs (high) / 16 hrs (low)",
+      "Features": "Remote control, oscillation, night light, mobile charging, metal grill"
+    },
+    "images": [
+      "/products/electronics/easy-power-ep-3618-standing-fan/main.jpg"
+    ]
+  },
+  {
+    "sku": "EP-2916",
+    "name": "Easy Power EP-2916 Rechargeable Solar Table Fan 16\"",
+    "category": "electronics",
+    "price": 160000,
+    "description": "A 16-inch rechargeable table fan that works on mains electricity, its built-in battery or a solar panel, so you stay cool during power cuts. It has an adjustable height, remote control, 30-minute timer, night light and USB phone charging. Runs about 3 hours on high or 10 hours on low.",
+    "specifications": {
+      "Brand": "Easy Power",
+      "Model": "EP-2916",
+      "Type": "Rechargeable table fan",
+      "Size": "16 inch",
+      "Power": "AC/DC, solar-panel compatible",
+      "Battery": "12V 5Ah lead-acid",
+      "Running Time": "About 3 hrs (high) / 10 hrs (low)",
+      "Features": "Remote control, 30-min timer, adjustable height, night light, mobile charging"
+    },
+    "images": [
+      "/products/electronics/easy-power-ep-2916-table-fan/main.jpg"
+    ]
+  },
+  {
+    "sku": "EP-2216",
+    "name": "Easy Power EP-2216 Rechargeable Solar Wall Fan 16\"",
+    "category": "electronics",
+    "price": 130000,
+    "description": "A 16-inch rechargeable wall fan that saves floor space and keeps working during power cuts. It runs on mains, its built-in battery or a solar panel, oscillates to cool the whole room, and has a remote control and night light.",
+    "specifications": {
+      "Brand": "Easy Power",
+      "Model": "EP-2216",
+      "Type": "Rechargeable wall fan",
+      "Size": "16 inch",
+      "Power": "AC/DC, solar-panel compatible",
+      "Battery": "6V 7Ah lead-acid",
+      "Features": "Remote control, oscillation, night light, pull cords, metal grill"
+    },
+    "images": [
+      "/products/electronics/easy-power-ep-2216-wall-fan/main.jpg"
+    ]
+  },
+  {
+    "sku": "DP-3430",
+    "name": "DP Light DP-3430 Portable Rechargeable Flood Light 30W",
+    "category": "lighting",
+    "price": 30000,
+    "description": "A portable, super-bright 30W LED flood light with a built-in 5400mAh rechargeable battery. Use it during power cuts, at night markets, in the shop, while camping or for working outside. It is waterproof (IP66) and certified by UNBS.",
+    "specifications": {
+      "Brand": "DP Light",
+      "Model": "DP-3430",
+      "Power": "30W",
+      "Battery": "5400 mAh rechargeable",
+      "Protection": "IP66 waterproof",
+      "Certification": "UNBS",
+      "Features": "Portable, adjustable stand"
+    },
+    "images": [
+      "/products/lighting/dplight-dp-3430-flood-light/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-4G-SOLAR-CAMERA",
+    "name": "4G Solar Security Camera – 4 Lens, 360° View",
+    "category": "electronics",
+    "price": 350000,
+    "description": "A solar-powered outdoor security camera that works on a 4G SIM card, so it needs no Wi-Fi and no electricity. It has four lenses: three fixed views plus a rotating lens, so one camera can watch your gate, compound and parking at the same time. Watch live and get alerts on your phone from anywhere, day and night.",
+    "specifications": {
+      "Type": "4G solar security camera",
+      "Lenses": "4 (3 fixed + 1 pan/tilt)",
+      "Connectivity": "4G SIM card",
+      "Power": "Solar panel with built-in battery",
+      "Features": "Live view on phone app, night vision, motion alerts"
+    },
+    "images": [
+      "/products/electronics/4g-solar-security-camera-4-lens/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-EDON-REEL-4S-50M",
+    "name": "Edon Promax Generator Cable Reel 50m 2.5mm – 4 Sockets",
+    "category": "tools-equipment",
+    "price": 450000,
+    "description": "A heavy-duty 50-metre Edon Promax cable reel with thick 2.5mm² cable, made for generators, construction sites, workshops, events and outdoor work. It has four covered sockets, a thermal cut-out reset button and a strong steel stand with a winding handle.",
+    "specifications": {
+      "Brand": "Edon Promax",
+      "Type": "Cable reel extension",
+      "Length": "50 m",
+      "Cable": "H05VV-F 3G 2.5 mm²",
+      "Rating": "13A, 3120W unwound",
+      "Sockets": "4, with covers",
+      "Features": "Thermal reset button, steel frame, winding handle"
+    },
+    "images": [
+      "/products/tools-equipment/edon-promax-cable-reel-4-socket/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-EDON-REEL-4S-25M",
+    "name": "Edon Promax Generator Cable Reel 25m 2.5mm – 4 Sockets",
+    "category": "tools-equipment",
+    "price": 360000,
+    "description": "A heavy-duty 25-metre Edon Promax cable reel with thick 2.5mm² cable, made for generators, construction sites, workshops, events and outdoor work. It has four covered sockets, a thermal cut-out reset button and a strong steel stand with a winding handle.",
+    "specifications": {
+      "Brand": "Edon Promax",
+      "Type": "Cable reel extension",
+      "Length": "25 m",
+      "Cable": "H05VV-F 3G 2.5 mm²",
+      "Rating": "13A, 3120W unwound",
+      "Sockets": "4, with covers",
+      "Features": "Thermal reset button, steel frame, winding handle"
+    },
+    "images": [
+      "/products/tools-equipment/edon-promax-cable-reel-4-socket/main.jpg"
+    ]
+  },
+  {
+    "sku": "MS-5",
+    "name": "Ming Sheng MS-5 Rechargeable LED Reading Lamp",
+    "category": "lighting",
+    "price": 70000,
+    "description": "A cute rechargeable desk lamp for reading and homework. The flexible neck points light exactly where you need it, the brightness adjusts smoothly to protect the eyes, and the removable lithium battery lets it work during power cuts. A lovely gift for students and children.",
+    "specifications": {
+      "Brand": "Ming Sheng",
+      "Model": "MS-5",
+      "Type": "Rechargeable LED desk lamp",
+      "Battery": "Removable lithium-ion",
+      "Features": "Stepless dimming, flexible neck, dual mode"
+    },
+    "images": [
+      "/products/lighting/ming-sheng-ms-5-reading-lamp/main.jpg"
+    ]
+  },
+  {
+    "sku": "SK-4012",
+    "name": "Sokany SK-4012 Garment Steamer 2000W",
+    "category": "home-garden",
+    "price": 360000,
+    "description": "A powerful 2000W standing garment steamer from Sokany that removes creases from shirts, dresses, suits and curtains without an ironing board. The large 3.5-litre tank gives long steaming time, and it has an adjustable pole, hanger and an easy de-scaling function. Great for homes, boutiques and tailors. Comes with a 1-year warranty.",
+    "specifications": {
+      "Brand": "Sokany",
+      "Model": "SK-4012",
+      "Type": "Standing garment steamer",
+      "Power": "2000W",
+      "Water Tank": "3.5 L",
+      "Features": "Adjustable pole with hanger, strong steam, easy refilling, de-calc function",
+      "Warranty": "1 year"
+    },
+    "images": [
+      "/products/home-garden/sokany-sk-4012-garment-steamer/main.jpg"
+    ]
   }
 ]
