@@ -276,5 +276,158 @@
     "images": [
       "/products/lighting/led-wall-light/main.jpg"
     ]
+  },
+  {
+    "sku": "DM-KSR-PANEL-ROUND",
+    "name": "KSR Round Surface LED Panel Light",
+    "category": "lighting",
+    "price": 45000,
+    "description": "A slim round LED panel that mounts straight onto the ceiling, with no need to cut into it. It gives bright, even light for bedrooms, sitting rooms, offices and shops, using very little power, and a constant-current driver helps the LEDs last.",
+    "specifications": {
+      "Type": "Surface-mounted round LED panel",
+      "Power": "6 W (600 lm)",
+      "Mounting": "Ceiling, surface-mounted",
+      "Use": "Indoor"
+    },
+    "images": [
+      "/products/lighting/ksr-round-surface-led-panel/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SOLAR-GARDEN-LIGHT",
+    "name": "Solar Garden Bollard Light",
+    "category": "lighting",
+    "price": 350000,
+    "description": "A modern solar bollard light for driveways, paths, gardens and compounds. The solar panel on top charges it during the day and it lights up after dark, with no wiring and no power bills. The sturdy base bolts to the ground.",
+    "specifications": {
+      "Type": "Solar garden bollard light",
+      "Power": "Solar panel on top",
+      "Mounting": "Ground (bolt-down base)",
+      "Use": "Outdoor"
+    },
+    "images": [
+      "/products/lighting/solar-garden-bollard-light/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SOLAR-STREET-LIGHT",
+    "name": "LED Solar Street & Security Light with Remote",
+    "category": "lighting",
+    "price": 250000,
+    "description": "A powerful LED solar street light for compounds, gates, parking areas and roads. It charges from its own solar panel by day and switches on automatically at night. It comes with a remote control and timer, a motion sensor that brightens it when someone passes, and an IP67 rating against rain and dust.",
+    "specifications": {
+      "Type": "LED solar street / security light",
+      "Power": "Solar powered",
+      "Mounting": "Pole or wall",
+      "Use": "Outdoor, IP67 waterproof",
+      "Light Colour": "White"
+    },
+    "images": [
+      "/products/lighting/led-solar-street-light/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-IRONING-BOARD",
+    "name": "Foldable Ironing Board with Iron Rest",
+    "category": "home-garden",
+    "price": 170000,
+    "description": "A sturdy, foldable ironing board with a padded cover and a built-in rest for your iron. It stands firm on X-shaped steel legs and folds flat to store behind a door or in a cupboard.",
+    "specifications": {
+      "Type": "Foldable ironing board with iron rest",
+      "Colour": "Blue, brown or grey cover",
+      "Use": "Indoor"
+    },
+    "images": [
+      "/products/home-garden/foldable-ironing-board/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-CAMPING-TENT",
+    "name": "Dome Camping Tent – Green",
+    "category": "home-garden",
+    "price": 450000,
+    "description": "A weather-resistant dome tent for camping trips, picnics, outreach events and the garden. It sets up quickly, has a large zipped door, and a raised groundsheet keeps the inside dry. The tent only: chairs, mattress and other camping gear in the photo are not included.",
+    "specifications": {
+      "Type": "Dome camping tent",
+      "Colour": "Green",
+      "Use": "Outdoor"
+    },
+    "images": [
+      "/products/home-garden/dome-camping-tent/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-TELESCOPIC-LADDER-3.5M",
+    "name": "Telescopic Extension Ladder 3.5m",
+    "category": "tools-equipment",
+    "price": 450000,
+    "description": "A telescopic ladder that extends to 3.5 metres and folds down to a compact size you can carry in one hand and store in a car boot. Ideal for painting, fixing lights, cleaning gutters and work around the home, shop or office.",
+    "specifications": {
+      "Type": "Telescopic extension ladder",
+      "In the Box": "Ladder",
+      "Pack Size": "Extends to 3.5 m"
+    },
+    "images": [
+      "/products/tools-equipment/telescopic-ladder-3-5m/main.jpg",
+      "/products/tools-equipment/telescopic-ladder-3-5m/2.jpg"
+    ]
+  },
+  {
+    "sku": "DM-JACQUARD-SHEET-SET",
+    "name": "Jacquard Fitted Bedsheet Set",
+    "category": "bedding",
+    "price": null,
+    "description": "A soft fitted bedsheet set with a subtle woven jacquard pattern and elastic edges that keep it neatly in place on the mattress. Available in blue and pink.",
+    "specifications": {
+      "Type": "Fitted bedsheet set",
+      "Colours": "Blue, pink"
+    },
+    "images": [
+      "/products/bedding/jacquard-fitted-bedsheet-set/main.jpg",
+      "/products/bedding/jacquard-fitted-bedsheet-set/2.jpg"
+    ]
+  },
+  {
+    "sku": "DM-STRIPED-BEDSHEETS",
+    "name": "Striped Bedsheet Set",
+    "category": "bedding",
+    "price": 150000,
+    "description": "Hotel-style bedsheets with a fine woven stripe for a clean, classic look. Available in grey, white, blue and cream to match any bedroom.",
+    "specifications": {
+      "Type": "Bedsheet set",
+      "Colours": "Grey, white, blue, cream"
+    },
+    "images": [
+      "/products/bedding/striped-bedsheet-set/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-CURTAINS-PAIR",
+    "name": "Eyelet Curtains – Pair",
+    "category": "home-textiles",
+    "price": 150000,
+    "description": "A pair of smooth, heavy curtains with metal eyelets that slide easily along the rod. They hang in neat, even folds and give a sitting room or bedroom an elegant, finished look.",
+    "specifications": {
+      "Type": "Eyelet curtains",
+      "Pieces": "2 (one pair)",
+      "Colours": "Grey"
+    },
+    "images": [
+      "/products/home-textiles/eyelet-curtains-pair/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-WHITE-TOWEL",
+    "name": "White Bath Towel",
+    "category": "home-textiles",
+    "price": 65000,
+    "description": "A soft, absorbent white bath towel with a woven border, the classic hotel look for your home, guest house or hotel.",
+    "specifications": {
+      "Type": "Bath towel",
+      "Colours": "White"
+    },
+    "images": [
+      "/products/home-textiles/white-bath-towel/main.jpg"
+    ]
   }
 ]

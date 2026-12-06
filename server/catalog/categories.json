@@ -234,5 +234,31 @@
         "type": "text"
       }
     ]
+  },
+  {
+    "slug": "home-textiles",
+    "name": "Home Textiles",
+    "specificationFields": [
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Size",
+        "type": "text"
+      },
+      {
+        "label": "Colours",
+        "type": "text"
+      },
+      {
+        "label": "Material",
+        "type": "text"
+      },
+      {
+        "label": "Pieces",
+        "type": "text"
+      }
+    ]
   }
 ]
