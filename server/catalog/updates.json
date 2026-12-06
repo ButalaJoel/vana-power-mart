@@ -336,5 +336,43 @@
         "Features": "Fast freeze, temperature control"
       }
     }
+  },
+  {
+    "id": "2026-12-06-manual-microwave-model",
+    "sku": "MANUAL-MICROWAVE",
+    "set": {
+      "name": "Roch RMW-20LM-A Manual Microwave Oven 20L – Black",
+      "specifications": {
+        "Brand": "Roch",
+        "Model": "RMW-20LM-A (B)",
+        "Colour": "Black"
+      },
+      "images": [
+        "/products/kitchen-appliances/manual-microwave/main.jpeg",
+        "/products/kitchen-appliances/manual-microwave/2.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-easypower-916-price",
+    "sku": "EASYPOWER-916",
+    "set": {
+      "price": 40000,
+      "images": [
+        "/products/tools-equipment/easy-power-6-way-extension/main.jpg",
+        "/products/tools-equipment/easy-power-6-way-extension/2.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-easypower-914-price",
+    "sku": "EASYPOWER-914",
+    "set": {
+      "price": 30000,
+      "images": [
+        "/products/tools-equipment/easy-power-4-way-extension/main.jpg",
+        "/products/tools-equipment/easy-power-4-way-extension/2.jpg"
+      ]
+    }
   }
 ]
