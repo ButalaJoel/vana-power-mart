@@ -82,5 +82,244 @@
         "Connectivity": "Bluetooth, USB, SD card, FM radio"
       }
     }
+  },
+  {
+    "id": "2026-12-06-rfr-160l",
+    "sku": "RFR-160L",
+    "set": {
+      "name": "Roch Double Door Refrigerator 160L (RFR-160L)",
+      "price": 620000,
+      "description": "A roomy Roch 160-litre double door fridge with the freezer on top and the fresh-food section below, so less cold escapes each time you open a door. It has a lock and key, a sleek silver finish and Roch's Nature Fresh design to keep fruit, vegetables and drinks fresh for longer. Backed by a 5-year warranty.",
+      "specifications": {
+        "Brand": "Roch",
+        "Model": "RFR-160L",
+        "Capacity": "160 L",
+        "Door Type": "Double door",
+        "Freezer Position": "Top",
+        "Colour": "Silver",
+        "Features": "Lock and key",
+        "Warranty": "5 years"
+      },
+      "images": [
+        "/products/refrigerators/rfr-160l/main.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-rfr-145db-w",
+    "sku": "RFR-145DB-W",
+    "set": {
+      "name": "Roch Double Door Bottom Freezer Refrigerator 145L (RFR-145DB-W)",
+      "price": 650000,
+      "description": "A stylish, compact 145-litre Roch fridge with the freezer at the bottom, so the foods you reach for most sit at eye level. Adjustable shelves fit tall bottles and big dishes, the door can be swapped to open from either side, and its energy-saving design keeps running costs down. Ideal for small families and single users.",
+      "specifications": {
+        "Brand": "Roch",
+        "Model": "RFR-145DB-W",
+        "Capacity": "145 L",
+        "Door Type": "Double door",
+        "Freezer Position": "Bottom",
+        "Colour": "Dark grey",
+        "Features": "Adjustable shelves, reversible door, energy saving, freezer drawers"
+      },
+      "images": [
+        "/products/refrigerators/rfr-145db-w/main.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-rfr-125dt-w",
+    "sku": "RFR-125DT-W",
+    "set": {
+      "name": "Roch Double Door Refrigerator 125L (RFR-125DT-W)",
+      "price": 550000,
+      "description": "A compact Roch 125-litre double door fridge with a top freezer, a lock and key and a smart silver finish. It fits neatly into small kitchens, bedsitters, offices and shops while keeping food, drinks and frozen items properly separated.",
+      "specifications": {
+        "Brand": "Roch",
+        "Model": "RFR-125DT-W",
+        "Capacity": "125 L",
+        "Door Type": "Double door",
+        "Freezer Position": "Top",
+        "Colour": "Silver",
+        "Features": "Lock and key"
+      },
+      "images": [
+        "/products/refrigerators/rfr-125dt-w/main.jpeg",
+        "/products/refrigerators/rfr-125dt-w/2.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-rfr-120s-i",
+    "sku": "RFR-120S-I",
+    "set": {
+      "name": "Roch Single Door Refrigerator 120L (RFR-120S-I)",
+      "price": 420000,
+      "description": "A compact Roch single-door fridge with 120 litres of space, just right for bedrooms, offices, small shops and small families. It keeps drinks cold and food fresh in a neat silver finish, and comes with a 2-year warranty.",
+      "images": [
+        "/products/refrigerators/rfr-120s-i/main.jpeg",
+        "/products/refrigerators/rfr-120s-i/front.jpg",
+        "/products/refrigerators/rfr-120s-i/side.jpg",
+        "/products/refrigerators/rfr-120s-i/inside.jpg",
+        "/products/refrigerators/rfr-120s-i/poster.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-rfr-220swd-i",
+    "sku": "RFR-220SWD-I",
+    "set": {
+      "name": "Roch Double Door Refrigerator with Water Dispenser (RFR-220SWD-I)",
+      "description": "A large Roch double door fridge with a built-in water dispenser, so you get cold water without opening the door and letting the cold out. It has plenty of room for a family's food and drinks, with separate fridge and freezer sections.",
+      "specifications": {
+        "Brand": "Roch",
+        "Model": "RFR-220SWD-I",
+        "Door Type": "Double door",
+        "Features": "Built-in water dispenser"
+      }
+    }
+  },
+  {
+    "id": "2026-12-06-freezer-180l",
+    "sku": "CHEST-FREEZER-180L",
+    "set": {
+      "name": "Roch Chest Freezer 180L",
+      "price": 650000,
+      "description": "A Roch 180-litre chest freezer with fast freezing, ideal for families, butcheries, shops and restaurants that buy in bulk. The adjustable thermostat dial lets you set how cold it runs, and it is backed by a 5-year warranty.",
+      "specifications": {
+        "Brand": "Roch",
+        "Capacity": "180 L",
+        "Type": "Chest freezer",
+        "Colour": "Grey",
+        "Features": "Fast freezing, adjustable thermostat",
+        "Warranty": "5 years"
+      },
+      "images": [
+        "/products/freezers/chest-freezer-180l/main.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-freezer-650l",
+    "sku": "CHEST-FREEZER-650L",
+    "set": {
+      "description": "A big 650-litre chest freezer for supermarkets, butcheries, restaurants, hotels and wholesalers that need lots of frozen storage. Its large capacity lets you stock up on meat, fish, ice and frozen goods in one place.",
+      "specifications": {
+        "Capacity": "650 L",
+        "Type": "Chest freezer"
+      }
+    }
+  },
+  {
+    "id": "2026-12-06-twin-tub-7kg",
+    "sku": "TWIN-TUB-7KG",
+    "set": {
+      "name": "Roch Twin Tub Washing Machine 7kg",
+      "price": 550000,
+      "description": "A Roch twin tub washing machine with one tub for washing and one for spinning, so you can wash one load while the last one spins dry. Simple dial controls make it easy to use, and it saves water, power and time compared with washing by hand. The 7 kg size suits small and medium families.",
+      "specifications": {
+        "Brand": "Roch",
+        "Capacity": "7 kg",
+        "Type": "Twin tub (semi-automatic)",
+        "Colour": "White and blue",
+        "Features": "Separate wash and spin tubs, dial controls"
+      },
+      "images": [
+        "/products/washing-machines/twin-tub-7kg/main.jpeg",
+        "/products/washing-machines/twin-tub-7kg/2.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-twin-tub-10kg",
+    "sku": "TWIN-TUB-10KG",
+    "set": {
+      "name": "Roch Twin Tub Washing Machine 10kg",
+      "price": 700000,
+      "description": "A Roch twin tub washing machine with one tub for washing and one for spinning, so you can wash one load while the last one spins dry. Simple dial controls make it easy to use, and it saves water, power and time compared with washing by hand. The 10 kg size handles big family loads, bedding and towels.",
+      "specifications": {
+        "Brand": "Roch",
+        "Capacity": "10 kg",
+        "Type": "Twin tub (semi-automatic)",
+        "Colour": "White and blue",
+        "Features": "Separate wash and spin tubs, dial controls"
+      },
+      "images": [
+        "/products/washing-machines/twin-tub-10kg/main.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-twin-tub-12kg",
+    "sku": "TWIN-TUB-12KG",
+    "set": {
+      "name": "Roch Twin Tub Washing Machine 12kg",
+      "price": 870000,
+      "description": "A Roch twin tub washing machine with one tub for washing and one for spinning, so you can wash one load while the last one spins dry. Simple dial controls make it easy to use, and it saves water, power and time compared with washing by hand. The 12 kg size handles big family loads, bedding and towels.",
+      "specifications": {
+        "Brand": "Roch",
+        "Capacity": "12 kg",
+        "Type": "Twin tub (semi-automatic)",
+        "Colour": "White and blue",
+        "Features": "Separate wash and spin tubs, dial controls"
+      },
+      "images": [
+        "/products/washing-machines/twin-tub-12kg/main.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-rwh-15ve",
+    "sku": "RWH-15VE",
+    "set": {
+      "name": "Roch Electric Water Heater 15L (RWH-15VE)",
+      "price": 400000,
+      "description": "A modern Roch electric water heater with a soft cream finish that gives you hot water for showers, sinks and kitchens. A simple Low–High dial lets you set the temperature. The 15-litre tank suits a bathroom or kitchen sink.",
+      "specifications": {
+        "Brand": "Roch",
+        "Model": "RWH-15VE",
+        "Capacity": "15 L",
+        "Type": "Electric storage water heater",
+        "Colour": "Cream",
+        "Features": "Low–High temperature dial"
+      },
+      "images": [
+        "/products/water-heaters/rwh-15ve/main.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-rwh-30ve",
+    "sku": "RWH-30VE",
+    "set": {
+      "name": "Roch Electric Water Heater 30L (RWH-30VE)",
+      "price": 450000,
+      "description": "A modern Roch electric water heater with a soft cream finish that gives you hot water for showers, sinks and kitchens. A simple Low–High dial lets you set the temperature. The 30-litre tank gives enough hot water for family showers.",
+      "specifications": {
+        "Brand": "Roch",
+        "Model": "RWH-30VE",
+        "Capacity": "30 L",
+        "Type": "Electric storage water heater",
+        "Colour": "Cream",
+        "Features": "Low–High temperature dial"
+      },
+      "images": [
+        "/products/water-heaters/rwh-30ve/main.jpeg",
+        "/products/water-heaters/rwh-30ve/2.jpg"
+      ]
+    }
+  },
+  {
+    "id": "2026-12-06-manual-microwave",
+    "sku": "MANUAL-MICROWAVE",
+    "set": {
+      "name": "Manual Microwave Oven 20L",
+      "price": 210000,
+      "description": "A simple, reliable 20-litre microwave with easy manual dials for power and time. Warm food, defrost meat and cook quick meals without any complicated buttons: great for homes, offices and hostels.",
+      "specifications": {
+        "Capacity": "20 L",
+        "Type": "Manual microwave oven",
+        "Features": "Mechanical power and timer dials"
+      }
+    }
   }
 ]

@@ -1082,5 +1082,231 @@
     "images": [
       "/products/tools-equipment/bosch-gbh-2-26-dre/main.jpg"
     ]
+  },
+  {
+    "sku": "DM-ELECTRICIAN-KIT-48V",
+    "name": "Electrician Tool Kit with 48V Cordless Drill",
+    "category": "tools-equipment",
+    "price": 550000,
+    "description": "A complete electrician's and home-repair kit in one hard case, built around a cordless drill with two rechargeable batteries and a charger. It also has a hammer, two pliers, an adjustable wrench, a hacksaw, screwdrivers, precision screwdrivers, a 3 m tape measure, a utility knife, a voltage tester pen, a socket set, drill and wood bits, screwdriver bits and wall plugs.",
+    "specifications": {
+      "Type": "Tool kit with cordless drill",
+      "Battery": "2 × 48V rechargeable batteries + charger",
+      "In the Box": "Cordless drill, 2 batteries, charger, hammer, 2 pliers, adjustable wrench, hacksaw, screwdrivers, precision screwdrivers, 3 m tape measure, utility knife, voltage tester, socket set, drill/wood/screwdriver bits, wall plugs, carry case"
+    },
+    "images": [
+      "/products/tools-equipment/electrician-tool-kit-48v/main.jpg"
+    ]
+  },
+  {
+    "sku": "EDON-IGBT-WELDER",
+    "name": "Edon IGBT Inverter Welding Machine with Accessories",
+    "category": "tools-equipment",
+    "price": 450000,
+    "description": "A compact Edon IGBT inverter welder for workshops, metal fabrication and site repairs. The digital display and control knobs make it easy to set the current, and the shoulder strap makes it easy to carry. It comes with an electrode holder, an earth clamp and a welding face shield.",
+    "specifications": {
+      "Brand": "Edon",
+      "Type": "IGBT inverter arc (MMA) welding machine",
+      "Power Source": "Electric",
+      "In the Box": "Welder, electrode holder with cable, earth clamp with cable, face shield, shoulder strap",
+      "Features": "Digital display, current control"
+    },
+    "images": [
+      "/products/tools-equipment/edon-igbt-welding-machine/main.jpg"
+    ]
+  },
+  {
+    "sku": "WG200I",
+    "model": "WG200i",
+    "name": "Maxmech WG200i Petrol Welding Generator",
+    "category": "generators",
+    "price": 2500000,
+    "description": "A Maxmech petrol-powered welding generator that lets you weld anywhere, even with no mains power on site, and also supplies electricity through its socket. It has welding terminals, a DC breaker and an engine switch on the panel, a strong tubular frame, and comes with an electrode holder, an earth clamp and a face shield.",
+    "specifications": {
+      "Brand": "Maxmech",
+      "Model": "WG200i",
+      "Fuel Type": "Petrol",
+      "Outlets": "Welding terminals (+/−), 220–230V socket",
+      "Voltage Regulation": "DC breaker"
+    },
+    "images": [
+      "/products/generators/maxmech-wg200i-welding-generator/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-BULB-CAMERA-WIFI",
+    "name": "Wi-Fi Bulb Security Camera (E27)",
+    "category": "electronics",
+    "price": 85000,
+    "description": "A smart security camera that screws into an ordinary E27 bulb holder, so there is no extra wiring. Connect it to your Wi-Fi and watch live video on your phone from anywhere. Built-in LEDs help it see after dark, making it ideal for homes, shops, gates and offices.",
+    "specifications": {
+      "Type": "Wi-Fi bulb security camera",
+      "Connectivity": "Wi-Fi, phone app",
+      "Features": "E27 bulb-holder fitting, built-in LEDs for night viewing"
+    },
+    "images": [
+      "/products/electronics/wifi-bulb-security-camera/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-EXHAUST-FAN-12",
+    "name": "Industrial Axial Exhaust Fan 12\"",
+    "category": "electronics",
+    "price": 650000,
+    "description": "A heavy-duty 12-inch axial exhaust fan for kitchens, workshops, warehouses, poultry houses and factories. It pulls out heat, smoke and stale air fast, has a steel housing with a safety grille and a mounting bracket, and a 100% copper-wound motor for long life.",
+    "specifications": {
+      "Type": "Axial exhaust / ventilation fan",
+      "Features": "12\" size, steel housing, safety grille, mounting bracket, 100% copper motor"
+    },
+    "images": [
+      "/products/electronics/industrial-exhaust-fan-12/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-EXHAUST-FAN-26",
+    "name": "Industrial Axial Exhaust Fan 26\"",
+    "category": "electronics",
+    "price": 950000,
+    "description": "A heavy-duty 26-inch axial exhaust fan for kitchens, workshops, warehouses, poultry houses and factories. It pulls out heat, smoke and stale air fast, has a steel housing with a safety grille and a mounting bracket, and a 100% copper-wound motor for long life.",
+    "specifications": {
+      "Type": "Axial exhaust / ventilation fan",
+      "Features": "26\" size, steel housing, safety grille, mounting bracket, 100% copper motor"
+    },
+    "images": [
+      "/products/electronics/industrial-exhaust-fan-26/main.jpg"
+    ]
+  },
+  {
+    "sku": "ANDELI-CORDLESS-WASHER",
+    "name": "Andeli Cordless Rechargeable Pressure Washer with 2 Batteries",
+    "category": "tools-equipment",
+    "price": 450000,
+    "description": "A portable, battery-powered pressure washer for cars, motorbikes, compounds, windows and garden tools. Drop the hose into a bucket or connect it to a tap, so you can wash anywhere without mains power. It comes in a hard case with two 4.0Ah batteries, a charger, a foam bottle and nozzles.",
+    "specifications": {
+      "Brand": "Andeli",
+      "Type": "Cordless pressure washer",
+      "Power Source": "Rechargeable battery",
+      "Battery": "2 × 4.0Ah lithium-ion + charger",
+      "In the Box": "Washer gun, extension wand, hose, foam bottle, nozzles, 2 batteries, charger, carry case"
+    },
+    "images": [
+      "/products/tools-equipment/andeli-cordless-pressure-washer/main.jpg"
+    ]
+  },
+  {
+    "sku": "MAIXINN-MAX558",
+    "model": "Max 558",
+    "name": "Maixinn Max 558 Ultra 3 Smart Watch (7-in-1)",
+    "category": "phones-gadgets",
+    "price": 75000,
+    "description": "A stylish smart watch with an AMOLED screen that lets you take calls, play music, track workouts in many sport modes and keep an eye on your health. It shows the weather, keeps your call records, charges wirelessly, and the 7-in-1 box comes with extra straps to change your look.",
+    "specifications": {
+      "Brand": "Maixinn",
+      "Model": "Max 558 Ultra 3",
+      "Type": "Smart watch",
+      "Display": "AMOLED",
+      "Features": "Calling, music player, sport modes, health monitoring, call records, weather, wireless charging",
+      "In the Box": "Watch with extra straps (7-in-1 set)"
+    },
+    "images": [
+      "/products/phones-gadgets/maixinn-max-558-smart-watch/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-FLOOR-SCRUBBER",
+    "name": "Commercial Floor Scrubber & Polisher",
+    "category": "cleaning-equipment",
+    "price": 4500000,
+    "description": "A heavy-duty walk-behind floor scrubber for hotels, hospitals, schools, offices, malls and churches. It scrubs and polishes tiles, terrazzo and other hard floors, with a built-in solution tank for cleaning liquid, easy two-handle control and wheels for moving between rooms.",
+    "specifications": {
+      "Type": "Floor scrubber / polisher",
+      "Power Source": "Electric",
+      "Features": "Built-in solution tank, two-handle control, transport wheels"
+    },
+    "images": [
+      "/products/cleaning-equipment/commercial-floor-scrubber/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-VACUUM-40L-STEAM",
+    "name": "Industrial Wet & Dry Vacuum Cleaner 40L with Steamer",
+    "category": "cleaning-equipment",
+    "price": 3500000,
+    "description": "A powerful 40-litre industrial vacuum cleaner that picks up both dust and water in offices, hotels, car washes, schools and workshops. The stainless-steel tank, multiple motor switches and wheeled base make it strong and easy to move. This model also has a steam/extraction function for deep-cleaning carpets, car seats and upholstery.",
+    "specifications": {
+      "Type": "Wet & dry vacuum cleaner with steamer",
+      "Capacity": "40 L",
+      "Power Source": "Electric",
+      "Features": "Stainless-steel tank, wheels, handle, steam / carpet extraction"
+    },
+    "images": [
+      "/products/cleaning-equipment/industrial-vacuum-40l-steam/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-VACUUM-60L",
+    "name": "Industrial Wet & Dry Vacuum Cleaner 60L",
+    "category": "cleaning-equipment",
+    "price": 1500000,
+    "description": "A powerful 60-litre industrial vacuum cleaner that picks up both dust and water in offices, hotels, car washes, schools and workshops. The stainless-steel tank, multiple motor switches and wheeled base make it strong and easy to move.",
+    "specifications": {
+      "Type": "Wet & dry vacuum cleaner",
+      "Capacity": "60 L",
+      "Power Source": "Electric",
+      "Features": "Stainless-steel tank, wheels, handle"
+    },
+    "images": [
+      "/products/cleaning-equipment/industrial-vacuum-60l/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-VACUUM-80L",
+    "name": "Industrial Wet & Dry Vacuum Cleaner 80L",
+    "category": "cleaning-equipment",
+    "price": 2000000,
+    "description": "A powerful 80-litre industrial vacuum cleaner that picks up both dust and water in offices, hotels, car washes, schools and workshops. The stainless-steel tank, multiple motor switches and wheeled base make it strong and easy to move.",
+    "specifications": {
+      "Type": "Wet & dry vacuum cleaner",
+      "Capacity": "80 L",
+      "Power Source": "Electric",
+      "Features": "Stainless-steel tank, wheels, handle"
+    },
+    "images": [
+      "/products/cleaning-equipment/industrial-vacuum-80l/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-VACUUM-90L",
+    "name": "Industrial Wet & Dry Vacuum Cleaner 90L",
+    "category": "cleaning-equipment",
+    "price": 2400000,
+    "description": "A powerful 90-litre industrial vacuum cleaner that picks up both dust and water in offices, hotels, car washes, schools and workshops. The stainless-steel tank, multiple motor switches and wheeled base make it strong and easy to move.",
+    "specifications": {
+      "Type": "Wet & dry vacuum cleaner",
+      "Capacity": "90 L",
+      "Power Source": "Electric",
+      "Features": "Stainless-steel tank, wheels, handle"
+    },
+    "images": [
+      "/products/cleaning-equipment/industrial-vacuum-90l/main.jpg"
+    ]
+  },
+  {
+    "sku": "SAMSUNG-GALAXY-A27",
+    "model": "Galaxy A27",
+    "name": "Samsung Galaxy A27 5G",
+    "category": "phones-gadgets",
+    "price": null,
+    "description": "Samsung's 2026 mid-range phone with a large, smooth 6.7-inch Super AMOLED screen, a Snapdragon 6 Gen 3 processor, a triple rear camera and 5G. Available in several colours.",
+    "specifications": {
+      "Brand": "Samsung",
+      "Model": "Galaxy A27 5G",
+      "Type": "Smartphone",
+      "Display": "6.7\" Super AMOLED, 1080 × 2340",
+      "Processor": "Qualcomm Snapdragon 6 Gen 3"
+    },
+    "images": [
+      "/products/phones-gadgets/samsung-galaxy-a27/main.jpg"
+    ]
   }
 ]

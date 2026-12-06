@@ -332,5 +332,263 @@
         "type": "text"
       }
     ]
+  },
+  {
+    "slug": "refrigerators",
+    "name": "Refrigerators",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Capacity",
+        "type": "text"
+      },
+      {
+        "label": "Door Type",
+        "type": "text"
+      },
+      {
+        "label": "Freezer Position",
+        "type": "text"
+      },
+      {
+        "label": "Colour",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "freezers",
+    "name": "Freezers",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Capacity",
+        "type": "text"
+      },
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Colour",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "washing-machines",
+    "name": "Washing Machines",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Capacity",
+        "type": "text"
+      },
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Colour",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "water-heaters",
+    "name": "Water Heaters",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Capacity",
+        "type": "text"
+      },
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Colour",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "kitchen-appliances",
+    "name": "Kitchen Appliances",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Capacity",
+        "type": "text"
+      },
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Colour",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "cleaning-equipment",
+    "name": "Cleaning Equipment",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Capacity",
+        "type": "text"
+      },
+      {
+        "label": "Power Source",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      },
+      {
+        "label": "In the Box",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "phones-gadgets",
+    "name": "Phones & Gadgets",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Display",
+        "type": "text"
+      },
+      {
+        "label": "Processor",
+        "type": "text"
+      },
+      {
+        "label": "Memory",
+        "type": "text"
+      },
+      {
+        "label": "Battery",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      },
+      {
+        "label": "In the Box",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
   }
 ]
