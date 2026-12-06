@@ -590,5 +590,51 @@
         "type": "text"
       }
     ]
+  },
+  {
+    "slug": "personal-care",
+    "name": "Personal Care",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Blade",
+        "type": "text"
+      },
+      {
+        "label": "Battery",
+        "type": "text"
+      },
+      {
+        "label": "Charging",
+        "type": "text"
+      },
+      {
+        "label": "Running Time",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      },
+      {
+        "label": "In the Box",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
   }
 ]
