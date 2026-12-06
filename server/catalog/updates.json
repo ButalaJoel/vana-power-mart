@@ -321,5 +321,20 @@
         "Features": "Mechanical power and timer dials"
       }
     }
+  },
+  {
+    "id": "2026-12-06-freezer-650l-price",
+    "sku": "CHEST-FREEZER-650L",
+    "set": {
+      "name": "Roch Chest Freezer 650L",
+      "price": 1850000,
+      "specifications": {
+        "Brand": "Roch",
+        "Capacity": "650 L",
+        "Type": "Chest freezer",
+        "Doors": "2 lids",
+        "Features": "Fast freeze, temperature control"
+      }
+    }
   }
 ]
