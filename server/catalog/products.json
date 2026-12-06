@@ -1308,5 +1308,213 @@
     "images": [
       "/products/phones-gadgets/samsung-galaxy-a27/main.jpg"
     ]
+  },
+  {
+    "sku": "EPM-3300L",
+    "name": "Edon Promax EPM-3300L Petrol Generator 3.3kVA – Key Start",
+    "category": "generators",
+    "price": 3500000,
+    "description": "A dependable 3.3 kVA petrol generator from Edon Promax for homes, shops, salons and small offices. It starts with a key (or pull-start), and has three 230 V sockets, a 12 V DC output for charging batteries, a voltmeter and a circuit breaker to protect your appliances. A strong steel frame keeps it safe when moving it around.",
+    "specifications": {
+      "Brand": "Edon Promax",
+      "Model": "EPM-3300L",
+      "Maximum Power": "3.3 kVA",
+      "Rated Power": "3.0 kVA",
+      "Fuel": "Petrol",
+      "Start": "Electric key start",
+      "Outputs": "3 × AC 230 V sockets, DC 12 V",
+      "Features": "Voltmeter, circuit breaker, 12 V starter battery, steel frame"
+    },
+    "images": [
+      "/products/generators/edon-promax-epm-3300l/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-HEFUN-ROTARY-KIT",
+    "name": "Hefun Electric Engraving Drill (Rotary Tool) Kit with Flexible Shaft",
+    "category": "tools-equipment",
+    "price": 450000,
+    "description": "A handy electric engraving drill for detailed work on wood, metal, glass, plastic and jewellery. Use it to engrave, carve, polish, sand, grind, cut and drill small holes. The kit comes in a carry case with a flexible shaft for fine control and a large set of grinding stones, cutting discs, sanding drums, polishing wheels, wire brushes and bits.",
+    "specifications": {
+      "Brand": "Hefun",
+      "Type": "Corded rotary tool / engraving drill",
+      "Power Source": "Electric (mains)",
+      "In the Box": "Rotary tool, flexible shaft, assorted accessories, carry case",
+      "Uses": "Engraving, carving, polishing, sanding, grinding, cutting, drilling"
+    },
+    "images": [
+      "/products/tools-equipment/hefun-engraving-drill-kit/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-EDON-IMPACT-WRENCH-48V",
+    "name": "Edon 48V Brushless Cordless Impact Wrench with 2 Batteries",
+    "category": "tools-equipment",
+    "price": 650000,
+    "description": "A powerful cordless impact wrench from Edon for loosening and tightening wheel nuts and heavy bolts on cars, trucks, boda bodas and machinery. The brushless motor gives strong torque with less wear, and the set comes with two 48 V lithium batteries, a charger and sockets in a hard carry case, so you can keep working while one battery charges.",
+    "specifications": {
+      "Brand": "Edon",
+      "Type": "Cordless impact wrench",
+      "Motor": "Brushless",
+      "Battery": "48V lithium (2 included)",
+      "In the Box": "Impact wrench, 2 batteries, charger, sockets, carry case",
+      "Uses": "Car tyres, heavy bolts, workshops"
+    },
+    "images": [
+      "/products/tools-equipment/edon-48v-impact-wrench/main.jpg"
+    ]
+  },
+  {
+    "sku": "DP-7620",
+    "name": "DP Light DP-7620 Rechargeable Emergency Tube Light",
+    "category": "lighting",
+    "price": 50000,
+    "description": "A bright twin-tube rechargeable light that keeps your home, shop or kiosk lit during power cuts. Charge it from the mains while power is on, then use it anywhere: hang it on the wall or stand it on a table. Light, slim and easy to carry around.",
+    "specifications": {
+      "Brand": "DP Light",
+      "Model": "DP-7620",
+      "Type": "Rechargeable emergency light",
+      "Design": "Twin tube",
+      "Charging": "Mains (AC) charging cable",
+      "Uses": "Power cuts, shops, homes, kiosks"
+    },
+    "images": [
+      "/products/lighting/dplight-dp-7620-emergency-light/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SINGER-TREADLE",
+    "name": "Singer Manual Sewing Machine with Table and Treadle Stand",
+    "category": "home-garden",
+    "price": 600000,
+    "description": "The classic black Singer-style straight-stitch sewing machine, complete with a wooden table and a foot-pedal (treadle) stand, so it works without electricity. A strong, long-lasting choice for tailors, fashion students and home sewing: mending, dress-making, school uniforms and more.",
+    "specifications": {
+      "Brand": "Singer",
+      "Type": "Manual straight-stitch sewing machine",
+      "Power": "Foot treadle (no electricity needed)",
+      "In the Set": "Machine head, wooden table, treadle stand with flywheel",
+      "Colour": "Black with gold decoration"
+    },
+    "images": [
+      "/products/home-garden/singer-treadle-sewing-machine/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SOKANY-STEAM-IRON",
+    "name": "Sokany Steam Iron – Green",
+    "category": "home-garden",
+    "price": 160000,
+    "description": "A good-quality Sokany steam iron that removes stubborn creases from shirts, suits, dresses and bedsheets. Its smooth soleplate glides easily over fabric, and steam helps press thicker materials faster. Light, comfortable to hold and easy to refill.",
+    "specifications": {
+      "Brand": "Sokany",
+      "Type": "Steam iron",
+      "Colour": "Green and black",
+      "Features": "Steam function, temperature dial, non-stick soleplate"
+    },
+    "images": [
+      "/products/home-garden/sokany-steam-iron/main.jpg"
+    ]
+  },
+  {
+    "sku": "SK-034",
+    "name": "Sokany SK-034 2-Slice Toaster 780W – White",
+    "category": "kitchen-appliances",
+    "price": 100000,
+    "description": "A stylish white Sokany toaster with a textured finish and gold trim. Toast two slices at a time and choose from 7 browning levels, from lightly golden to crispy. It also has defrost and reheat buttons, so frozen or cold bread comes out just right. Comes with a 1-year limited warranty.",
+    "specifications": {
+      "Brand": "Sokany",
+      "Model": "SK-034",
+      "Power": "780 W",
+      "Slices": "2",
+      "Browning Levels": "7",
+      "Functions": "Defrost, reheat",
+      "Colour": "White with gold trim",
+      "Warranty": "1 year limited"
+    },
+    "images": [
+      "/products/kitchen-appliances/sokany-sk-034-toaster/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-CAMPING-ARMCHAIR",
+    "name": "Folding Camping Armchair with Cup Holder",
+    "category": "furniture",
+    "price": 250000,
+    "description": "A comfortable, padded folding chair for camping, picnics, sports events, fishing and outdoor functions. It has padded armrests, a cup holder and a side pocket for your phone, and folds flat so it is easy to carry and store.",
+    "specifications": {
+      "Type": "Folding camping chair",
+      "Colour": "Green and black",
+      "Frame": "Steel",
+      "Features": "Padded armrests, cup holder, side pocket, foldable"
+    },
+    "images": [
+      "/products/furniture/folding-camping-armchair/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-RIBBED-OFFICE-CHAIR",
+    "name": "High-Back Ribbed Leather Office Chair",
+    "category": "furniture",
+    "price": 650000,
+    "description": "A sleek, modern high-back office chair with a ribbed leather-look seat and back, padded armrests and a polished chrome swivel base on wheels. A smart choice for managers’ offices, boardrooms and reception areas.",
+    "specifications": {
+      "Type": "High-back office chair",
+      "Material": "Leather-look upholstery",
+      "Colour": "Black",
+      "Base": "Chrome, 5 wheels",
+      "Features": "Swivel, padded armrests, ribbed design"
+    },
+    "images": [
+      "/products/furniture/high-back-ribbed-office-chair/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-FUNCTION-CHAIR-RED",
+    "name": "Banquet Function Chair – Red and Gold",
+    "category": "furniture",
+    "price": 160000,
+    "description": "A padded banquet chair with a gold metal frame and red fabric seat and back: the classic choice for weddings, introductions, conferences, churches, hotels and events. Strong, comfortable and stackable, so storing many chairs takes little space.",
+    "specifications": {
+      "Type": "Banquet / function chair",
+      "Colour": "Red seat, gold frame",
+      "Frame": "Metal",
+      "Features": "Padded seat and back, stackable"
+    },
+    "images": [
+      "/products/furniture/banquet-function-chair-red/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-WAITING-CHAIR-BLACK",
+    "name": "Black Padded Waiting Chair",
+    "category": "furniture",
+    "price": 100000,
+    "description": "A sturdy black padded chair with a steel frame, ideal for waiting areas, clinics, offices, churches and meeting halls. The leather-look cover is easy to wipe clean, and the chairs stack for easy storage.",
+    "specifications": {
+      "Type": "Waiting / stacking chair",
+      "Colour": "Black",
+      "Frame": "Steel",
+      "Material": "Leather-look padded seat and back",
+      "Features": "Stackable, easy to clean"
+    },
+    "images": [
+      "/products/furniture/black-padded-waiting-chair/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-ZERO-GRAVITY-CHAIR",
+    "name": "Foldable Reclining Relaxing Chair with Headrest",
+    "category": "furniture",
+    "price": 210000,
+    "description": "A portable reclining lounge chair (zero-gravity style) for the garden, balcony, poolside, beach or camping. Lean back and it locks in any position, from upright to fully reclined. The breathable mesh, padded headrest and armrests keep you comfortable, and it folds flat to carry or store.",
+    "specifications": {
+      "Type": "Foldable reclining lounge chair",
+      "Colour": "Black",
+      "Frame": "Steel",
+      "Features": "Adjustable recline with lock, removable headrest, armrests, breathable mesh, folds flat"
+    },
+    "images": [
+      "/products/furniture/foldable-reclining-relaxing-chair/main.jpg"
+    ]
   }
 ]
