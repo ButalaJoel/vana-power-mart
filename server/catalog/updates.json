@@ -73,5 +73,14 @@
         "/products/home-textiles/white-bath-towel/2.jpg"
       ]
     }
+  },
+  {
+    "id": "2026-12-06-speaker-bluetooth",
+    "sku": "CRX-007",
+    "set": {
+      "specifications": {
+        "Connectivity": "Bluetooth, USB, SD card, FM radio"
+      }
+    }
   }
 ]
