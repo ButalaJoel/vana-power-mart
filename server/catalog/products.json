@@ -71,17 +71,21 @@
   {
     "sku": "EPM-9000A-S",
     "model": "EPM-9000A-S",
-    "name": "Edon Promax EPM-9000A-S Petrol Generator with Electric Start",
+    "name": "Edon Promax EPM-9000A-S 8kW Petrol Generator with Electric Start",
     "category": "generators",
     "price": 4500000,
-    "description": "A heavy-duty Edon Promax petrol generator for homes, shops and work sites that need serious backup power. It starts with a key, runs on a strong steel frame with wheels for moving it around, and gives you two standard 230V sockets plus a heavy-duty IP44 socket. A volt meter, DC breaker and oil alert light let you keep an eye on it while it runs.",
+    "description": "A heavy-duty 8kW Edon Promax petrol generator (9kW peak) for homes, shops and work sites that need serious backup power. It starts with a key, has automatic voltage regulation (AVR) to protect sensitive appliances, and a 25-litre tank for long running times. Two standard 230V sockets plus a heavy-duty IP44 socket, a volt meter, DC breaker and oil alert light are on the panel, and the steel frame with wheels makes it easy to move.",
     "specifications": {
       "Brand": "Edon Promax",
       "Model": "EPM-9000A-S",
       "Fuel Type": "Petrol",
       "Start Type": "Electric (key) start with 12V battery",
       "Outlets": "2 × 230V sockets, 1 × 230V IP44 heavy-duty socket, 12V DC output",
-      "Voltage Regulation": "Volt meter, DC breaker, oil alert"
+      "Voltage Regulation": "AVR, volt meter, DC breaker, oil alert",
+      "Rated Power": "8 kW",
+      "Max Power": "9 kW",
+      "Engine": "Single-cylinder, 4-stroke",
+      "Fuel Tank": "25 L"
     },
     "images": [
       "/products/generators/edon-promax-epm-9000a-s/main.jpg"
@@ -148,14 +152,17 @@
   },
   {
     "sku": "DM-SPRAY-GUN-CORDLESS",
-    "name": "Cordless Rechargeable Paint Spray Gun with 2 Batteries",
+    "name": "Edon Promax 18V Cordless Paint Spray Gun with 2 Batteries",
     "category": "tools-equipment",
     "price": 450000,
-    "description": "Paint walls, gates, furniture and fences faster with this cordless spray gun. It runs on rechargeable batteries, so there is no cable or compressor to drag around, and it comes with a spare battery so you can keep working while the other one charges.",
+    "description": "Paint walls, gates, furniture and fences faster with this 18V cordless spray gun. It runs on rechargeable lithium-ion batteries, so there is no cable or compressor to drag around, and it comes with a spare battery so you can keep working while the other one charges. The spray pattern and paint flow adjust for an even finish, and the aluminium paint container holds plenty of paint between refills.",
     "specifications": {
       "Type": "Paint spray gun",
       "Power Source": "Rechargeable battery (cordless)",
-      "In the Box": "Spray gun, paint container, 2 batteries"
+      "In the Box": "Spray gun, aluminium paint container, 2 batteries, charger",
+      "Brand": "Edon Promax",
+      "Model": "EPM-ASG-18A",
+      "Battery": "18V lithium-ion (2 included)"
     },
     "images": [
       "/products/tools-equipment/cordless-paint-spray-gun/main.jpg"
@@ -180,13 +187,13 @@
   },
   {
     "sku": "DM-GRASS-CARPET-25M",
-    "name": "Artificial Grass Carpet – 25 Metre Roll",
+    "name": "Artificial Grass Carpet – Price per Metre",
     "category": "home-garden",
-    "price": 1300000,
-    "description": "Thick, soft artificial grass that stays green all year with no watering or mowing. Use it for compounds, balconies, play areas, events and shop displays. Sold as a full 25-metre roll.",
+    "price": 65000,
+    "description": "Thick, soft artificial grass that stays green all year with no watering or mowing. Use it for compounds, balconies, play areas, events and shop displays. Priced per metre: set the quantity to the number of metres you need. Full rolls are 25 metres.",
     "specifications": {
       "Type": "Artificial grass carpet",
-      "Size": "25 m roll",
+      "Size": "Sold per metre (full roll 25 m)",
       "Colour": "Two-tone green",
       "Use": "Indoor and outdoor"
     },
@@ -244,10 +251,11 @@
     "name": "Fitted Mattress Protector with Elastic Edges",
     "category": "bedding",
     "price": 170000,
-    "description": "A fitted mattress protector with elastic all round, so it grips the mattress and stays smooth and in place. It keeps your mattress clean and fresh and comes in several soft colours.",
+    "description": "A fitted mattress protector with elastic all round, so it grips the mattress and stays smooth and in place. It keeps your mattress clean and fresh, comes in several soft colours and fits 5×6, 6×6 and orthopaedic mattresses: tell us your size when you order.",
     "specifications": {
       "Type": "Fitted mattress protector",
-      "Colours": "Grey, blue, pink, cream, white"
+      "Colours": "Grey, blue, pink, cream, white",
+      "Size": "5×6, 6×6, orthopaedic"
     },
     "images": [
       "/products/bedding/fitted-mattress-protector/main.jpg"
@@ -262,7 +270,8 @@
     "specifications": {
       "Type": "LED wall light",
       "Light Colour": "Warm white or cool white",
-      "Mounting": "Wall"
+      "Mounting": "Wall",
+      "Power": "12 W"
     },
     "images": [
       "/products/lighting/led-wall-light/main.jpg"
