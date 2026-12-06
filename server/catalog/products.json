@@ -376,7 +376,7 @@
     "sku": "DM-JACQUARD-SHEET-SET",
     "name": "Jacquard Fitted Bedsheet Set",
     "category": "bedding",
-    "price": null,
+    "price": 95000,
     "description": "A soft fitted bedsheet set with a subtle woven jacquard pattern and elastic edges that keep it neatly in place on the mattress. Available in blue and pink.",
     "specifications": {
       "Type": "Fitted bedsheet set",
@@ -443,7 +443,7 @@
       "Model": "CRX-007",
       "Type": "Portable trolley speaker",
       "Speaker Size": "Dual 12\"",
-      "Connectivity": "USB, SD card, FM radio",
+      "Connectivity": "Bluetooth, USB, SD card, FM radio",
       "Features": "Recording function, LED disco light with on/off switch, remote control",
       "In the Box": "Speaker, 2 wireless microphones, 1 wired microphone, remote control"
     },
@@ -699,6 +699,388 @@
     },
     "images": [
       "/products/generators/edon-rwd-5200a/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-FOLDING-PICNIC-SET",
+    "name": "Folding Picnic Table Set with 2 Chairs",
+    "category": "furniture",
+    "price": 450000,
+    "description": "A compact folding table with two matching folding chairs in a warm wood-look finish on steel frames. Perfect for small kitchens, balconies, picnics, shop counters and tea breaks, and everything folds flat to store away.",
+    "specifications": {
+      "Type": "Folding table and chairs set",
+      "Pieces": "1 table + 2 chairs",
+      "Material": "Wood-look top and seats, steel frame",
+      "Features": "Folds flat"
+    },
+    "images": [
+      "/products/furniture/folding-picnic-table-set/main.jpg"
+    ]
+  },
+  {
+    "sku": "EASYPOWER-916",
+    "model": "NO:916",
+    "name": "Easy Power 6-Way Power Extension Socket, 2m",
+    "category": "tools-equipment",
+    "price": 50000,
+    "description": "A 6-way extension socket with a switch and indicator light for every outlet, so you only power what you need. Universal sockets take most plug types, and the 2-metre cable reaches further for TVs, computers, phones and kitchen appliances.",
+    "specifications": {
+      "Brand": "Easy Power",
+      "Model": "NO:916",
+      "Type": "Power extension socket",
+      "Features": "6 universal sockets, individual switches and indicator lights",
+      "Pack Size": "2 m cable"
+    },
+    "images": [
+      "/products/tools-equipment/easy-power-6-way-extension/main.jpg"
+    ]
+  },
+  {
+    "sku": "EASYPOWER-914",
+    "model": "NO:914",
+    "name": "Easy Power 4-Way Power Extension Socket, 2m",
+    "category": "tools-equipment",
+    "price": 40000,
+    "description": "A 4-way extension socket with a switch and indicator light for each outlet. Universal sockets take most plug types, and the 2-metre cable gives you reach for TVs, computers, chargers and small appliances.",
+    "specifications": {
+      "Brand": "Easy Power",
+      "Model": "NO:914",
+      "Type": "Power extension socket",
+      "Features": "4 universal sockets, individual switches and indicator lights",
+      "Pack Size": "2 m cable"
+    },
+    "images": [
+      "/products/tools-equipment/easy-power-4-way-extension/main.jpg"
+    ]
+  },
+  {
+    "sku": "DPLIGHT-240W-SOLAR",
+    "name": "DPLight 240W Solar Street Light with Remote & Pole Bracket",
+    "category": "lighting",
+    "price": 210000,
+    "description": "A bright 240W LED solar street light for gates, compounds, parking areas and roads, with no wiring and no electricity bills. It charges by day and lights for up to 8 hours at night, has a motion sensor and remote control, an IP65 weatherproof rating, and comes with a mounting pole bracket and fittings.",
+    "specifications": {
+      "Type": "LED solar street light",
+      "Power": "240 W, solar powered",
+      "Mounting": "Pole (bracket and fittings included)",
+      "Use": "Outdoor, IP65",
+      "Light Colour": "White"
+    },
+    "images": [
+      "/products/lighting/dplight-240w-solar-street-light/main.jpg"
+    ]
+  },
+  {
+    "sku": "HAVELLS-STELLO-1400",
+    "model": "Stello 1400mm",
+    "name": "Havells Stello 56\" (1400mm) Ceiling Fan – White",
+    "category": "electronics",
+    "price": 350000,
+    "description": "A quality Havells ceiling fan with a wide 1400 mm (56-inch) sweep that moves plenty of air in sitting rooms, bedrooms, offices and shops. It has aluminium blades, a 100% copper-wound motor and double ball bearings for smooth, long-lasting performance. Made in India.",
+    "specifications": {
+      "Brand": "Havells",
+      "Model": "Stello",
+      "Type": "Electric ceiling fan",
+      "Features": "1400 mm sweep, aluminium blades, 100% copper motor, double ball bearings, white"
+    },
+    "images": [
+      "/products/electronics/havells-stello-ceiling-fan-1400mm/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-MULTI-LADDER-4X3",
+    "name": "Multi-Purpose Folding Aluminium Ladder 4×3",
+    "category": "tools-equipment",
+    "price": 400000,
+    "description": "A 4-section folding aluminium ladder (3 steps per section) that locks into many shapes: an A-frame step ladder, a straight extension ladder, a scaffold platform base or a stair ladder. Strong locking hinges and rubber feet keep it steady, and it folds into a compact block for storage and transport.",
+    "specifications": {
+      "Type": "Multi-purpose folding ladder",
+      "Pack Size": "4 sections × 3 steps",
+      "Features": "Locking hinges, A-frame / straight / scaffold / stair positions, rubber feet"
+    },
+    "images": [
+      "/products/tools-equipment/multi-purpose-ladder-4x3/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-MULTI-LADDER-4X4",
+    "name": "Multi-Purpose Folding Aluminium Ladder 4×4",
+    "category": "tools-equipment",
+    "price": 550000,
+    "description": "A 4-section folding aluminium ladder (4 steps per section) that locks into many shapes: an A-frame step ladder, a straight extension ladder, a scaffold platform base or a stair ladder. Strong locking hinges and rubber feet keep it steady, and it folds into a compact block for storage and transport.",
+    "specifications": {
+      "Type": "Multi-purpose folding ladder",
+      "Pack Size": "4 sections × 4 steps",
+      "Features": "Locking hinges, A-frame / straight / scaffold / stair positions, rubber feet"
+    },
+    "images": [
+      "/products/tools-equipment/multi-purpose-ladder-4x4/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-MULTI-LADDER-4X5",
+    "name": "Multi-Purpose Folding Aluminium Ladder 4×5",
+    "category": "tools-equipment",
+    "price": 670000,
+    "description": "A 4-section folding aluminium ladder (5 steps per section) that locks into many shapes: an A-frame step ladder, a straight extension ladder, a scaffold platform base or a stair ladder. Strong locking hinges and rubber feet keep it steady, and it folds into a compact block for storage and transport.",
+    "specifications": {
+      "Type": "Multi-purpose folding ladder",
+      "Pack Size": "4 sections × 5 steps",
+      "Features": "Locking hinges, A-frame / straight / scaffold / stair positions, rubber feet"
+    },
+    "images": [
+      "/products/tools-equipment/multi-purpose-ladder-4x5/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-MULTI-LADDER-4X6",
+    "name": "Multi-Purpose Folding Aluminium Ladder 4×6",
+    "category": "tools-equipment",
+    "price": 790000,
+    "description": "A 4-section folding aluminium ladder (6 steps per section) that locks into many shapes: an A-frame step ladder, a straight extension ladder, a scaffold platform base or a stair ladder. Strong locking hinges and rubber feet keep it steady, and it folds into a compact block for storage and transport.",
+    "specifications": {
+      "Type": "Multi-purpose folding ladder",
+      "Pack Size": "4 sections × 6 steps",
+      "Features": "Locking hinges, A-frame / straight / scaffold / stair positions, rubber feet"
+    },
+    "images": [
+      "/products/tools-equipment/multi-purpose-ladder-4x6/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-BRUSH-CUTTER",
+    "name": "Petrol Brush Cutter (Grass Cutter) with Blade",
+    "category": "home-garden",
+    "price": 650000,
+    "description": "A powerful petrol brush cutter for clearing grass, weeds and bush in compounds, farms, schools and roadsides. The cutting blade and guard handle thick growth, and the bike-style handlebar spreads the weight for comfortable, controlled cutting.",
+    "specifications": {
+      "Type": "Petrol brush cutter",
+      "Use": "Outdoor"
+    },
+    "images": [
+      "/products/home-garden/petrol-brush-cutter/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-TELESCOPIC-LADDER-3M",
+    "name": "Telescopic Aluminium Ladder 3m",
+    "category": "tools-equipment",
+    "price": 550000,
+    "description": "A telescopic aluminium ladder that extends to 3 metres and slides down to a compact size for storage and transport. Each rung locks into place, and rubber feet grip the floor: ideal for homes, shops, offices and technicians.",
+    "specifications": {
+      "Type": "Telescopic extension ladder",
+      "Pack Size": "Extends to 3 m",
+      "Features": "Lockable rungs, rubber feet"
+    },
+    "images": [
+      "/products/tools-equipment/telescopic-aluminium-ladder-3m/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-STEP-LADDER-3",
+    "name": "Foldable Steel Step Ladder – 3 Steps",
+    "category": "tools-equipment",
+    "price": 180000,
+    "description": "A sturdy foldable step ladder with 3 wide anti-slip steps and a padded top handrail for safe use around the home, kitchen, store and office. It opens in seconds and folds flat to store behind a door.",
+    "specifications": {
+      "Type": "Foldable step ladder",
+      "Pack Size": "3 steps",
+      "Features": "Anti-slip steps, top handrail, folds flat"
+    },
+    "images": [
+      "/products/tools-equipment/foldable-step-ladder-3-steps/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-STEP-LADDER-4",
+    "name": "Foldable Steel Step Ladder – 4 Steps",
+    "category": "tools-equipment",
+    "price": 210000,
+    "description": "A sturdy foldable step ladder with 4 wide anti-slip steps and a padded top handrail for safe use around the home, kitchen, store and office. It opens in seconds and folds flat to store behind a door.",
+    "specifications": {
+      "Type": "Foldable step ladder",
+      "Pack Size": "4 steps",
+      "Features": "Anti-slip steps, top handrail, folds flat"
+    },
+    "images": [
+      "/products/tools-equipment/foldable-step-ladder-4-steps/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-STEP-LADDER-5",
+    "name": "Foldable Steel Step Ladder – 5 Steps",
+    "category": "tools-equipment",
+    "price": 250000,
+    "description": "A sturdy foldable step ladder with 5 wide anti-slip steps and a padded top handrail for safe use around the home, kitchen, store and office. It opens in seconds and folds flat to store behind a door.",
+    "specifications": {
+      "Type": "Foldable step ladder",
+      "Pack Size": "5 steps",
+      "Features": "Anti-slip steps, top handrail, folds flat"
+    },
+    "images": [
+      "/products/tools-equipment/foldable-step-ladder-5-steps/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-STEP-LADDER-6",
+    "name": "Foldable Steel Step Ladder – 6 Steps",
+    "category": "tools-equipment",
+    "price": 290000,
+    "description": "A sturdy foldable step ladder with 6 wide anti-slip steps and a padded top handrail for safe use around the home, kitchen, store and office. It opens in seconds and folds flat to store behind a door.",
+    "specifications": {
+      "Type": "Foldable step ladder",
+      "Pack Size": "6 steps",
+      "Features": "Anti-slip steps, top handrail, folds flat"
+    },
+    "images": [
+      "/products/tools-equipment/foldable-step-ladder-6-steps/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-ERGONOMIC-DUAL-BACK-CHAIR",
+    "name": "Executive Ergonomic Office Chair with Dual Back Support",
+    "category": "furniture",
+    "price": 2500000,
+    "description": "A premium ergonomic chair with a split, dual-pad backrest that supports each side of the spine separately, a contoured seat and adjustable armrests. It is built for long working days in executive offices, clinics and home offices.",
+    "specifications": {
+      "Type": "Executive ergonomic office chair",
+      "Material": "PU leather, chrome frame",
+      "Colours": "Black",
+      "Features": "Dual back support, adjustable armrests, swivel, castor wheels"
+    },
+    "images": [
+      "/products/furniture/ergonomic-dual-back-office-chair/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-CEO-CHAIR-WOOD-ARMS",
+    "name": "Top CEO Executive Office Chair with Wooden Arms",
+    "category": "furniture",
+    "price": 1800000,
+    "description": "A luxurious high-back executive chair with deep tufted leather padding, polished wooden armrests and a matching wooden five-star base. A classic boardroom and CEO office chair that reclines and swivels smoothly.",
+    "specifications": {
+      "Type": "Executive office chair",
+      "Material": "Leather upholstery, wooden arms and base",
+      "Colours": "Tan",
+      "Features": "High back, recline, swivel, castor wheels"
+    },
+    "images": [
+      "/products/furniture/top-ceo-executive-chair-wooden-arms/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-CEO-RECLINER-FOOTREST",
+    "name": "CEO Executive Reclining Office Chair with Footrest",
+    "category": "furniture",
+    "price": 1800000,
+    "description": "A plush executive chair with a soft padded headrest, wide armrests and a pull-out footrest so you can lean back and rest between meetings. It swivels and rolls on a chrome base.",
+    "specifications": {
+      "Type": "Executive reclining office chair",
+      "Material": "PU leather, chrome base",
+      "Colours": "Grey",
+      "Features": "Recline, pull-out footrest, swivel, castor wheels"
+    },
+    "images": [
+      "/products/furniture/ceo-executive-recliner-footrest/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-VISITOR-CHAIRS-3",
+    "name": "Mesh Visitor Chairs – Set of 3",
+    "category": "furniture",
+    "price": 750000,
+    "description": "Three matching mesh-back visitor chairs on sturdy chrome sled bases, ideal for receptions, waiting areas, meeting rooms and offices. The breathable mesh back and padded seat keep guests comfortable.",
+    "specifications": {
+      "Type": "Visitor / waiting chairs",
+      "Pieces": "3 chairs",
+      "Material": "Mesh back, padded seat, chrome frame",
+      "Colours": "Black"
+    },
+    "images": [
+      "/products/furniture/mesh-visitor-chairs-set-of-3/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-TRIPLE-WAITING-BENCH",
+    "name": "3-Seater Waiting Bench with Cushions",
+    "category": "furniture",
+    "price": 960000,
+    "description": "A strong 3-seater waiting bench for hospitals, banks, offices, schools and airports. The steel frame holds three cushioned seats with armrests at each end, making a neat, hard-wearing seating row for busy waiting areas.",
+    "specifications": {
+      "Type": "Waiting bench",
+      "Pieces": "3 seats on one frame",
+      "Material": "Steel frame, cushioned PU seats",
+      "Colours": "Black and silver"
+    },
+    "images": [
+      "/products/furniture/3-seater-waiting-bench/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-EXEC-CHAIR-BLACK",
+    "name": "Executive Office Chair – Black Leather",
+    "category": "furniture",
+    "price": 750000,
+    "description": "A comfortable high-back executive chair with thick padded leather cushioning, curved silver armrests and a strong five-star base. It swivels, adjusts in height and suits managers' offices, receptions and home offices.",
+    "specifications": {
+      "Type": "Executive office chair",
+      "Material": "PU leather, metal base",
+      "Colours": "Black",
+      "Features": "High back, height adjustable, swivel, castor wheels"
+    },
+    "images": [
+      "/products/furniture/executive-office-chair-black/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-FOLDING-TABLE-WHITE",
+    "name": "Mobile Foldable Table with Carry Handle",
+    "category": "furniture",
+    "price": 430000,
+    "description": "A strong white folding table that halves into a briefcase shape with a carry handle. Set it up in seconds for events, markets, outreach, training rooms or extra space at home, then fold it away.",
+    "specifications": {
+      "Type": "Foldable table",
+      "Material": "Plastic top, steel legs",
+      "Colours": "White",
+      "Features": "Folds in half, carry handle"
+    },
+    "images": [
+      "/products/furniture/mobile-foldable-table/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-OFFICE-CHAIR-HIGH-MESH",
+    "name": "High-Back Mesh Office Chair",
+    "category": "furniture",
+    "price": 450000,
+    "description": "A slim high-back office chair with a breathable mesh backrest, padded seat and armrests on a chrome five-star base with castor wheels. The gas lift adjusts the height, and it swivels for easy movement at the desk.",
+    "specifications": {
+      "Type": "Office chair",
+      "Material": "Mesh back, padded seat, chrome base",
+      "Colours": "Black",
+      "Features": "Height adjustable, swivel, castor wheels"
+    },
+    "images": [
+      "/products/furniture/high-back-mesh-office-chair/main.jpg"
+    ]
+  },
+  {
+    "sku": "BOSCH-GBH-2-26-DRE",
+    "model": "GBH 2-26 DRE",
+    "name": "Bosch GBH 2-26 DRE Professional Rotary Hammer",
+    "category": "tools-equipment",
+    "price": 850000,
+    "description": "Bosch's popular all-round SDS-plus rotary hammer for drilling into concrete, brick, steel and wood, and for light chiselling. The 800W motor and 2.7-joule hammer action drill fast, the overload clutch protects you if the bit jams, and it comes in a carry case with a side handle and chuck.",
+    "specifications": {
+      "Brand": "Bosch",
+      "Model": "GBH 2-26 DRE Professional",
+      "Type": "Rotary hammer (SDS-plus)",
+      "Power Source": "Electric, 800 W",
+      "In the Box": "Rotary hammer, side handle, chuck, carry case",
+      "Features": "2.7 J impact energy; drills up to 26 mm in concrete, 13 mm in steel, 30 mm in wood; rotation stop for chiselling; overload clutch"
+    },
+    "images": [
+      "/products/tools-equipment/bosch-gbh-2-26-dre/main.jpg"
     ]
   }
 ]
