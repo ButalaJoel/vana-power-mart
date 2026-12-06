@@ -3,18 +3,236 @@
     "slug": "water-dispensers",
     "name": "Water Dispensers",
     "specificationFields": [
-      { "label": "Brand", "type": "text" },
-      { "label": "Model", "type": "text" },
-      { "label": "Colour", "type": "text" },
-      { "label": "Taps", "type": "text" },
-      { "label": "Cooling Type", "type": "select", "options": ["Compressor", "Electronic"] },
-      { "label": "Cooling Temperature", "type": "text" },
-      { "label": "Heating Temperature", "type": "text" },
-      { "label": "Hot Tank", "type": "text" },
-      { "label": "Cold Tank", "type": "text" },
-      { "label": "Storage Cabinet", "type": "select", "options": ["Yes", "No"] },
-      { "label": "Child Lock", "type": "select", "options": ["Yes", "No"] },
-      { "label": "Warranty", "type": "text" }
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Colour",
+        "type": "text"
+      },
+      {
+        "label": "Taps",
+        "type": "text"
+      },
+      {
+        "label": "Cooling Type",
+        "type": "select",
+        "options": [
+          "Compressor",
+          "Electronic"
+        ]
+      },
+      {
+        "label": "Cooling Temperature",
+        "type": "text"
+      },
+      {
+        "label": "Heating Temperature",
+        "type": "text"
+      },
+      {
+        "label": "Hot Tank",
+        "type": "text"
+      },
+      {
+        "label": "Cold Tank",
+        "type": "text"
+      },
+      {
+        "label": "Storage Cabinet",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "label": "Child Lock",
+        "type": "select",
+        "options": [
+          "Yes",
+          "No"
+        ]
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "generators",
+    "name": "Generators",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Fuel Type",
+        "type": "text"
+      },
+      {
+        "label": "Rated Power",
+        "type": "text"
+      },
+      {
+        "label": "Max Power",
+        "type": "text"
+      },
+      {
+        "label": "Engine",
+        "type": "text"
+      },
+      {
+        "label": "Start Type",
+        "type": "text"
+      },
+      {
+        "label": "Outlets",
+        "type": "text"
+      },
+      {
+        "label": "Fuel Tank",
+        "type": "text"
+      },
+      {
+        "label": "Voltage Regulation",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "tools-equipment",
+    "name": "Tools & Equipment",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Power Source",
+        "type": "text"
+      },
+      {
+        "label": "Battery",
+        "type": "text"
+      },
+      {
+        "label": "Pressure",
+        "type": "text"
+      },
+      {
+        "label": "In the Box",
+        "type": "text"
+      },
+      {
+        "label": "Pack Size",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "bedding",
+    "name": "Bedding",
+    "specificationFields": [
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Size",
+        "type": "text"
+      },
+      {
+        "label": "Colours",
+        "type": "text"
+      },
+      {
+        "label": "Material",
+        "type": "text"
+      },
+      {
+        "label": "Pieces",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "home-garden",
+    "name": "Home & Garden",
+    "specificationFields": [
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Material",
+        "type": "text"
+      },
+      {
+        "label": "Size",
+        "type": "text"
+      },
+      {
+        "label": "Colour",
+        "type": "text"
+      },
+      {
+        "label": "Use",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "lighting",
+    "name": "Lighting",
+    "specificationFields": [
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Light Colour",
+        "type": "text"
+      },
+      {
+        "label": "Mounting",
+        "type": "text"
+      },
+      {
+        "label": "Use",
+        "type": "text"
+      },
+      {
+        "label": "Power",
+        "type": "text"
+      }
     ]
   }
 ]

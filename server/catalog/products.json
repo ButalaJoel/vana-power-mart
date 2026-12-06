@@ -67,5 +67,205 @@
     "images": [
       "/products/water-dispensers/roch-water-dispenser-rwd-110c-c-w/main.jpg"
     ]
+  },
+  {
+    "sku": "EPM-9000A-S",
+    "model": "EPM-9000A-S",
+    "name": "Edon Promax EPM-9000A-S Petrol Generator with Electric Start",
+    "category": "generators",
+    "price": 4500000,
+    "description": "A heavy-duty Edon Promax petrol generator for homes, shops and work sites that need serious backup power. It starts with a key, runs on a strong steel frame with wheels for moving it around, and gives you two standard 230V sockets plus a heavy-duty IP44 socket. A volt meter, DC breaker and oil alert light let you keep an eye on it while it runs.",
+    "specifications": {
+      "Brand": "Edon Promax",
+      "Model": "EPM-9000A-S",
+      "Fuel Type": "Petrol",
+      "Start Type": "Electric (key) start with 12V battery",
+      "Outlets": "2 × 230V sockets, 1 × 230V IP44 heavy-duty socket, 12V DC output",
+      "Voltage Regulation": "Volt meter, DC breaker, oil alert"
+    },
+    "images": [
+      "/products/generators/edon-promax-epm-9000a-s/main.jpg"
+    ]
+  },
+  {
+    "sku": "RWD-5200",
+    "model": "RWD-5200",
+    "name": "Edon RWD-5200 Petrol Generator 4kVA with AVR",
+    "category": "generators",
+    "price": 2500000,
+    "description": "A dependable 4kVA Edon petrol generator for home and small-business backup. Automatic voltage regulation (AVR) keeps the power steady for sensitive appliances, and the tubular steel frame protects it and makes it easy to carry. A volt meter on the panel shows the output at a glance.",
+    "specifications": {
+      "Brand": "Edon",
+      "Model": "RWD-5200",
+      "Fuel Type": "Petrol",
+      "Rated Power": "4 kVA",
+      "Voltage Regulation": "AVR (automatic voltage regulator)"
+    },
+    "images": [
+      "/products/generators/edon-rwd-5200/main.jpg"
+    ]
+  },
+  {
+    "sku": "PT-3300",
+    "model": "PT-3300",
+    "name": "Edon PT-3300 Petrol Generator 3.3kW with AVR",
+    "category": "generators",
+    "price": 1600000,
+    "description": "A compact Edon petrol generator rated at 3 kW, with up to 3.3 kW at peak, ideal for keeping lights, a TV, a fridge and phones running during power cuts. It has two 220V sockets, a 12V DC output for charging batteries and a 15-litre fuel tank for long running times.",
+    "specifications": {
+      "Brand": "Edon",
+      "Model": "PT-3300",
+      "Fuel Type": "Petrol",
+      "Rated Power": "3 kW",
+      "Max Power": "3.3 kW",
+      "Engine": "4-stroke, air-cooled",
+      "Start Type": "Manual (recoil) start",
+      "Outlets": "2 × 220V sockets, 12V DC output",
+      "Fuel Tank": "15 L",
+      "Voltage Regulation": "AVR, volt meter, fuse"
+    },
+    "images": [
+      "/products/generators/edon-pt-3300/main.jpg"
+    ]
+  },
+  {
+    "sku": "DCW-MK2800",
+    "model": "DCW-MK2800",
+    "name": "Mokeeta DCW-MK2800 Diesel High Pressure Washer",
+    "category": "tools-equipment",
+    "price": 3500000,
+    "description": "A heavy-duty diesel pressure washer for car washes, compounds, farms and work sites, with no need for mains electricity. It comes with five quick-change nozzles for everything from a powerful pinpoint jet to a wide rinse, a pressure gauge to monitor output, and a wheeled frame so one person can move it.",
+    "specifications": {
+      "Brand": "Mokeeta",
+      "Model": "DCW-MK2800",
+      "Type": "High pressure washer",
+      "Power Source": "Diesel engine",
+      "In the Box": "Washer with 5 quick-change nozzles (0°, 15°, 25°, 40° and soap/wide), pressure gauge"
+    },
+    "images": [
+      "/products/tools-equipment/mokeeta-dcw-mk2800/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SPRAY-GUN-CORDLESS",
+    "name": "Cordless Rechargeable Paint Spray Gun with 2 Batteries",
+    "category": "tools-equipment",
+    "price": 450000,
+    "description": "Paint walls, gates, furniture and fences faster with this cordless spray gun. It runs on rechargeable batteries, so there is no cable or compressor to drag around, and it comes with a spare battery so you can keep working while the other one charges.",
+    "specifications": {
+      "Type": "Paint spray gun",
+      "Power Source": "Rechargeable battery (cordless)",
+      "In the Box": "Spray gun, paint container, 2 batteries"
+    },
+    "images": [
+      "/products/tools-equipment/cordless-paint-spray-gun/main.jpg"
+    ]
+  },
+  {
+    "sku": "3906-300-18-100",
+    "model": "3906-300-18-100",
+    "name": "Bahco Sandflex Bi-Metal Hacksaw Blades 300mm 18TPI – Pack of 100",
+    "category": "tools-equipment",
+    "price": 250000,
+    "description": "Genuine Bahco Sandflex bi-metal hacksaw blades, known for being almost unbreakable and staying sharp for a long time. The 18 teeth-per-inch blade suits general metal cutting, including steel and stainless steel pipes and bars, making this pack a workshop and hardware-store favourite.",
+    "specifications": {
+      "Brand": "Bahco Sandflex",
+      "Model": "3906-300-18-100",
+      "Type": "Bi-metal hacksaw blades, 300 mm (12 in), 18 TPI",
+      "Pack Size": "100 blades (10 packs of 10)"
+    },
+    "images": [
+      "/products/tools-equipment/bahco-sandflex-3906-300-18/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-GRASS-CARPET-25M",
+    "name": "Artificial Grass Carpet – 25 Metre Roll",
+    "category": "home-garden",
+    "price": 1300000,
+    "description": "Thick, soft artificial grass that stays green all year with no watering or mowing. Use it for compounds, balconies, play areas, events and shop displays. Sold as a full 25-metre roll.",
+    "specifications": {
+      "Type": "Artificial grass carpet",
+      "Size": "25 m roll",
+      "Colour": "Two-tone green",
+      "Use": "Indoor and outdoor"
+    },
+    "images": [
+      "/products/home-garden/artificial-grass-carpet-25m/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-CEILING-NET",
+    "name": "Ceiling-Mounted Square Mosquito Net with Lace Trim",
+    "category": "bedding",
+    "price": 950000,
+    "description": "An elegant square mosquito net that fixes to the ceiling over the bed, with a frilled lace border and draped sides for a hotel-style bedroom. It keeps mosquitoes out while adding a soft, decorative finish to the room.",
+    "specifications": {
+      "Type": "Ceiling-mounted mosquito net",
+      "Colours": "White, cream, pink, gold"
+    },
+    "images": [
+      "/products/bedding/ceiling-mosquito-net/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-RAIL-STAND-NET",
+    "name": "Rail Stand Mosquito Net with Embroidered Canopy",
+    "category": "bedding",
+    "price": 250000,
+    "description": "A free-standing rail mosquito net that fits around the bed with no drilling into the ceiling. The embroidered canopy and flowing curtains give the bedroom a neat, royal look while keeping mosquitoes out.",
+    "specifications": {
+      "Type": "Rail stand mosquito net",
+      "Colours": "Purple, pink, gold, white"
+    },
+    "images": [
+      "/products/bedding/rail-stand-mosquito-net/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-KIDS-BEDCOVER",
+    "name": "Kids Cartoon Print Bedcover Set",
+    "category": "bedding",
+    "price": 170000,
+    "description": "Bright, colourful cartoon-print bedcover sets that make bedtime fun for children. Each set comes with matching pillowcases. Several designs are available: tell us your choice when you order.",
+    "specifications": {
+      "Type": "Bedcover set with pillowcases",
+      "Colours": "Several cartoon designs"
+    },
+    "images": [
+      "/products/bedding/kids-cartoon-bedcover-set/main.jpg",
+      "/products/bedding/kids-cartoon-bedcover-set/2.jpg",
+      "/products/bedding/kids-cartoon-bedcover-set/3.jpg",
+      "/products/bedding/kids-cartoon-bedcover-set/4.jpg"
+    ]
+  },
+  {
+    "sku": "DM-MATTRESS-PROTECTOR",
+    "name": "Fitted Mattress Protector with Elastic Edges",
+    "category": "bedding",
+    "price": 170000,
+    "description": "A fitted mattress protector with elastic all round, so it grips the mattress and stays smooth and in place. It keeps your mattress clean and fresh and comes in several soft colours.",
+    "specifications": {
+      "Type": "Fitted mattress protector",
+      "Colours": "Grey, blue, pink, cream, white"
+    },
+    "images": [
+      "/products/bedding/fitted-mattress-protector/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-LED-WALL-LIGHT",
+    "name": "LED Wall Light – Black Frame",
+    "category": "lighting",
+    "price": 50000,
+    "description": "A modern LED wall light with a black frame and frosted panel that gives a soft, even glow. Great for gates, verandas, corridors and living rooms. Available in warm white or cool white light.",
+    "specifications": {
+      "Type": "LED wall light",
+      "Light Colour": "Warm white or cool white",
+      "Mounting": "Wall"
+    },
+    "images": [
+      "/products/lighting/led-wall-light/main.jpg"
+    ]
   }
 ]
