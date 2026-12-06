@@ -2,7 +2,7 @@ import 'dotenv/config'
 // Import the Express application using the ESM-compatible file extension.
 import app from './app.js'
 import { BRAND_NAME } from './lib/brand.js'
-import { runCatalogImport } from './lib/catalogImport.js'
+import { applyCatalogUpdates, runCatalogImport } from './lib/catalogImport.js'
 
 // Refuse to start a live shop with settings that would put money or
 // accounts at risk. Only applies when NODE_ENV=production.
@@ -59,5 +59,16 @@ async function autoImportCatalog() {
     )
   } catch (error) {
     console.error('Catalogue auto-import failed:', error)
+  }
+  try {
+    const { applied, skipped } = await applyCatalogUpdates('auto-import')
+    if (applied.length || skipped.length) {
+      console.log(
+        `Catalogue updates: ${applied.length} applied` +
+          (skipped.length ? `, ${skipped.length} skipped (${skipped.map((s) => `${s.id}: ${s.reason}`).join('; ')})` : ''),
+      )
+    }
+  } catch (error) {
+    console.error('Catalogue updates failed:', error)
   }
 }

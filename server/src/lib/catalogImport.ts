@@ -274,3 +274,104 @@ export async function runCatalogImport(actor: string) {
 
   return { plan, created, failed };
 }
+
+// ---------------------------------------------------------------------------
+// One-off corrections to products that are already in the shop, kept in
+// server/catalog/updates.json. Each entry has a unique "id" and is applied
+// once: the id is stored in the audit log (entity "CatalogUpdate"), so a
+// later start skips it. Only the fields listed under "set" change;
+// "specifications" are merged into the existing ones.
+
+interface CatalogUpdate {
+  id: string;
+  sku: string;
+  set: {
+    name?: string;
+    description?: string;
+    price?: number;
+    oldPrice?: number | null;
+    specifications?: Record<string, string | number | boolean>;
+    images?: string[];
+  };
+}
+
+export async function applyCatalogUpdates(actor: string) {
+  let updates: CatalogUpdate[];
+  try {
+    updates = await readJson<CatalogUpdate[]>("updates.json");
+  } catch (error) {
+    if ((error as NodeJS.ErrnoException)?.code === "ENOENT") return { applied: [], skipped: [] };
+    throw error;
+  }
+
+  const done = new Set(
+    (await prisma.auditLog.findMany({ where: { entity: "CatalogUpdate" }, select: { entityId: true } })).map(
+      (row) => row.entityId,
+    ),
+  );
+  const applied: string[] = [];
+  const skipped: Array<{ id: string; reason: string }> = [];
+
+  for (const update of updates) {
+    if (!update.id || done.has(update.id)) continue;
+    const { set } = update;
+    if (set.price !== undefined && (!Number.isFinite(set.price) || set.price <= 0)) {
+      skipped.push({ id: update.id, reason: "Price must be a number above 0." });
+      continue;
+    }
+    const product = await prisma.product.findUnique({
+      where: { sku: update.sku },
+      select: { id: true, specifications: true, variants: { select: { id: true, specifications: true } } },
+    });
+    if (!product) {
+      skipped.push({ id: update.id, reason: `No product with SKU ${update.sku}.` });
+      continue;
+    }
+
+    const merge = (current: unknown) =>
+      ({
+        ...((current && typeof current === "object" ? current : {}) as Record<string, unknown>),
+        ...(set.specifications ?? {}),
+      }) as Prisma.InputJsonValue;
+    const price = set.price !== undefined ? new Prisma.Decimal(Math.round(set.price)) : undefined;
+    const compareAtPrice =
+      set.oldPrice === undefined ? undefined : set.oldPrice === null ? null : new Prisma.Decimal(Math.round(set.oldPrice));
+
+    await prisma.$transaction(async (tx) => {
+      await tx.product.update({
+        where: { id: product.id },
+        data: {
+          ...(set.name ? { name: set.name.trim() } : {}),
+          ...(set.description !== undefined ? { description: set.description.trim() || null } : {}),
+          ...(price ? { price } : {}),
+          ...(compareAtPrice !== undefined ? { compareAtPrice } : {}),
+          ...(set.images ? { imageUrls: set.images } : {}),
+          ...(set.specifications ? { specifications: merge(product.specifications) } : {}),
+        },
+      });
+      // Keep the product's variant(s) in step for price and details.
+      for (const variant of product.variants) {
+        await tx.productVariant.update({
+          where: { id: variant.id },
+          data: {
+            ...(price ? { price } : {}),
+            ...(compareAtPrice !== undefined ? { compareAtPrice } : {}),
+            ...(set.specifications ? { specifications: merge(variant.specifications) } : {}),
+          },
+        });
+      }
+      await tx.auditLog.create({
+        data: {
+          actor,
+          action: "catalog.update",
+          entity: "CatalogUpdate",
+          entityId: update.id,
+          details: { sku: update.sku, fields: Object.keys(set) },
+        },
+      });
+    });
+    applied.push(update.id);
+  }
+
+  return { applied, skipped };
+}

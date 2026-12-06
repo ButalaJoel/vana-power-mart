@@ -1,0 +1,56 @@
+[
+  {
+    "id": "2026-12-06-epm-9000a-s-specs",
+    "sku": "EPM-9000A-S",
+    "set": {
+      "name": "Edon Promax EPM-9000A-S 8kW Petrol Generator with Electric Start",
+      "description": "A heavy-duty 8kW Edon Promax petrol generator (9kW peak) for homes, shops and work sites that need serious backup power. It starts with a key, has automatic voltage regulation (AVR) to protect sensitive appliances, and a 25-litre tank for long running times. Two standard 230V sockets plus a heavy-duty IP44 socket, a volt meter, DC breaker and oil alert light are on the panel, and the steel frame with wheels makes it easy to move.",
+      "specifications": {
+        "Rated Power": "8 kW",
+        "Max Power": "9 kW",
+        "Engine": "Single-cylinder, 4-stroke",
+        "Fuel Tank": "25 L",
+        "Voltage Regulation": "AVR, volt meter, DC breaker, oil alert"
+      }
+    }
+  },
+  {
+    "id": "2026-12-06-spray-gun-brand",
+    "sku": "DM-SPRAY-GUN-CORDLESS",
+    "set": {
+      "name": "Edon Promax 18V Cordless Paint Spray Gun with 2 Batteries",
+      "description": "Paint walls, gates, furniture and fences faster with this 18V cordless spray gun. It runs on rechargeable lithium-ion batteries, so there is no cable or compressor to drag around, and it comes with a spare battery so you can keep working while the other one charges. The spray pattern and paint flow adjust for an even finish, and the aluminium paint container holds plenty of paint between refills.",
+      "specifications": {
+        "Brand": "Edon Promax",
+        "Model": "EPM-ASG-18A",
+        "Battery": "18V lithium-ion (2 included)",
+        "In the Box": "Spray gun, aluminium paint container, 2 batteries, charger"
+      }
+    }
+  },
+  {
+    "id": "2026-12-06-led-wall-light-power",
+    "sku": "DM-LED-WALL-LIGHT",
+    "set": {
+      "specifications": { "Power": "12 W" }
+    }
+  },
+  {
+    "id": "2026-12-06-mattress-protector-sizes",
+    "sku": "DM-MATTRESS-PROTECTOR",
+    "set": {
+      "description": "A fitted mattress protector with elastic all round, so it grips the mattress and stays smooth and in place. It keeps your mattress clean and fresh, comes in several soft colours and fits 5×6, 6×6 and orthopaedic mattresses: tell us your size when you order.",
+      "specifications": { "Size": "5×6, 6×6, orthopaedic" }
+    }
+  },
+  {
+    "id": "2026-12-06-grass-carpet-per-metre",
+    "sku": "DM-GRASS-CARPET-25M",
+    "set": {
+      "name": "Artificial Grass Carpet – Price per Metre",
+      "price": 65000,
+      "description": "Thick, soft artificial grass that stays green all year with no watering or mowing. Use it for compounds, balconies, play areas, events and shop displays. Priced per metre: set the quantity to the number of metres you need. Full rolls are 25 metres.",
+      "specifications": { "Size": "Sold per metre (full roll 25 m)" }
+    }
+  }
+]

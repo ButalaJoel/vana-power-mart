@@ -25,3 +25,16 @@ anything changes.
 - New products start with 0 stock. They can still be ordered (Awaiting Stock);
   the team confirms with the supplier.
 - Safe to run again: it only adds what is new. Every import is in the audit log.
+
+## Changing products that are already in the shop
+
+Add an entry to `updates.json`:
+
+```json
+{ "id": "2026-12-06-what-changed", "sku": "PT-3300", "set": { "price": 1650000, "specifications": { "Warranty": "1 year" } } }
+```
+
+- `id` must be new and unique; each update runs **once** (recorded in the audit log).
+- `set` can contain `name`, `description`, `price`, `oldPrice`, `specifications` (merged into the
+  existing ones) and `images`. Nothing else changes.
+- Small changes can also be made by hand in Admin → Products.
