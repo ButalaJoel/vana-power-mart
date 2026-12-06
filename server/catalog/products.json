@@ -418,16 +418,287 @@
   },
   {
     "sku": "DM-WHITE-TOWEL",
-    "name": "White Bath Towel",
+    "name": "Bath Towel – White & Colours",
     "category": "home-textiles",
     "price": 65000,
-    "description": "A soft, absorbent white bath towel with a woven border, the classic hotel look for your home, guest house or hotel.",
+    "description": "A soft, absorbent bath towel with a woven border, in classic hotel white or a range of bright colours, all at the same price. Tell us your colour when you order.",
     "specifications": {
       "Type": "Bath towel",
-      "Colours": "White"
+      "Colours": "White, green, purple, sky blue, peach, maroon, cream, grey, royal blue, coral, turquoise, pink"
     },
     "images": [
-      "/products/home-textiles/white-bath-towel/main.jpg"
+      "/products/home-textiles/white-bath-towel/main.jpg",
+      "/products/home-textiles/white-bath-towel/2.jpg"
+    ]
+  },
+  {
+    "sku": "CRX-007",
+    "model": "CRX-007",
+    "name": "Cortina CRX-007 Dual 12\" Trolley Party Speaker with Microphones",
+    "category": "electronics",
+    "price": 850000,
+    "description": "A big, loud Cortina party speaker with two 12-inch drivers and colourful LED disco lights, made for parties, churches, events and outdoor gatherings. It plays music from USB and SD cards, has an FM radio and a recording function, and comes with microphones and a remote control. The trolley handle and wheels make it easy to move.",
+    "specifications": {
+      "Brand": "Cortina",
+      "Model": "CRX-007",
+      "Type": "Portable trolley speaker",
+      "Speaker Size": "Dual 12\"",
+      "Connectivity": "USB, SD card, FM radio",
+      "Features": "Recording function, LED disco light with on/off switch, remote control",
+      "In the Box": "Speaker, 2 wireless microphones, 1 wired microphone, remote control"
+    },
+    "images": [
+      "/products/electronics/cortina-crx-007/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-BAR-STOOL-ARMREST",
+    "name": "Adjustable Swivel Bar Stool with Armrests",
+    "category": "furniture",
+    "price": 550000,
+    "description": "A comfortable, multipurpose high stool for kitchen counters, home bars, restaurants, reception desks and salon or makeup stations. The padded PU leather seat and backrest swivel all the way round, the gas lift raises and lowers the seat, and the chrome footrest and wide base keep it steady.",
+    "specifications": {
+      "Type": "Bar / counter stool with armrests",
+      "Material": "PU leather seat, chrome steel base",
+      "Colours": "Black",
+      "Features": "Height adjustable (gas lift), 360° swivel, footrest"
+    },
+    "images": [
+      "/products/furniture/swivel-bar-stool-armrests/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-OFFICE-CHAIR-MESH-ADJ",
+    "name": "Mesh Office Chair with Adjustable Armrests",
+    "category": "furniture",
+    "price": 550000,
+    "description": "A modern ergonomic office chair with a breathable mesh back that keeps you cool through long working days. The thick padded seat, height-adjustable armrests and smooth-rolling castors make it a great fit for home offices, workstations and receptions.",
+    "specifications": {
+      "Type": "Office chair",
+      "Material": "Mesh back, fabric seat, nylon base",
+      "Colours": "Black",
+      "Features": "Adjustable armrests, swivel, castor wheels"
+    },
+    "images": [
+      "/products/furniture/mesh-office-chair-adjustable-arms/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-OFFICE-CHAIR-MESH-CHROME",
+    "name": "Mid-Back Mesh Office Chair with Chrome Base",
+    "category": "furniture",
+    "price": 459000,
+    "description": "A popular mid-back office chair with a breathable mesh backrest, padded seat and fixed armrests. The gas lift adjusts the seat height and the chrome five-star base rolls smoothly on castor wheels: a smart, affordable choice for offices, schools and home desks.",
+    "specifications": {
+      "Type": "Office chair",
+      "Material": "Mesh back, fabric seat, chrome base",
+      "Colours": "Black",
+      "Features": "Height adjustable, swivel, castor wheels"
+    },
+    "images": [
+      "/products/furniture/mesh-office-chair-chrome-base/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-PLASTIC-TABLE-ROUND",
+    "name": "Round Plastic Table",
+    "category": "furniture",
+    "price": 250000,
+    "description": "A strong round plastic table for homes, gardens, restaurants, events and compounds. It is easy to clean, will not rust, and has a hole in the centre for a sun umbrella.",
+    "specifications": {
+      "Type": "Round table",
+      "Material": "Heavy-duty plastic",
+      "Colours": "Brown",
+      "Features": "Umbrella hole, indoor/outdoor"
+    },
+    "images": [
+      "/products/furniture/round-plastic-table/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-PLASTIC-TABLE-RECT",
+    "name": "Rectangular Plastic Table",
+    "category": "furniture",
+    "price": 250000,
+    "description": "A sturdy rectangular plastic table for dining, events, gardens and shops. Wide curved legs keep it stable, it wipes clean easily, and the centre hole takes a sun umbrella.",
+    "specifications": {
+      "Type": "Rectangular table",
+      "Material": "Heavy-duty plastic",
+      "Colours": "Green",
+      "Features": "Umbrella hole, indoor/outdoor"
+    },
+    "images": [
+      "/products/furniture/rectangular-plastic-table/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-RATTAN-SET-ARMCHAIRS",
+    "name": "Rattan-Style Table with 4 Armchairs",
+    "category": "furniture",
+    "price": 450000,
+    "description": "A stylish rattan-look dining or patio set: a square table and four armchairs with woven-pattern seats and backs on dark frames. Light, weather-resistant and easy to clean, ideal for verandas, gardens, cafés and dining rooms.",
+    "specifications": {
+      "Type": "Table and chairs set",
+      "Pieces": "1 table + 4 armchairs",
+      "Material": "Plastic, rattan-style finish",
+      "Colours": "Brown and black"
+    },
+    "images": [
+      "/products/furniture/rattan-style-table-4-armchairs/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-RATTAN-SET-BEIGE",
+    "name": "Rattan-Style Square Table with 4 Chairs – Beige",
+    "category": "furniture",
+    "price": 450000,
+    "description": "A neat beige dining or patio set with a rattan-style woven finish: one square table with an umbrella hole and four high-back chairs. Strong, weather-resistant and easy to clean, for homes, gardens, restaurants and events.",
+    "specifications": {
+      "Type": "Table and chairs set",
+      "Pieces": "1 table + 4 chairs",
+      "Material": "Plastic, rattan-style finish",
+      "Colours": "Beige",
+      "Features": "Umbrella hole"
+    },
+    "images": [
+      "/products/furniture/rattan-style-table-4-chairs-beige/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-STACKING-CHAIR-COLOUR",
+    "name": "Modern Stackable Plastic Chair",
+    "category": "furniture",
+    "price": 115000,
+    "description": "A sleek, one-piece modern chair in bright colours for homes, cafés, restaurants, schools and events. It is light, strong and stackable for easy storage.",
+    "specifications": {
+      "Type": "Stackable dining chair",
+      "Material": "Plastic",
+      "Colours": "Green, orange",
+      "Features": "Stackable, indoor/outdoor"
+    },
+    "images": [
+      "/products/furniture/modern-stackable-plastic-chair/main.jpg",
+      "/products/furniture/modern-stackable-plastic-chair/2.jpg"
+    ]
+  },
+  {
+    "sku": "DM-CHIAVARI-CHAIR",
+    "name": "Chiavari Event Chair",
+    "category": "furniture",
+    "price": 115000,
+    "description": "The classic Chiavari (Tiffany) chair with its elegant bamboo-style back, a favourite for weddings, parties, conferences and decorated events. Light, strong and stackable.",
+    "specifications": {
+      "Type": "Chiavari event chair",
+      "Material": "Plastic",
+      "Colours": "Blue",
+      "Features": "Stackable"
+    },
+    "images": [
+      "/products/furniture/chiavari-event-chair/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-TIPTOP-CORDLESS-DRILL",
+    "name": "Tiptop Tools Cordless Hammer Drill Kit",
+    "category": "tools-equipment",
+    "price": 400000,
+    "description": "A cordless hammer drill for drilling into wood, metal and masonry and for driving screws, with adjustable torque settings for control. It comes in a carry case with a set of drill bits, screwdriver bits, sockets and a flexible extension, so it is ready for home repairs and site work.",
+    "specifications": {
+      "Brand": "Tiptop Tools",
+      "Type": "Cordless hammer drill / driver",
+      "Power Source": "Rechargeable battery",
+      "In the Box": "Drill, carry case, drill bits, screwdriver bits, sockets, flexible extension"
+    },
+    "images": [
+      "/products/tools-equipment/tiptop-cordless-hammer-drill-kit/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-CORDLESS-TOOL-SET",
+    "name": "Cordless Drill Tool Set with 2 Batteries",
+    "category": "tools-equipment",
+    "price": 550000,
+    "description": "A complete tool kit in one hard case, built around a cordless drill with two batteries and a charger. It also includes a hammer, pliers, an adjustable wrench, a hacksaw, screwdrivers, a tape measure, a voltage tester, drill and wood bits, wall plugs and insulating tape: everything for home, office and site jobs.",
+    "specifications": {
+      "Type": "Tool set with cordless drill",
+      "Battery": "2 rechargeable batteries + charger",
+      "In the Box": "Cordless drill, hammer, 2 pliers, adjustable wrench, hacksaw, screwdrivers, tape measure, voltage tester, drill and wood bits, wall plugs, insulating tape, carry case"
+    },
+    "images": [
+      "/products/tools-equipment/cordless-drill-tool-set/main.jpg"
+    ]
+  },
+  {
+    "sku": "EDON-REEL-50M",
+    "name": "Edon Extension Cable Reel 50m – 3 Sockets",
+    "category": "tools-equipment",
+    "price": 350000,
+    "description": "A heavy-duty Edon cable reel for building sites, workshops, events and compounds. The 50-metre cable takes power far from the socket, and the three covered sockets keep out dust and water. The steel drum winds the cable away neatly and stands on its own frame with a carry handle.",
+    "specifications": {
+      "Brand": "Edon",
+      "Type": "Extension cable reel",
+      "Pack Size": "50 m cable",
+      "Features": "3 covered sockets, power indicator light, carry handle, stand"
+    },
+    "images": [
+      "/products/tools-equipment/edon-extension-reel-50m/main.jpg"
+    ]
+  },
+  {
+    "sku": "EDON-REEL-25M",
+    "name": "Edon Extension Cable Reel 25m – 3 Sockets",
+    "category": "tools-equipment",
+    "price": 250000,
+    "description": "A heavy-duty Edon cable reel with 25 metres of cable for workshops, sites, events and compounds. Three covered sockets keep out dust and water, and the steel drum keeps the cable neat, with a stand and carry handle.",
+    "specifications": {
+      "Brand": "Edon",
+      "Type": "Extension cable reel",
+      "Pack Size": "25 m cable",
+      "Features": "3 covered sockets, carry handle, stand"
+    },
+    "images": [
+      "/products/tools-equipment/edon-extension-reel-25m/main.jpg"
+    ]
+  },
+  {
+    "sku": "RFS-5200",
+    "model": "RFS-5200",
+    "name": "Maxmech RFS-5200 Petrol Generator 3.5kVA with AVR",
+    "category": "generators",
+    "price": 1800000,
+    "description": "A reliable Maxmech petrol generator rated at about 3.5kVA, for home and small-business backup. AVR keeps the voltage steady for sensitive appliances. It has two 230V sockets, a 12V DC output for charging batteries, a volt meter, DC and circuit breakers, and a sturdy tubular frame.",
+    "specifications": {
+      "Brand": "Maxmech",
+      "Model": "RFS-5200",
+      "Fuel Type": "Petrol",
+      "Rated Power": "3.5 kVA",
+      "Max Power": "3.8 kVA",
+      "Start Type": "Manual (recoil) start",
+      "Outlets": "2 × 230V sockets, 12V DC output",
+      "Voltage Regulation": "AVR, volt meter, DC and circuit breakers"
+    },
+    "images": [
+      "/products/generators/maxmech-rfs-5200/main.jpg"
+    ]
+  },
+  {
+    "sku": "RWD-5200A",
+    "model": "RWD-5200A",
+    "name": "Edon RWD-5200A Petrol Generator 4kVA – Key Start",
+    "category": "generators",
+    "price": 2100000,
+    "description": "A 4kVA Edon petrol generator with key (electric) start, so there is no pulling a cord. Automatic voltage regulation protects your appliances, and the wheels and handle make it easy to move around the compound. It has a volt meter, a circuit breaker and a heavy-duty 230V socket.",
+    "specifications": {
+      "Brand": "Edon",
+      "Model": "RWD-5200A",
+      "Fuel Type": "Petrol",
+      "Rated Power": "4 kVA",
+      "Start Type": "Electric (key) start with battery",
+      "Outlets": "230V heavy-duty socket",
+      "Voltage Regulation": "AVR, volt meter, circuit breaker"
+    },
+    "images": [
+      "/products/generators/edon-rwd-5200a/main.jpg"
     ]
   }
 ]

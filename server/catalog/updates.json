@@ -32,7 +32,9 @@
     "id": "2026-12-06-led-wall-light-power",
     "sku": "DM-LED-WALL-LIGHT",
     "set": {
-      "specifications": { "Power": "12 W" }
+      "specifications": {
+        "Power": "12 W"
+      }
     }
   },
   {
@@ -40,7 +42,9 @@
     "sku": "DM-MATTRESS-PROTECTOR",
     "set": {
       "description": "A fitted mattress protector with elastic all round, so it grips the mattress and stays smooth and in place. It keeps your mattress clean and fresh, comes in several soft colours and fits 5×6, 6×6 and orthopaedic mattresses: tell us your size when you order.",
-      "specifications": { "Size": "5×6, 6×6, orthopaedic" }
+      "specifications": {
+        "Size": "5×6, 6×6, orthopaedic"
+      }
     }
   },
   {
@@ -50,7 +54,24 @@
       "name": "Artificial Grass Carpet – Price per Metre",
       "price": 65000,
       "description": "Thick, soft artificial grass that stays green all year with no watering or mowing. Use it for compounds, balconies, play areas, events and shop displays. Priced per metre: set the quantity to the number of metres you need. Full rolls are 25 metres.",
-      "specifications": { "Size": "Sold per metre (full roll 25 m)" }
+      "specifications": {
+        "Size": "Sold per metre (full roll 25 m)"
+      }
+    }
+  },
+  {
+    "id": "2026-12-06-towels-colours",
+    "sku": "DM-WHITE-TOWEL",
+    "set": {
+      "name": "Bath Towel – White & Colours",
+      "description": "A soft, absorbent bath towel with a woven border, in classic hotel white or a range of bright colours, all at the same price. Tell us your colour when you order.",
+      "specifications": {
+        "Colours": "White, green, purple, sky blue, peach, maroon, cream, grey, royal blue, coral, turquoise, pink"
+      },
+      "images": [
+        "/products/home-textiles/white-bath-towel/main.jpg",
+        "/products/home-textiles/white-bath-towel/2.jpg"
+      ]
     }
   }
 ]

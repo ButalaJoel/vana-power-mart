@@ -260,5 +260,77 @@
         "type": "text"
       }
     ]
+  },
+  {
+    "slug": "furniture",
+    "name": "Furniture",
+    "specificationFields": [
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Material",
+        "type": "text"
+      },
+      {
+        "label": "Colours",
+        "type": "text"
+      },
+      {
+        "label": "Pieces",
+        "type": "text"
+      },
+      {
+        "label": "Size",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      }
+    ]
+  },
+  {
+    "slug": "electronics",
+    "name": "Electronics",
+    "specificationFields": [
+      {
+        "label": "Brand",
+        "type": "text"
+      },
+      {
+        "label": "Model",
+        "type": "text"
+      },
+      {
+        "label": "Type",
+        "type": "text"
+      },
+      {
+        "label": "Speaker Size",
+        "type": "text"
+      },
+      {
+        "label": "Connectivity",
+        "type": "text"
+      },
+      {
+        "label": "Features",
+        "type": "text"
+      },
+      {
+        "label": "In the Box",
+        "type": "text"
+      },
+      {
+        "label": "Power",
+        "type": "text"
+      },
+      {
+        "label": "Warranty",
+        "type": "text"
+      }
+    ]
   }
 ]
