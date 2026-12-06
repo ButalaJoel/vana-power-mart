@@ -1899,5 +1899,309 @@
     "images": [
       "/products/home-garden/sokany-sk-4012-garment-steamer/main.jpg"
     ]
+  },
+  {
+    "sku": "DM-DPLIGHT-STAND-FAN",
+    "name": "DP Light Standing Fan with 5 Blades",
+    "category": "electronics",
+    "price": 100000,
+    "description": "A sturdy electric standing fan from DP Light with five wide blades for a strong, cooling breeze. The height adjusts to suit your sofa or bed, the head oscillates to cool the whole room, and the push-button speed controls are easy to use. Ideal for homes, offices, shops and salons.",
+    "specifications": {
+      "Brand": "DP Light",
+      "Type": "Electric standing fan",
+      "Blades": "5",
+      "Power": "Mains (AC)",
+      "Features": "Adjustable height, oscillation, push-button speed control, round weighted base"
+    },
+    "images": [
+      "/products/electronics/dplight-standing-fan/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SECURITY-TORCH",
+    "name": "Rechargeable Long-Range Security Torch",
+    "category": "lighting",
+    "price": 50000,
+    "description": "A tough, rechargeable LED torch with a powerful long-range beam for security guards, night patrols, farms and power cuts. The large reflector throws light far, the battery level shows on the handle, and it recharges so there are no batteries to keep buying.",
+    "specifications": {
+      "Type": "Rechargeable LED torch",
+      "Beam": "Long range",
+      "Battery": "Built-in rechargeable",
+      "Features": "Battery level indicator, ribbed grip, large reflector"
+    },
+    "images": [
+      "/products/lighting/rechargeable-security-torch/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-EP-FRIDGE-GUARD",
+    "name": "Easy Power Fridge Guard – Voltage Protector 13A",
+    "category": "electronics",
+    "price": 35000,
+    "description": "Protects your fridge or freezer from power surges, low voltage and the power spikes that happen when electricity comes back after a blackout. It waits a few minutes before switching power back on, which protects the compressor. Lights show OFF, WAIT and ON.",
+    "specifications": {
+      "Brand": "Easy Power",
+      "Type": "Voltage protector",
+      "Rating": "13A",
+      "Features": "Surge and low-voltage protection, delay on power return, OFF/WAIT/ON indicator lights"
+    },
+    "images": [
+      "/products/electronics/easy-power-fridge-tv-guard/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-EP-TV-GUARD",
+    "name": "Easy Power TV Guard – Voltage Protector 13A",
+    "category": "electronics",
+    "price": 35000,
+    "description": "Protects your TV, decoder, DVD player and sound system from power surges, low voltage and dangerous spikes when power returns after a blackout. Lights show OFF, WAIT and ON, so you always know when it is safe.",
+    "specifications": {
+      "Brand": "Easy Power",
+      "Type": "Voltage protector",
+      "Rating": "13A",
+      "Features": "Surge and low-voltage protection, delay on power return, OFF/WAIT/ON indicator lights"
+    },
+    "images": [
+      "/products/electronics/easy-power-fridge-tv-guard/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-EP-GUARD-PAIR",
+    "name": "Easy Power Fridge Guard + TV Guard (Pair)",
+    "category": "electronics",
+    "price": 50000,
+    "description": "Save when you buy both: one Fridge Guard for your fridge or freezer and one TV Guard for your TV and electronics. Both protect against power surges, low voltage and spikes when electricity returns after a blackout, with OFF, WAIT and ON lights.",
+    "specifications": {
+      "Brand": "Easy Power",
+      "Type": "Voltage protector",
+      "Rating": "13A",
+      "Features": "Surge and low-voltage protection, delay on power return, OFF/WAIT/ON indicator lights"
+    },
+    "images": [
+      "/products/electronics/easy-power-fridge-tv-guard/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SOLAR-EMERGENCY-LAMP",
+    "name": "Rechargeable Solar Emergency Lamp with Hook",
+    "category": "lighting",
+    "price": 35000,
+    "description": "A small rechargeable lamp with its own solar panel on top: charge it in the sun or with the USB cable, then hang it by the hook in the house, shop, kiosk or tent. Perfect for power cuts, camping and homes without electricity.",
+    "specifications": {
+      "Type": "Solar rechargeable lamp",
+      "Charging": "Built-in solar panel or USB",
+      "Colours": "Blue or pink",
+      "Features": "Hanging hook, on/off switch"
+    },
+    "images": [
+      "/products/lighting/solar-emergency-lamp/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-SOLAR-INDOOR-FLOODLIGHT",
+    "name": "Rechargeable Solar Indoor & Outdoor Flood Light",
+    "category": "lighting",
+    "price": 50000,
+    "description": "A bright, portable rechargeable LED light with four panels of LEDs and a fold-out stand. Charge it and use it indoors during power cuts, or outside at night markets, building sites, camping and events. Waterproof (IP66) and tough.",
+    "specifications": {
+      "Type": "Rechargeable LED flood light",
+      "Charging": "Solar / rechargeable",
+      "Protection": "IP66 waterproof",
+      "Features": "Four LED panels, fold-out stand and handle"
+    },
+    "images": [
+      "/products/lighting/solar-rechargeable-flood-light/main.jpg"
+    ]
+  },
+  {
+    "sku": "KM-7605D",
+    "name": "Kamisafe KM-7605D Rechargeable Emergency Tube Light",
+    "category": "lighting",
+    "price": 50000,
+    "description": "A long-lasting rechargeable twin-tube light from Kamisafe. Charge it while power is on and it lights your home, shop or office for hours during blackouts. Slim, light and easy to hang or stand.",
+    "specifications": {
+      "Brand": "Kamisafe",
+      "Model": "KM-7605D",
+      "Type": "Rechargeable emergency light",
+      "Design": "Twin tube"
+    },
+    "images": [
+      "/products/lighting/kamisafe-km-7605d/main.jpg"
+    ]
+  },
+  {
+    "sku": "KM-7671",
+    "name": "Kamisafe KM-7671 Super-Bright Rechargeable Emergency Lamp",
+    "category": "lighting",
+    "price": 85000,
+    "description": "A super-bright, long-lasting rechargeable lamp from Kamisafe with a stylish orange and silver body. It gives strong light for the whole room during power cuts and stands upright on a table or shelf.",
+    "specifications": {
+      "Brand": "Kamisafe",
+      "Model": "KM-7671",
+      "Type": "Rechargeable emergency lamp",
+      "Colour": "Orange and silver"
+    },
+    "images": [
+      "/products/lighting/kamisafe-km-7671/main.jpg"
+    ]
+  },
+  {
+    "sku": "URB-6",
+    "name": "G&T URB-6 6-Way Extension Socket, 3m",
+    "category": "tools-equipment",
+    "price": 45000,
+    "description": "A 6-way G&T extension socket with universal sockets that take both 3-pin and 2-pin plugs, an individual coloured switch for each socket, and a long 3-metre cable. Neat and safe for TVs, computers, chargers and kitchen appliances.",
+    "specifications": {
+      "Brand": "G&T",
+      "Model": "URB-6",
+      "Type": "Extension socket",
+      "Sockets": "6 universal",
+      "Cable Length": "3 m",
+      "Features": "Individual switch per socket, UK 3-pin plug"
+    },
+    "images": [
+      "/products/tools-equipment/g-and-t-extension-socket/main.jpg"
+    ]
+  },
+  {
+    "sku": "URB-4",
+    "name": "G&T URB-4 4-Way Extension Socket, 3m",
+    "category": "tools-equipment",
+    "price": 35000,
+    "description": "A 4-way G&T extension socket with universal sockets that take both 3-pin and 2-pin plugs, an individual coloured switch for each socket, and a long 3-metre cable. Neat and safe for TVs, computers, chargers and kitchen appliances.",
+    "specifications": {
+      "Brand": "G&T",
+      "Model": "URB-4",
+      "Type": "Extension socket",
+      "Sockets": "4 universal",
+      "Cable Length": "3 m",
+      "Features": "Individual switch per socket, UK 3-pin plug"
+    },
+    "images": [
+      "/products/tools-equipment/g-and-t-extension-socket/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-GLASS-GAS-STOVE-2B",
+    "name": "2-Burner Tempered Glass Gas Stove",
+    "category": "kitchen-appliances",
+    "price": 77000,
+    "description": "A sleek two-burner table-top gas stove with a black tempered-glass top, stainless-steel trim and brass burners. Cook two pots at once, light it with the knobs, and wipe the glass clean in seconds.",
+    "specifications": {
+      "Type": "Table-top gas stove",
+      "Burners": "2 (brass)",
+      "Top": "Tempered glass",
+      "Colour": "Black and silver"
+    },
+    "images": [
+      "/products/kitchen-appliances/tempered-glass-gas-stove-2-burner/main.jpg"
+    ]
+  },
+  {
+    "sku": "DM-CASTON-GAS-STOVE-2B",
+    "name": "Caston 2-Burner Glass Gas Stove with Auto Ignition",
+    "category": "kitchen-appliances",
+    "price": 77000,
+    "description": "A stylish Caston household gas stove with a decorated tempered-glass top and two efficient brass burners. It lights with built-in auto ignition, uses gas economically and has a detachable drip tray for easy cleaning.",
+    "specifications": {
+      "Brand": "Caston",
+      "Type": "Table-top gas stove",
+      "Burners": "2 (brass)",
+      "Top": "Tempered glass",
+      "Ignition": "Automatic",
+      "Features": "Low gas consumption, detachable tray"
+    },
+    "images": [
+      "/products/kitchen-appliances/caston-glass-gas-stove-2-burner/main.jpg"
+    ]
+  },
+  {
+    "sku": "RMW-20LDG-A-W",
+    "name": "Roch RMW-20LDG-A Digital Microwave Oven 20L – White",
+    "category": "kitchen-appliances",
+    "price": 190000,
+    "description": "A modern 20-litre digital microwave from Roch with a clear display and quick-touch programmes for popcorn, potato, pizza, frozen vegetables, drinks and more. Reheat, defrost by time or weight, and cook with simple number buttons.",
+    "specifications": {
+      "Brand": "Roch",
+      "Model": "RMW-20LDG-A (W)",
+      "Capacity": "20 L",
+      "Type": "Digital microwave oven",
+      "Colour": "White",
+      "Features": "Digital display, auto-cook menus, time and weight defrost, clock and timer"
+    },
+    "images": [
+      "/products/kitchen-appliances/roch-rmw-20ldg-a-digital-microwave/main.jpg"
+    ]
+  },
+  {
+    "sku": "RMW-20LMG-A-W",
+    "name": "Roch RMW-20LMG-A Manual Microwave Oven 20L – White",
+    "category": "kitchen-appliances",
+    "price": 165000,
+    "description": "A Roch 20-litre microwave with simple manual dials for power and time/defrost, and a black glass door with a handle. Easy for anyone to use for reheating, defrosting and quick cooking.",
+    "specifications": {
+      "Brand": "Roch",
+      "Model": "RMW-20LMG-A (W)",
+      "Capacity": "20 L",
+      "Type": "Manual microwave oven",
+      "Colour": "White and black",
+      "Features": "Power level dial, timer and defrost dial, door handle"
+    },
+    "images": [
+      "/products/kitchen-appliances/roch-rmw-20lmg-a-manual-microwave/main.jpg"
+    ]
+  },
+  {
+    "sku": "RAF-82-S",
+    "name": "Roch RAF-82-S Double Electric Deep Fryer",
+    "category": "kitchen-appliances",
+    "price": 180000,
+    "description": "A stainless-steel double deep fryer from Roch with two separate tanks and baskets, each with its own temperature control. Fry chips in one and chicken or fish in the other at the same time: ideal for restaurants, takeaways and busy homes.",
+    "specifications": {
+      "Brand": "Roch",
+      "Model": "RAF-82-S",
+      "Type": "Double electric deep fryer",
+      "Material": "Stainless steel",
+      "Features": "2 tanks and baskets, separate adjustable temperature controls, power and heat lights"
+    },
+    "images": [
+      "/products/kitchen-appliances/roch-raf-82-s-double-fryer/main.jpg"
+    ]
+  },
+  {
+    "sku": "RAF-06-S",
+    "name": "Roch RAF-06-S Electric Deep Fryer",
+    "category": "kitchen-appliances",
+    "price": 135000,
+    "description": "A stainless-steel single-tank deep fryer from Roch with a lid, basket and adjustable temperature control. Makes crispy chips, chicken, fish and snacks at home or in a small food business, and is easy to clean.",
+    "specifications": {
+      "Brand": "Roch",
+      "Model": "RAF-06-S",
+      "Type": "Electric deep fryer",
+      "Material": "Stainless steel",
+      "Features": "Adjustable temperature, lid, frying basket, power and heat lights"
+    },
+    "images": [
+      "/products/kitchen-appliances/roch-raf-06-s-deep-fryer/main.jpg"
+    ]
+  },
+  {
+    "sku": "RH-LE55DSW-A",
+    "name": "Roch 55\" 4K UHD Smart LED TV (RH-LE55DSW-A)",
+    "category": "electronics",
+    "price": 1150000,
+    "description": "A big 55-inch Roch 4K Ultra HD LED TV with HDR10 for sharp, vivid pictures. Built-in Wi-Fi lets you stream Netflix, Prime Video and YouTube, and you can mirror your phone screen. Three HDMI ports and USB media playback, slim design, and a 1-year warranty.",
+    "specifications": {
+      "Brand": "Roch",
+      "Model": "RH-LE55DSW-A",
+      "Screen Size": "55 inch",
+      "Resolution": "4K Ultra HD",
+      "Features": "HDR10, built-in Wi-Fi, Netflix, Prime Video, YouTube, screen mirroring, USB media",
+      "Ports": "3 × HDMI, USB",
+      "Warranty": "1 year"
+    },
+    "images": [
+      "/products/electronics/roch-55-4k-tv/main.jpg"
+    ]
   }
 ]
