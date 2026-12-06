@@ -57,6 +57,7 @@ export function toStoreProduct(item: ApiProduct): StoreProduct {
     specifications,
     stock: inventory ? Math.max(0, inventory.quantity - inventory.reservedQuantity) : 0,
     featured: item.isFeatured,
+    createdAt: item.createdAt,
     variantId: variant?.id,
     onSale: sale,
     saleEndsAt: sale && item.saleEndsAt ? item.saleEndsAt : undefined,

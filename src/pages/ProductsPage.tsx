@@ -59,7 +59,8 @@ export function ProductsPage() {
 
   const [minPrice, setMinPrice] = useState('')
   const [maxPrice, setMaxPrice] = useState('')
-  const [sort, setSort] = useState('featured')
+  // ?sort=newest opens the list with the latest products first.
+  const [sort, setSort] = useState(() => searchParams.get('sort') ?? 'featured')
   const [selectedBrands, setSelectedBrands] = useState<string[]>([])
   const [selectedCapacities, setSelectedCapacities] = useState<string[]>([])
   const [inStockOnly, setInStockOnly] = useState(false)
@@ -158,6 +159,8 @@ export function ProductsPage() {
       result.sort((a, b) => a.price - b.price)
     } else if (sort === 'price-high') {
       result.sort((a, b) => b.price - a.price)
+    } else if (sort === 'newest') {
+      result.sort((a, b) => (b.createdAt ?? '').localeCompare(a.createdAt ?? ''))
     } else if (sort === 'name') {
       result.sort((a, b) => a.name.localeCompare(b.name))
     } else {
@@ -438,6 +441,7 @@ export function ProductsPage() {
                   <option value="featured">Featured</option>
                   <option value="price-low">Price: Low to High</option>
                   <option value="price-high">Price: High to Low</option>
+                  <option value="newest">Newest first</option>
                   <option value="name">Name</option>
                 </select>
               </label>

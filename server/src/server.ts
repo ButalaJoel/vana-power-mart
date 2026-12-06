@@ -2,6 +2,7 @@ import 'dotenv/config'
 // Import the Express application using the ESM-compatible file extension.
 import app from './app.js'
 import { BRAND_NAME } from './lib/brand.js'
+import { runCatalogImport } from './lib/catalogImport.js'
 
 // Refuse to start a live shop with settings that would put money or
 // accounts at risk. Only applies when NODE_ENV=production.
@@ -37,4 +38,26 @@ const PORT = Number(process.env.PORT) || 4000
 // Start listening for incoming API requests.
 app.listen(PORT, () => {
   console.log(`${BRAND_NAME} API running at http://localhost:${PORT}`)
+  void autoImportCatalog()
 })
+
+// After each deploy, add any NEW priced products from server/catalog to the
+// shop. Same safe rules as Admin → Import catalogue: existing products are
+// never changed and unpriced ones are skipped. Set CATALOG_AUTO_IMPORT=false
+// to turn this off and import only from the admin page.
+async function autoImportCatalog() {
+  if (process.env.CATALOG_AUTO_IMPORT === 'false') return
+  try {
+    const { created, failed, plan } = await runCatalogImport('auto-import')
+    if (created.length || failed.length) {
+      const { audit } = await import('./lib/audit.js')
+      await audit('auto-import', 'catalog.import', 'Product', null, { created, failed })
+    }
+    console.log(
+      `Catalogue: ${created.length} added, ${plan.summary.exists} already in shop, ${plan.summary.skip} skipped` +
+        (failed.length ? `, ${failed.length} failed (${failed.map((f) => f.sku).join(', ')})` : ''),
+    )
+  } catch (error) {
+    console.error('Catalogue auto-import failed:', error)
+  }
+}

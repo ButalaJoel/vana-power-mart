@@ -87,6 +87,8 @@ export interface ApiProduct {
 // The storefront's view of a product.
 export interface StoreProduct {
   id: string
+  // When the product was added; used for the "Newest first" sort.
+  createdAt?: string
   slug: string
   name: string
   sku: string
