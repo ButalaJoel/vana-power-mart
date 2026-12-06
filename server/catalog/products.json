@@ -4,7 +4,7 @@
     "model": "120C-C(S)",
     "name": "Roch 3-Tap Hot & Cold Water Dispenser with Storage Cabinet – Silver (120C-C(S))",
     "category": "water-dispensers",
-    "price": null,
+    "price": 400000,
     "description": "Hot, normal and cold water at the push of a tap. This free-standing Roch dispenser chills water to 2°C or below and heats it to 90°C or above, ready for a cold drink or a cup of tea. A compressor cooling system, child lock on the hot tap and a storage cabinet underneath make it a practical choice for homes and offices.",
     "specifications": {
       "Brand": "Roch",
@@ -20,14 +20,16 @@
       "Child Lock": "Yes",
       "Warranty": "2 years"
     },
-    "images": ["/products/water-dispensers/roch-water-dispenser-120c-c-s/main.jpg"]
+    "images": [
+      "/products/water-dispensers/roch-water-dispenser-120c-c-s/main.jpg"
+    ]
   },
   {
     "sku": "100C-C(B)",
     "model": "100C-C(B)",
     "name": "Roch 3-Tap Hot & Cold Water Dispenser – Black (100C-C(B))",
     "category": "water-dispensers",
-    "price": null,
+    "price": 400000,
     "description": "A sleek black dispenser that serves hot, normal and cold water on demand. It chills to 2°C or below and heats to 90°C or above, with a 3.5-litre cold tank and a 1-litre hot tank for steady use through the day. A child safety lock and quiet operation suit busy homes and offices.",
     "specifications": {
       "Brand": "Roch",
@@ -40,14 +42,16 @@
       "Cold Tank": "3.5 L",
       "Child Lock": "Yes"
     },
-    "images": ["/products/water-dispensers/roch-water-dispenser-100c-c-b/main.jpg"]
+    "images": [
+      "/products/water-dispensers/roch-water-dispenser-100c-c-b/main.jpg"
+    ]
   },
   {
     "sku": "RWD-110C-C(W)",
     "model": "RWD-110C-C(W)",
     "name": "Roch 3-Tap Hot & Cold Water Dispenser – White (RWD-110C-C(W))",
     "category": "water-dispensers",
-    "price": null,
+    "price": 400000,
     "description": "A clean white dispenser for hot, normal and cold water whenever you need it. Water is chilled to 2°C or below and heated to 90°C or above, from a 3.5-litre cold tank and a 1-litre hot tank. Simple controls and a child safety lock make it easy and safe for the whole family.",
     "specifications": {
       "Brand": "Roch",
@@ -60,6 +64,8 @@
       "Cold Tank": "3.5 L",
       "Child Lock": "Yes"
     },
-    "images": ["/products/water-dispensers/roch-water-dispenser-rwd-110c-c-w/main.jpg"]
+    "images": [
+      "/products/water-dispensers/roch-water-dispenser-rwd-110c-c-w/main.jpg"
+    ]
   }
 ]
