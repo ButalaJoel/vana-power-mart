@@ -39,6 +39,7 @@ const PORT = Number(process.env.PORT) || 4000
 app.listen(PORT, () => {
   console.log(`${BRAND_NAME} API running at http://localhost:${PORT}`)
   void autoImportCatalog()
+  void syncStoreName()
 })
 
 // After each deploy, add any NEW priced products from server/catalog to the
@@ -70,5 +71,28 @@ async function autoImportCatalog() {
     }
   } catch (error) {
     console.error('Catalogue updates failed:', error)
+  }
+}
+
+// The shop was renamed (Vana Power Mart -> DigiMart -> ParlMart). A store name
+// saved earlier in Admin -> Settings would override the new name, so replace
+// an old saved name once. Any other custom name is left alone.
+const OLD_STORE_NAMES = ['digimart', 'vana power mart', 'vanah power mart']
+async function syncStoreName() {
+  try {
+    const { prisma } = await import('./lib/prisma.js')
+    const row = await prisma.setting.findUnique({ where: { key: 'storeName' } })
+    const saved = typeof row?.value === 'string' ? row.value : null
+    if (saved && OLD_STORE_NAMES.includes(saved.trim().toLowerCase()) && saved !== BRAND_NAME) {
+      const { saveSettings } = await import('./lib/settings.js')
+      await saveSettings({ storeName: BRAND_NAME })
+      const { audit } = await import('./lib/audit.js')
+      await audit('auto-rename', 'settings.update', 'Setting', 'storeName', { from: saved, to: BRAND_NAME })
+      console.log(`Store name: changed saved name "${saved}" to "${BRAND_NAME}"`)
+    } else {
+      console.log(`Store name: ${saved ? `saved as "${saved}"` : `none saved, using "${BRAND_NAME}"`}`)
+    }
+  } catch (error) {
+    console.error('Store name check failed:', error)
   }
 }
