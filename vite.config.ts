@@ -8,7 +8,7 @@ export default defineConfig(({ mode }) => {
   // Used for the share preview image and canonical links in index.html.
   const siteUrl = (env.VITE_SITE_URL ?? '').replace(/\/$/, '')
   // Keep in step with src/config/brand.ts.
-  const storeName = (env.VITE_STORE_NAME || 'DigiMart').trim()
+  const storeName = (env.VITE_STORE_NAME || 'ParlMart').trim()
 
   return {
     plugins: [

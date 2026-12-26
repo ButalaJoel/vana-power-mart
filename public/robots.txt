@@ -1,4 +1,4 @@
-# DigiMart
+# ParlMart
 User-agent: *
 Allow: /
 Disallow: /admin

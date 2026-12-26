@@ -304,7 +304,7 @@ export async function buildOrderDocument(order: DocumentOrder, type: DocumentTyp
   const title = type === "delivery-note" ? "Delivery note" : isReceipt ? "Receipt" : "Invoice";
   // Receipts are only for paid orders; refunds keep the invoice title with a note.
   const prefix = type === "delivery-note" ? "DN" : isReceipt ? "RCT" : "INV";
-  const documentNumber = `${prefix}-${order.orderNumber.replace(/^VPM-/, "")}`;
+  const documentNumber = `${prefix}-${order.orderNumber.replace(/^(VPM|PLM)-/, "")}`;
   const fileName = `${title.replace(/\s/g, "-")}-${order.orderNumber}.pdf`;
 
   const buffer = await render((doc) => {

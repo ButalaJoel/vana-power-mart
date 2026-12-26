@@ -1,6 +1,6 @@
 {
-  "name": "DigiMart",
-  "short_name": "DigiMart",
+  "name": "ParlMart",
+  "short_name": "ParlMart",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
