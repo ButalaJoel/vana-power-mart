@@ -107,7 +107,7 @@ export function TrackOrderPage() {
               required
               value={orderNumber}
               onChange={(event) => setOrderNumber(event.target.value.toUpperCase())}
-              placeholder="VPM-20261108-XXXXXX"
+              placeholder="PLM-20261226-XXXXXX"
               className="mt-1 w-full rounded-xl border border-[#d7e1d9] px-3 py-2.5 font-normal outline-none focus:border-[var(--vana-green)]"
             />
           </label>

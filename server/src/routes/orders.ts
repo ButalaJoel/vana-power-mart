@@ -110,7 +110,7 @@ async function returnStock(tx: Tx, lines: StockLine[], orderId: string, actor: s
 function createOrderNumber(): string {
   const now = new Date();
   const date = `${now.getUTCFullYear()}${String(now.getUTCMonth() + 1).padStart(2, "0")}${String(now.getUTCDate()).padStart(2, "0")}`;
-  return `VPM-${date}-${randomBytes(4).toString("hex").toUpperCase().slice(0, 6)}`;
+  return `PLM-${date}-${randomBytes(4).toString("hex").toUpperCase().slice(0, 6)}`;
 }
 
 export function normalisePhone(value: unknown, field = "Phone number"): string {

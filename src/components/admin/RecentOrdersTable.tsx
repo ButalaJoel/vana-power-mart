@@ -3,21 +3,21 @@
  // These are not real customer orders and must be replaced by API data.
 const recentOrders = [
   {
-    id: 'VPM-1001',
+    id: 'PLM-1001',
     customer: 'Demo Customer One',
     date: '12 Oct 2026',
     total: 850000,
     status: 'Pending',
   },
   {
-    id: 'VPM-1002',
+    id: 'PLM-1002',
     customer: 'Demo Customer Two',
     date: '12 Oct 2026',
     total: 420000,
     status: 'Processing',
   },
   {
-    id: 'VPM-1003',
+    id: 'PLM-1003',
     customer: 'Demo Customer Three',
     date: '11 Oct 2026',
     total: 1250000,
