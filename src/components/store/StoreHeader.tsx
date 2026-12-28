@@ -3,11 +3,9 @@ import { Link } from 'react-router-dom'
 import { AccountActions } from './AccountActions'
 import { SearchBar } from './SearchBar'
 import { routePaths } from '../../lib/routePaths'
-import { useCart } from '../../context/CartContext'
 import { BRAND_NAME } from '../../config/brand'
 
 export function StoreHeader() {
-  const { itemCount } = useCart()
 
   return (
     <header className="border-b border-[var(--vana-border)] bg-white">
@@ -25,17 +23,6 @@ export function StoreHeader() {
         </div>
 
         <div className="col-start-2 row-start-1 flex items-center justify-end gap-3 lg:col-start-3">
-          <Link
-            to={routePaths.cart}
-            aria-label={`Shopping cart, ${itemCount} items`}
-            className="inline-flex items-center gap-2 rounded-full border border-[var(--vana-border)] px-3 py-2 text-sm font-semibold text-[var(--vana-green)] transition-colors hover:bg-[#f0f6f2]"
-          >
-            <span>Cart</span>
-            <span className="flex h-6 min-w-6 items-center justify-center rounded-full bg-[var(--vana-green)] px-1.5 text-xs font-bold text-white">
-              {itemCount}
-            </span>
-          </Link>
-
           <AccountActions />
         </div>
       </div>
