@@ -24,7 +24,7 @@ export function HowWeWork() {
       <h2 id="how-we-work" className="mb-4 text-base font-bold text-[var(--vana-text)] sm:text-lg">
         How ordering works
       </h2>
-      <ol className="flex snap-x gap-3 overflow-x-auto pb-1 [scrollbar-width:none] lg:grid lg:grid-cols-5 lg:overflow-visible">
+      <ol className="relative flex snap-x gap-3 overflow-x-auto pb-1 [scrollbar-width:none] lg:grid lg:grid-cols-5 lg:overflow-visible">
         {steps.map(({ icon: Icon, title, text }, index) => (
           <li key={title} className="flex w-64 shrink-0 snap-start gap-3 rounded-md border border-[var(--vana-border)] p-3 lg:w-auto">
             <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-[#e7f1eb] text-[var(--vana-green)]">

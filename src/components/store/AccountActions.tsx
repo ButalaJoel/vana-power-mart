@@ -76,12 +76,15 @@ export function AccountActions() {
         className="flex min-w-0 items-center gap-2 text-[var(--vana-text)]"
         to={routePaths.cart}
       >
-        <ShoppingCart
-          aria-hidden="true"
-          className="shrink-0"
-          size={21}
-          strokeWidth={1.7}
-        />
+        <span className="relative shrink-0">
+          <ShoppingCart aria-hidden="true" size={21} strokeWidth={1.7} />
+          <span
+            aria-hidden="true"
+            className="absolute -right-2 -top-2 flex h-4 min-w-4 items-center justify-center rounded-full bg-[var(--vana-green)] px-1 text-[10px] font-bold leading-none text-white"
+          >
+            {itemCount}
+          </span>
+        </span>
 
         <span className="hidden whitespace-nowrap leading-tight sm:block">
           <span className="block text-[11px] text-[var(--vana-muted)]">
